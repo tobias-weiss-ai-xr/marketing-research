@@ -41,3 +41,7 @@ archive/af-campaigns/research-sophistication/run-code.log
 ai-lead-marketing-papers.yaml
 # accidental unexpanded-tilde cache dir written by the fetch tooling
 ~/
+
+# Local-only generated artifacts (build locally; never track)
+/knowledgebase/
+/state/
