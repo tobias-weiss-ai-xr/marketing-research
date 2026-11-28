@@ -43,5 +43,4 @@ ai-lead-marketing-papers.yaml
 ~/
 
 # Local-only generated artifacts (build locally; never track)
-/knowledgebase/
 /state/
