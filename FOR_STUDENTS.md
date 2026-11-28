@@ -173,6 +173,14 @@ guest lecture, the slides and demo live in [lecture/](lecture/README.md):
 
 ---
 
+## 7b. New: notebooks & export tools
+
+- Reproducible analysis: `notebooks/01_explore_corpus.ipynb`, `notebooks/02_gaps_and_topics.ipynb`
+- High-signal subset: `python3 tools/filter_corpus.py --quality --category b2b`
+- BibTeX export: `python3 scripts/export_bibtex.py --quality --category b2b --out docs/students/b2b.bib`
+- Seminar session map: `docs/students/seminar_guide.md`
+- Prof. Haas B2B track: `docs/students/haas_b2b_track.md`
+
 ## 8. Want to go deeper?
 
 - **Guided assignments** with rubrics: [docs/students/assignments.md](docs/students/assignments.md) (5 tasks, 2–4 h each)
