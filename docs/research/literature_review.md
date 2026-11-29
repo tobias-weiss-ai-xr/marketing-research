@@ -1,7 +1,7 @@
 # Literature Review
 
-**Generated:** 2026-11-09  
-**Corpus:** 17,130 papers across 11 categories
+**Generated:** 2026-11-29  
+**Corpus:** 17,554 papers across 11 categories
 
 > Synthesis of the corpus. Category insights are grounded in title/abstract analysis of the papers themselves.
 
@@ -11,17 +11,17 @@
 
 | Rank | Category | Papers |
 |------|----------|--------|
-| 1 | AI & Marketing | 3714 |
+| 1 | AI & Marketing | 4024 |
 | 2 | Surveys, Trends & Meta-Studies | 2362 |
 | 3 | Social Media & Creator Marketing | 2008 |
-| 4 | Consumer Behavior & Psychology | 1909 |
-| 5 | Digital & Performance Marketing | 1853 |
+| 4 | Digital & Performance Marketing | 1960 |
+| 5 | Consumer Behavior & Psychology | 1915 |
 | 6 | Brand Strategy & Management | 1831 |
 | 7 | Customer Experience, Omnichannel & Retail | 1360 |
 | 8 | Analytics, Attribution & Measurement | 642 |
 
 **Time span:** 1987–2026 (median year 2016)
-**Dominant aspects:** Empirical Studies (6749), Frameworks & Models (3153), Reviews & Surveys (2616)
+**Dominant aspects:** Empirical Studies (6990), Frameworks & Models (3205), Reviews & Surveys (2659)
 
 ---
 
@@ -32,13 +32,13 @@
 | Survey | 2362 | 1923 | 217 | +786% | 81% | 160.2 |
 | Brand | 1831 | 1388 | 231 | +501% | 76% | 115.7 |
 | Social Media | 2008 | 1482 | 249 | +495% | 74% | 123.5 |
-| Digital Marketing | 1853 | 1344 | 244 | +451% | 72% | 112.0 |
-| Consumer Behavior | 1909 | 1392 | 263 | +429% | 73% | 116.0 |
+| Digital Marketing | 1960 | 1451 | 244 | +495% | 74% | 120.9 |
+| Consumer Behavior | 1915 | 1398 | 263 | +432% | 73% | 116.5 |
 | Cx Retail | 1360 | 964 | 241 | +300% | 71% | 80.3 |
-| Ai Marketing | 3714 | 2463 | 713 | +245% | 66% | 205.2 |
+| Ai Marketing | 4024 | 2716 | 756 | +259% | 68% | 226.3 |
 | Analytics | 642 | 400 | 170 | +135% | 62% | 33.3 |
 | Content Marketing | 591 | 347 | 170 | +104% | 59% | 28.9 |
-| B2B | 369 | 194 | 101 | +92% | 53% | 16.2 |
+| B2B | 370 | 194 | 102 | +90% | 52% | 16.2 |
 | Privacy Data | 491 | 248 | 160 | +55% | 50% | 20.7 |
 
 ---
@@ -84,7 +84,7 @@
 
 ### AI & Marketing (`ai-marketing`)
 
-**Corpus size:** 3714 papers
+**Corpus size:** 4024 papers
 
 **Recent papers:**
 
@@ -118,27 +118,27 @@
 
 ---
 
-### Consumer Behavior & Psychology (`consumer-behavior`)
-
-**Corpus size:** 1909 papers
-
-**Recent papers:**
-
-- [2026-11] AI Delegation and Consumer Meaning — https://doi.org/10.5281/zenodo.24015530
-- [2026-11] An Analysis of the Factors Influencing Consumer Behavior in the Purchase of Food Products — https://doi.org/10.65310/hk304n58
-- [2026-11] Analisis kegagalan strategi positioning pepsi blue dalam membangun persepsi konsumen: Perspekti — https://urj.uin-malang.ac.id/index.php/mij/article/view/33288
-
----
-
 ### Digital & Performance Marketing (`digital-marketing`)
 
-**Corpus size:** 1853 papers
+**Corpus size:** 1960 papers
 
 **Recent papers:**
 
 - [2026-11] A Study on Brand Equity Dilution and Digital Marketing Adjustment Caused by Excessive Collabora — https://doi.org/10.54097/5xyq8m67
 - [2026-11] A Study on Digital Marketing Strategies for Lead Generation and Customer Acquisition in Profess — https://doi.org/10.55041/ijcope.v2i11.009
 - [2026-11] A Study on the Impact of Social Media and Digital Marketing on Consumer Buying Behaviour — https://doi.org/10.48175/ijarsct-40578
+
+---
+
+### Consumer Behavior & Psychology (`consumer-behavior`)
+
+**Corpus size:** 1915 papers
+
+**Recent papers:**
+
+- [2026-11] AI Delegation and Consumer Meaning — https://doi.org/10.5281/zenodo.24015530
+- [2026-11] An Analysis of the Factors Influencing Consumer Behavior in the Purchase of Food Products — https://doi.org/10.65310/hk304n58
+- [2026-11] Analisis kegagalan strategi positioning pepsi blue dalam membangun persepsi konsumen: Perspekti — https://urj.uin-malang.ac.id/index.php/mij/article/view/33288
 
 ---
 
@@ -204,7 +204,7 @@
 
 ### B2B & Account-Based Marketing (`b2b`)
 
-**Corpus size:** 369 papers
+**Corpus size:** 370 papers
 
 **Recent papers:**
 

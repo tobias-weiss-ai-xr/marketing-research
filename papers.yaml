@@ -6411,7 +6411,7 @@ papers:
   venue: ''
 - title: A Framework for Evaluating Agentic Skills at Scale
   date: 2026-06
-  url: https://arxiv.org/abs/2606.17819v1
+  url: https://arxiv.org/abs/2606.17819
   category: ai-marketing
   subcategory: empirical
   authors:
@@ -17713,7 +17713,7 @@ papers:
   venue: Frontiers in Artificial Intelligence Research
 - title: Adaptive Latent Agentic Reasoning
   date: 2026-06
-  url: https://arxiv.org/abs/2606.02871v1
+  url: https://arxiv.org/abs/2606.02871
   category: ai-marketing
   subcategory: empirical
   authors:
@@ -21145,7 +21145,7 @@ papers:
   venue: Zenodo (CERN European Organization for Nuclear Research)
 - title: AI Agents Do Not Fail Alone:The Context Fails First
   date: 2026-07
-  url: https://arxiv.org/abs/2607.14275v1
+  url: https://arxiv.org/abs/2607.14275
   category: ai-marketing
   subcategory: empirical
   authors:
@@ -30355,7 +30355,7 @@ papers:
   venue: MED
 - title: 'AION: Next-Generation Tasks and Practical Harness for Time Series'
   date: 2026-05
-  url: https://arxiv.org/abs/2605.25045v1
+  url: https://arxiv.org/abs/2605.25045
   category: ai-marketing
   subcategory: empirical
   authors:
@@ -42331,7 +42331,7 @@ papers:
 - title: 'AOHP: An Open-Source OS-Level Agent Harness for Personalized, Efficient
     and Secure Interaction'
   date: 2026-06
-  url: https://arxiv.org/abs/2606.23449v1
+  url: https://arxiv.org/abs/2606.23449
   category: ai-marketing
   subcategory: empirical
   authors:
@@ -56919,7 +56919,7 @@ papers:
     and grounding itself requires an evaluation protocol that RePASs does not provide.'
 - title: Automated Textbook Auditing with Multi-Agent LLM Systems
   date: 2026-07
-  url: https://arxiv.org/abs/2607.11276v1
+  url: https://arxiv.org/abs/2607.11276
   category: ai-marketing
   subcategory: empirical
   authors:
@@ -58967,7 +58967,7 @@ papers:
 - title: 'Behavioral Controllability of Agentic Models for Information Extraction:
     From Fixed Workflows to Reflective Agents'
   date: 2026-07
-  url: https://arxiv.org/abs/2607.15715v2
+  url: https://arxiv.org/abs/2607.15715
   category: ai-marketing
   subcategory: empirical
   authors:
@@ -62216,7 +62216,7 @@ papers:
 - title: 'Beyond Memory Leaderboards: Evaluating Scientific Memory as Budgeted Context
     Restoration'
   date: 2026-07
-  url: https://arxiv.org/abs/2607.16848v1
+  url: https://arxiv.org/abs/2607.16848
   category: ai-marketing
   subcategory: empirical
   authors:
@@ -62842,7 +62842,7 @@ papers:
   venue: Computers & Electrical Engineering
 - title: 'Beyond Similarity: Trustworthy Memory Search for Personal AI Agents'
   date: 2026-06
-  url: https://arxiv.org/abs/2606.06054v1
+  url: https://arxiv.org/abs/2606.06054
   category: ai-marketing
   subcategory: empirical
   authors:
@@ -79412,7 +79412,7 @@ papers:
   venue: Figshare
 - title: 'Code-Augur: Agentic Vulnerability Detection via Specification Inference'
   date: 2026-06
-  url: https://arxiv.org/abs/2606.18619v1
+  url: https://arxiv.org/abs/2606.18619
   category: ai-marketing
   subcategory: empirical
   authors:
@@ -81422,7 +81422,7 @@ papers:
 - title: 'Compass: Navigating Global Marine Lead Data Integration through Expert-Guided
     LLM Agent'
   date: 2026-05
-  url: https://arxiv.org/abs/2605.29966v1
+  url: https://arxiv.org/abs/2605.29966
   category: ai-marketing
   subcategory: empirical
   authors:
@@ -100193,7 +100193,7 @@ papers:
 - title: 'DeepRoot: A KG-Coordinated Multi-Agent System for Therapeutic Reasoning
     over Historical Medical Texts'
   date: 2026-06
-  url: https://arxiv.org/abs/2606.15931v1
+  url: https://arxiv.org/abs/2606.15931
   category: ai-marketing
   subcategory: empirical
   authors:
@@ -100898,7 +100898,7 @@ papers:
 - title: Dependence-Aware Risk Assessment and Optimal Design of AI-Agent Safeguard
     Systems
   date: 2026-10
-  url: https://arxiv.org/abs/2611.00386v1
+  url: https://arxiv.org/abs/2611.00386
   category: ai-marketing
   subcategory: empirical
   authors:
@@ -122433,7 +122433,7 @@ papers:
   venue: Acta Psychologica
 - title: Do Multi-Agent LLMs Explore Each Other?
   date: 2026-07
-  url: https://arxiv.org/abs/2607.11250v2
+  url: https://arxiv.org/abs/2607.11250
   category: ai-marketing
   subcategory: empirical
   authors:
@@ -129233,7 +129233,7 @@ papers:
   venue: Jurnal Pengabdian Tangerang Selatan JURANTAS
 - title: 'EEFA: A Framework for the Ethical Evaluation of AI Agents'
   date: 2026-11
-  url: https://arxiv.org/abs/2611.02561v1
+  url: https://arxiv.org/abs/2611.02561
   category: ai-marketing
   subcategory: empirical
   authors:
@@ -131306,7 +131306,7 @@ papers:
     that our deployed solution significantly improves upon the baselines.
 - title: Efficient and Sound Probabilistic Verification for AI Agents
   date: 2026-06
-  url: https://arxiv.org/abs/2606.20510v1
+  url: https://arxiv.org/abs/2606.20510
   category: ai-marketing
   subcategory: empirical
   authors:
@@ -155655,7 +155655,7 @@ papers:
   venue: Figshare
 - title: From AGI to ASI
   date: 2026-06
-  url: https://arxiv.org/abs/2606.12683v2
+  url: https://arxiv.org/abs/2606.12683
   category: ai-marketing
   subcategory: empirical
   authors:
@@ -156246,7 +156246,7 @@ papers:
 - title: 'From Atomic Actions to Standard Operating Procedures: Iterative Tool Optimization
     for Self-Evolving LLM Agents'
   date: 2026-07
-  url: https://arxiv.org/abs/2607.07321v1
+  url: https://arxiv.org/abs/2607.07321
   category: ai-marketing
   subcategory: empirical
   authors:
@@ -177547,7 +177547,7 @@ papers:
   venue: International Journal of Sports Marketing and Sponsorship
 - title: 'GUI agent: Guided Exploration of User-Sensitive Screens'
   date: 2026-06
-  url: https://arxiv.org/abs/2606.25705v1
+  url: https://arxiv.org/abs/2606.25705
   category: ai-marketing
   subcategory: empirical
   authors:
@@ -180049,7 +180049,7 @@ papers:
   venue: Journal of Brand Management
 - title: Holistic Evaluation and Failure Diagnosis of AI Agents
   date: 2026-05
-  url: https://arxiv.org/abs/2605.14865v1
+  url: https://arxiv.org/abs/2605.14865
   category: ai-marketing
   subcategory: empirical
   authors:
@@ -209926,7 +209926,7 @@ papers:
 - title: 'Intrinsic Goals for Autonomous Agents: Hierarchical Exploration Captures
     Future Volitional Action in Drosophila'
   date: 2026-10
-  url: https://arxiv.org/abs/2610.34638v1
+  url: https://arxiv.org/abs/2610.34638
   category: ai-marketing
   subcategory: empirical
   authors:
@@ -215710,7 +215710,7 @@ papers:
 - title: Learning Cardiac Electrophysiology Digital Twins Through Agentic Discovery
     of Hybrid Structure
   date: 2026-06
-  url: https://arxiv.org/abs/2606.18154v1
+  url: https://arxiv.org/abs/2606.18154
   category: ai-marketing
   subcategory: empirical
   authors:
@@ -221018,7 +221018,7 @@ papers:
   venue: Revista de Gestão Social e Ambiental
 - title: Low-Margin Branch Points in Deterministic LLM Deliberatio
   date: 2026-10
-  url: https://arxiv.org/abs/2611.00546v1
+  url: https://arxiv.org/abs/2611.00546
   category: ai-marketing
   subcategory: empirical
   authors:
@@ -244995,7 +244995,7 @@ papers:
     of samples and training sets, rather than any assumed distributions or models.
 - title: On Effectiveness and Efficiency of Agentic Tool-calling and RL Training
   date: 2026-05
-  url: https://arxiv.org/abs/2606.00135v2
+  url: https://arxiv.org/abs/2606.00135
   category: ai-marketing
   subcategory: empirical
   authors:
@@ -245301,7 +245301,7 @@ papers:
     advertising and emphasize the urgency for increased transparency.'
 - title: On Turn-Level Best-of-N Sampling for Scaling LLM Agents
   date: 2026-11
-  url: https://arxiv.org/abs/2611.06868v1
+  url: https://arxiv.org/abs/2611.06868
   category: ai-marketing
   subcategory: empirical
   authors:
@@ -245414,7 +245414,7 @@ papers:
   venue: Journal of Retailing and Consumer Services
 - title: 'One Goal, Many Commands: Characterizing Denylist Fragility in AI Agents'
   date: 2026-06
-  url: https://arxiv.org/abs/2606.15549v2
+  url: https://arxiv.org/abs/2606.15549
   category: ai-marketing
   subcategory: empirical
   authors:
@@ -267283,7 +267283,7 @@ papers:
   venue: RIGGS Journal of Artificial Intelligence and Digital Business
 - title: Policy and World Modeling Co-Training for Language Agents
   date: 2026-06
-  url: https://arxiv.org/abs/2606.02388v2
+  url: https://arxiv.org/abs/2606.02388
   category: ai-marketing
   subcategory: empirical
   authors:
@@ -286057,7 +286057,7 @@ papers:
 - title: 'Rethinking Next-Visit Diagnosis Prediction Beyond Aggregate Metrics: Retrieval--Memory
     Multi-Agent Adjudication'
   date: 2026-11
-  url: https://arxiv.org/abs/2611.03826v1
+  url: https://arxiv.org/abs/2611.03826
   category: ai-marketing
   subcategory: empirical
   authors:
@@ -290482,7 +290482,7 @@ papers:
 - title: 'SafeRx-Agent: A Knowledge-Grounded Multi-Agent Framework for Safe and Explainable
     Medication Recommendation'
   date: 2026-05
-  url: https://arxiv.org/abs/2605.29146v2
+  url: https://arxiv.org/abs/2605.29146
   category: ai-marketing
   subcategory: empirical
   authors:
@@ -291119,7 +291119,7 @@ papers:
     ecology.'
 - title: Same-Origin Policy for Agentic Browsers
   date: 2026-06
-  url: https://arxiv.org/abs/2606.14027v3
+  url: https://arxiv.org/abs/2606.14027
   category: ai-marketing
   subcategory: empirical
   authors:
@@ -292358,7 +292358,7 @@ papers:
     rather than react.'
 - title: 'SeClaw: Spec-Driven Security Task Synthesis for Evaluating Autonomous Agents'
   date: 2026-06
-  url: https://arxiv.org/abs/2606.02302v1
+  url: https://arxiv.org/abs/2606.02302
   category: ai-marketing
   subcategory: empirical
   authors:
@@ -295436,7 +295436,7 @@ papers:
 - title: 'Simulating Hate Speech Cascades with Multi-LLM Agents: Empirical Grounding,
     Modeling Fidelity, and Intervention Strategies'
   date: 2026-05
-  url: https://arxiv.org/abs/2606.18264v1
+  url: https://arxiv.org/abs/2606.18264
   category: ai-marketing
   subcategory: empirical
   authors:
@@ -296613,7 +296613,7 @@ papers:
   venue: arXiv (Cornell University)
 - title: 'SMDD-Bench: Can LLMs Solve Real-World Small Molecule Drug Design Tasks?'
   date: 2026-05
-  url: https://arxiv.org/abs/2605.21740v2
+  url: https://arxiv.org/abs/2605.21740
   category: ai-marketing
   subcategory: empirical
   authors:
@@ -303697,7 +303697,7 @@ papers:
     targets the spreading chain rather than individual offenders.
 - title: 'SPIN: Structural LLM Planning via Iterative Navigation for Industrial Tasks'
   date: 2026-05
-  url: https://arxiv.org/abs/2605.14051v1
+  url: https://arxiv.org/abs/2605.14051
   category: ai-marketing
   subcategory: empirical
   authors:
@@ -304567,7 +304567,7 @@ papers:
   venue: Journal of Business Research
 - title: 'STAPO: Selective Trajectory-Aware Policy Optimization for LLM Agent Training'
   date: 2026-07
-  url: https://arxiv.org/abs/2607.04963v1
+  url: https://arxiv.org/abs/2607.04963
   category: ai-marketing
   subcategory: empirical
   authors:
@@ -316931,7 +316931,7 @@ papers:
 - title: 'TACTIC-KG: Toward Small Agent Teams for Cyber Threat Intelligence Knowledge
     Graph Construction'
   date: 2026-07
-  url: https://arxiv.org/abs/2607.05001v2
+  url: https://arxiv.org/abs/2607.05001
   category: ai-marketing
   subcategory: empirical
   authors:
@@ -319734,7 +319734,7 @@ papers:
     access to economic opportunity.
 - title: The Agentic Garden of Forking Paths
   date: 2026-07
-  url: https://arxiv.org/abs/2607.01507v1
+  url: https://arxiv.org/abs/2607.01507
   category: ai-marketing
   subcategory: empirical
   authors:
@@ -332018,7 +332018,7 @@ papers:
 - title: 'The Harness Is the Model: Agent Scaffolding Changes a Fixed LLM''s Compliance
     with Banking Conduct Rules, Unevenly Across Models'
   date: 2026-11
-  url: https://arxiv.org/abs/2611.06116v1
+  url: https://arxiv.org/abs/2611.06116
   category: ai-marketing
   subcategory: empirical
   authors:
@@ -372706,7 +372706,7 @@ papers:
 - title: 'Toward Instructions-as-Code: Understanding the Impact of Instruction Files
     on Agentic Pull Requests'
   date: 2026-06
-  url: https://arxiv.org/abs/2606.13449v1
+  url: https://arxiv.org/abs/2606.13449
   category: ai-marketing
   subcategory: empirical
   authors:
@@ -378473,7 +378473,7 @@ papers:
     robust and interpretable AI-driven decision-making.
 - title: Uncertainty-Aware Clarification in LLM Agents with Information Gain
   date: 2026-06
-  url: https://arxiv.org/abs/2606.03135v1
+  url: https://arxiv.org/abs/2606.03135
   category: ai-marketing
   subcategory: empirical
   authors:
@@ -381120,7 +381120,7 @@ papers:
 - title: Understanding the Rejection of Fixes Generated by Agentic Pull Requests --
     Insights from the AIDev Dataset
   date: 2026-06
-  url: https://arxiv.org/abs/2606.13468v1
+  url: https://arxiv.org/abs/2606.13468
   category: ai-marketing
   subcategory: empirical
   authors:
@@ -384634,7 +384634,7 @@ papers:
   venue: Osuva (University of Vaasa)
 - title: Using AI-Generated Feedback to Improve Critical Thinking and Writing Proficiency
   date: 2026-06
-  url: https://arxiv.org/abs/2608.05177v1
+  url: https://arxiv.org/abs/2608.05177
   category: ai-marketing
   subcategory: empirical
   authors:
@@ -389365,7 +389365,7 @@ papers:
 - title: 'What Do We Mean When We Say ''F*ck AI''?: Moral Panic, Semantic Indeterminacy,
     and the Reification of Techno-Capitalism'
   date: 2026-11
-  url: https://arxiv.org/abs/2611.05574v1
+  url: https://arxiv.org/abs/2611.05574
   category: ai-marketing
   subcategory: empirical
   authors:
@@ -392445,7 +392445,7 @@ papers:
 - title: 'When the Manual Lies: A Realistic Benchmark to Evaluate MCP Poisoning Attacks
     for LLM Agents'
   date: 2026-05
-  url: https://arxiv.org/abs/2605.24069v1
+  url: https://arxiv.org/abs/2605.24069
   category: ai-marketing
   subcategory: empirical
   authors:
@@ -393401,7 +393401,7 @@ papers:
     in a language-model market.'
 - title: Who May Overrule the Agent? Evidence-Gated Authority in LLM Review Institutions
   date: 2026-09
-  url: https://arxiv.org/abs/2611.05390v1
+  url: https://arxiv.org/abs/2611.05390
   category: ai-marketing
   subcategory: empirical
   authors:
@@ -393520,7 +393520,7 @@ papers:
   venue: Economics and Business Journal (ECBIS)
 - title: Who Should Know What? Empirical Information Design for Multi-Agent LLM Economies
   date: 2026-11
-  url: https://arxiv.org/abs/2611.07667v1
+  url: https://arxiv.org/abs/2611.07667
   category: ai-marketing
   subcategory: empirical
   authors:
@@ -395257,7 +395257,7 @@ papers:
 - title: 'X-SYNTH: Beyond Retrieval -- Enterprise Context Synthesis from Observed
     Digital Human Attention'
   date: 2026-05
-  url: https://arxiv.org/abs/2605.15505v2
+  url: https://arxiv.org/abs/2605.15505
   category: ai-marketing
   subcategory: empirical
   authors:
@@ -401472,7 +401472,7 @@ papers:
 - title: 'Rethinking Fairness Metrics for Multi-Class and Multi-Group Assessment:
     Not Everything is Binary'
   date: 2026-11
-  url: https://arxiv.org/abs/2611.03257v1
+  url: https://arxiv.org/abs/2611.03257
   category: ai-marketing
   subcategory: measurement
   authors:
@@ -401500,7 +401500,7 @@ papers:
     metrics in the multi class setting.
 - title: Skillful and realistic precipitation forecasting with reinforced diffusion
   date: 2026-10
-  url: https://arxiv.org/abs/2610.38775v1
+  url: https://arxiv.org/abs/2610.38775
   category: ai-marketing
   subcategory: measurement
   authors:
@@ -401529,7 +401529,7 @@ papers:
     for high-fidelity precipitation forecasting.
 - title: Machine Learning Beyond Statistical Consistency for Hybrid AI
   date: 2026-11
-  url: https://arxiv.org/abs/2611.01914v1
+  url: https://arxiv.org/abs/2611.01914
   category: ai-marketing
   subcategory: measurement
   authors:
@@ -401563,7 +401563,7 @@ papers:
     of hybridity in one formal system.'
 - title: A Practical Upper Bound on Selection Bias Effects in Medical Prediction Models
   date: 2026-05
-  url: https://arxiv.org/abs/2606.00563v1
+  url: https://arxiv.org/abs/2606.00563
   category: ai-marketing
   subcategory: measurement
   authors:
@@ -401592,7 +401592,7 @@ papers:
 - title: 'PINE: Pruning Boosted Tree Ensembles with Conformal In-Distribution Prediction
     Equivalence'
   date: 2026-05
-  url: https://arxiv.org/abs/2605.28068v2
+  url: https://arxiv.org/abs/2605.28068
   category: ai-marketing
   subcategory: measurement
   authors:
@@ -401616,7 +401616,7 @@ papers:
 - title: Learning Energy-Based Models from Stochastic Interpolants using Spatiotemporal
     Differences
   date: 2026-05
-  url: https://arxiv.org/abs/2605.26850v1
+  url: https://arxiv.org/abs/2605.26850
   category: ai-marketing
   subcategory: measurement
   authors:
@@ -401641,7 +401641,7 @@ papers:
     competitive with state-of-the-art density estimation methods.
 - title: 'Sonny-ENS: demystifying machine-learning ensemble weather forecasting'
   date: 2026-11
-  url: https://arxiv.org/abs/2611.01614v1
+  url: https://arxiv.org/abs/2611.01614
   category: ai-marketing
   subcategory: measurement
   authors:
@@ -401669,7 +401669,7 @@ papers:
 - title: On Generalization in Bilevel Least Squares with Overparameterized Neural
     Networks
   date: 2026-11
-  url: https://arxiv.org/abs/2611.10803v1
+  url: https://arxiv.org/abs/2611.10803
   category: ai-marketing
   subcategory: measurement
   authors:
@@ -401700,7 +401700,7 @@ papers:
     improvements.
 - title: Conformal Prediction for Time-Dependent PDEs
   date: 2026-11
-  url: https://arxiv.org/abs/2611.08409v2
+  url: https://arxiv.org/abs/2611.08409
   category: ai-marketing
   subcategory: measurement
   authors:
@@ -401727,7 +401727,7 @@ papers:
 - title: 'LoMASA: A Local Multi-Agent Sales Assistant with Confidence-Gated Delegation
     for B2B Quoting'
   date: 2026-11
-  url: https://arxiv.org/abs/2611.11234v1
+  url: https://arxiv.org/abs/2611.11234
   category: ai-marketing
   subcategory: empirical
   authors:
@@ -401756,7 +401756,7 @@ papers:
 - title: Do AI Agents need Preventive Care? An Epidemiologic Cohort Design for Agentic
     AI
   date: 2026-11
-  url: https://arxiv.org/abs/2611.13333v1
+  url: https://arxiv.org/abs/2611.13333
   category: ai-marketing
   subcategory: empirical
   authors:
@@ -401783,7 +401783,7 @@ papers:
     for designing epidemiologic cohorts of AI agents.
 - title: 'Represented but Not Used: Value-Policy Dissociation in LLM Agents'
   date: 2026-11
-  url: https://arxiv.org/abs/2611.10457v1
+  url: https://arxiv.org/abs/2611.10457
   category: ai-marketing
   subcategory: empirical
   authors:
@@ -401816,7 +401816,7 @@ papers:
     value without reliably translating it into policy choice.
 - title: 'FraudBench: A Legal Evaluation of AI Deception'
   date: 2026-11
-  url: https://arxiv.org/abs/2611.12167v1
+  url: https://arxiv.org/abs/2611.12167
   category: ai-marketing
   subcategory: empirical
   authors:
@@ -401854,7 +401854,7 @@ papers:
 - title: 'When Experience Becomes a Backdoor: Poisoning Self-Evolving LLM Agents via
     Failure-Aware Task Optimization'
   date: 2026-11
-  url: https://arxiv.org/abs/2611.10542v1
+  url: https://arxiv.org/abs/2611.10542
   category: ai-marketing
   subcategory: empirical
   authors:
@@ -401890,7 +401890,7 @@ papers:
     Our code is available at https://github.com/ventr1c/BadEvolve.'
 - title: Just AI Governance and the Forbidden-Boundary Principle
   date: 2026-11
-  url: https://arxiv.org/abs/2611.13007v1
+  url: https://arxiv.org/abs/2611.13007
   category: ai-marketing
   subcategory: empirical
   authors:
@@ -401921,7 +401921,7 @@ papers:
     supports future evaluation rather than constituting evidence of operational safety.'
 - title: Trustworthy Recursive Self-Improvement with Statistical Guarantees
   date: 2026-11
-  url: https://arxiv.org/abs/2611.10787v1
+  url: https://arxiv.org/abs/2611.10787
   category: ai-marketing
   subcategory: empirical
   authors:
@@ -406222,7 +406222,7 @@ papers:
 - title: 'From Needs Assessment to Legal-Digital Empowerment: A Community-Based Framework
     for Indigenous Enterprises in Higher Education Extension Programs'
   date: 2026-10
-  url: https://arxiv.org/abs/2610.38030v2
+  url: https://arxiv.org/abs/2610.38030
   category: digital-marketing
   subcategory: empirical
   authors:
@@ -406258,7 +406258,7 @@ papers:
     model for higher education extension programs.
 - title: AI Exposure and the Changing Responsibilities in Job Postings
   date: 2026-11
-  url: https://arxiv.org/abs/2611.09870v1
+  url: https://arxiv.org/abs/2611.09870
   category: digital-marketing
   subcategory: empirical
   authors:
@@ -406289,7 +406289,7 @@ papers:
 - title: How are viral trends different from educational and commercial uses of LLM
     image generation and editing? A privacy-preserving descriptive analysis
   date: 2026-11
-  url: https://arxiv.org/abs/2611.08749v1
+  url: https://arxiv.org/abs/2611.08749
   category: digital-marketing
   subcategory: empirical
   authors:
@@ -406319,7 +406319,7 @@ papers:
 - title: 'OpenHamoye: A Multi-Scale Open Geospatial Intelligence Framework for Decision
     Support Across Nigeria'
   date: 2026-08
-  url: https://arxiv.org/abs/2610.32984v1
+  url: https://arxiv.org/abs/2610.32984
   category: digital-marketing
   subcategory: empirical
   authors:
@@ -406353,7 +406353,7 @@ papers:
     materials are released through GitHub.'
 - title: Data Provenance and Ethics in the Curricula of U.S. Health AI Education Programs
   date: 2026-10
-  url: https://arxiv.org/abs/2610.39606v1
+  url: https://arxiv.org/abs/2610.39606
   category: digital-marketing
   subcategory: empirical
   authors:
@@ -406390,7 +406390,7 @@ papers:
 - title: 'Bridging the Analytics Divide: Retail Technology Diffusion in South Africa''s
     Traditional Retail Sector'
   date: 2026-05
-  url: https://arxiv.org/abs/2606.20593v1
+  url: https://arxiv.org/abs/2606.20593
   category: digital-marketing
   subcategory: empirical
   authors:
@@ -406419,7 +406419,7 @@ papers:
 - title: 'World Simulator: Queer Erotica and the Absurdity of AI Video Models That
     Promise the World'
   date: 2026-06
-  url: https://arxiv.org/abs/2608.07510v1
+  url: https://arxiv.org/abs/2608.07510
   category: digital-marketing
   subcategory: empirical
   authors:
@@ -406445,7 +406445,7 @@ papers:
 - title: 'Pixie: A Context-Aware Multi-Agent Multi-Modal Large Language Models (LLM)
     Architecture for Digital Marketing'
   date: 2026-11
-  url: https://arxiv.org/abs/2611.10016v1
+  url: https://arxiv.org/abs/2611.10016
   category: ai-marketing
   subcategory: empirical
   authors:
@@ -406474,7 +406474,7 @@ papers:
     needs.
 - title: 'Market-Conditioned JEPA: Learning from Unpredictable Market Shocks'
   date: 2026-11
-  url: https://arxiv.org/abs/2611.13572v1
+  url: https://arxiv.org/abs/2611.13572
   category: ai-marketing
   subcategory: empirical
   authors:
@@ -406511,7 +406511,7 @@ papers:
 - title: 'Approximate Recall, Approximate Forecasts: Recall as a Diagnostic for LLM
     Forecasting Errors'
   date: 2026-11
-  url: https://arxiv.org/abs/2611.10891v1
+  url: https://arxiv.org/abs/2611.10891
   category: ai-marketing
   subcategory: empirical
   authors:
@@ -406537,7 +406537,7 @@ papers:
 - title: 'Adaptive Auto-Harness: Sustained Self-Improvement for Agentic System Deployment
     on Open-Ended Task Streams'
   date: 2026-06
-  url: https://arxiv.org/abs/2606.01770v3
+  url: https://arxiv.org/abs/2606.01770
   category: ai-marketing
   subcategory: empirical
   authors:
@@ -406565,7 +406565,7 @@ papers:
     earlier gains through revision of accumulated knowledge. Code: https://github.com/A-EVO-Lab/a-evolve.'
 - title: Enhancing Stock Market Information Retrieval with Retrieval-Augmented Generation
   date: 2026-11
-  url: https://arxiv.org/abs/2611.03747v1
+  url: https://arxiv.org/abs/2611.03747
   category: ai-marketing
   subcategory: empirical
   authors:
@@ -406598,7 +406598,7 @@ papers:
 - title: Economic Benefits of Cross-Border Electricity Trade and Domestic Electricity
     Production in Switzerland
   date: 2026-11
-  url: https://arxiv.org/abs/2611.13866v1
+  url: https://arxiv.org/abs/2611.13866
   category: consumer-behavior
   subcategory: empirical
   authors:
@@ -406628,7 +406628,7 @@ papers:
     EUR 7 billion.
 - title: Optimal climate policy in incomplete electricity markets
   date: 2026-10
-  url: https://arxiv.org/abs/2610.41103v1
+  url: https://arxiv.org/abs/2610.41103
   category: consumer-behavior
   subcategory: empirical
   authors:
@@ -406659,18 +406659,18 @@ papers:
     leads to cases where subsidies are more economically efficient.
 - title: 'Understanding adaptation to digital transformation: evidence from Indian
     advertising industry'
-  date: ''
+  date: '2026-10'
   url: https://europepmc.org/article/pmc/PMC13751470
   category: consumer-behavior
   subcategory: empirical
   authors:
   - Joshi P
   - Lakshmikantha N
-  venue: PMC
+  venue: Frontiers in Sociology
 - title: 'From Simulation to Sustainable Urban Mobility: A Purpose-Driven Framework
     for Advanced EV Charging Technology Transfer'
   date: 2026-11
-  url: https://arxiv.org/abs/2611.03135v1
+  url: https://arxiv.org/abs/2611.03135
   category: digital-marketing
   subcategory: empirical
   authors:
@@ -406701,7 +406701,7 @@ papers:
     EV charging technologies in smart city contexts.
 - title: Reconstructing Missing Mandi Prices in North-East India with Regional Factors
   date: 2026-10
-  url: https://arxiv.org/abs/2610.39949v1
+  url: https://arxiv.org/abs/2610.39949
   category: digital-marketing
   subcategory: empirical
   authors:
@@ -406731,7 +406731,7 @@ papers:
 - title: Device-Induced Mobility Heterogeneity and Its Impact on Federated Next-Location
     Prediction
   date: 2026-10
-  url: https://arxiv.org/abs/2610.39791v1
+  url: https://arxiv.org/abs/2610.39791
   category: digital-marketing
   subcategory: empirical
   authors:
@@ -406764,7 +406764,7 @@ papers:
 - title: On-Chain Behavioral Signatures for Classifying Centralized Exchange Addresses
     on Ethereum Using Proof-of-Reserves
   date: 2026-10
-  url: https://arxiv.org/abs/2610.41888v1
+  url: https://arxiv.org/abs/2610.41888
   category: digital-marketing
   subcategory: empirical
   authors:
@@ -406796,7 +406796,7 @@ papers:
     research.
 - title: Taxonomizing Synthetic Data for Law
   date: 2026-11
-  url: https://arxiv.org/abs/2611.15489v1
+  url: https://arxiv.org/abs/2611.15489
   category: digital-marketing
   subcategory: empirical
   authors:
@@ -406830,7 +406830,7 @@ papers:
 - title: 'Before AI Agents Negotiate for Us: A Competitive Tournament of Rule-Based,
     Search, Optimization, Learned, and Language-Model Negotiators Under Scarcity'
   date: 2026-11
-  url: https://arxiv.org/abs/2611.15838v1
+  url: https://arxiv.org/abs/2611.15838
   category: ai-marketing
   subcategory: empirical
   authors:
@@ -406868,7 +406868,7 @@ papers:
 - title: 'HQNN-CL: Regime-Aware Hybrid Quantum Neural Network with Continual Learning
     for Financial Forecasting'
   date: 2026-11
-  url: https://arxiv.org/abs/2611.02091v1
+  url: https://arxiv.org/abs/2611.02091
   category: ai-marketing
   subcategory: empirical
   authors:
@@ -406900,7 +406900,7 @@ papers:
     learning and continual adaptation under heterogeneous market conditions, regime-wise.'
 - title: Large Language Models for Forecasting of Electricity Price Spikes
   date: 2026-11
-  url: https://arxiv.org/abs/2611.04354v1
+  url: https://arxiv.org/abs/2611.04354
   category: ai-marketing
   subcategory: empirical
   authors:
@@ -406935,7 +406935,7 @@ papers:
 - title: Track or Follow? A Jev-Compatible Multi-Agent Trading System When Web News
     Lags the Market
   date: 2026-11
-  url: https://arxiv.org/abs/2611.10414v1
+  url: https://arxiv.org/abs/2611.10414
   category: ai-marketing
   subcategory: empirical
   authors:
@@ -406969,7 +406969,7 @@ papers:
 - title: 'AStockArena: Beyond Returns, Can We Entrust Real Capital to the Decisions
     of Financial Agents?'
   date: 2026-10
-  url: https://arxiv.org/abs/2611.00515v1
+  url: https://arxiv.org/abs/2611.00515
   category: ai-marketing
   subcategory: empirical
   authors:
@@ -407001,7 +407001,7 @@ papers:
 - title: 'FinCutBench: A Continually Updated Benchmark for Measuring the Temporal
     Boundaries of LLM Financial Knowledge'
   date: 2026-11
-  url: https://arxiv.org/abs/2611.11588v2
+  url: https://arxiv.org/abs/2611.11588
   category: ai-marketing
   subcategory: empirical
   authors:
@@ -407033,7 +407033,7 @@ papers:
     evaluation, supporting evaluation-window selection and result interpretation.
 - title: 'TradeGauntlet: Evaluating Compliance Controls for Autonomous Trading Agents'
   date: 2026-11
-  url: https://arxiv.org/abs/2611.18493v1
+  url: https://arxiv.org/abs/2611.18493
   category: ai-marketing
   subcategory: empirical
   authors:
@@ -407067,7 +407067,7 @@ papers:
 - title: 'A Push Down the Mountain: Framing Effects and Internal State Interventions
     on Collusive Behavior in a Long-Horizon LLM Agent'
   date: 2026-11
-  url: https://arxiv.org/abs/2611.17515v1
+  url: https://arxiv.org/abs/2611.17515
   category: ai-marketing
   subcategory: empirical
   authors:
@@ -407097,7 +407097,7 @@ papers:
 - title: 'Optimizing Multi-Tier Intermediation in Programmatic Advertising: A DAG-Based
     Mechanism for Supply Path Optimization'
   date: 2026-11
-  url: https://arxiv.org/abs/2611.11651v1
+  url: https://arxiv.org/abs/2611.11651
   category: ai-marketing
   subcategory: empirical
   authors:
@@ -407121,7 +407121,7 @@ papers:
 - title: 'TailDART: Compute-Efficient Foundation Models for Financial Time-Series
     Forecasting'
   date: 2026-11
-  url: https://arxiv.org/abs/2611.09176v1
+  url: https://arxiv.org/abs/2611.09176
   category: ai-marketing
   subcategory: empirical
   authors:
@@ -407148,7 +407148,7 @@ papers:
     demonstrating superior error resilience in high-volatility regimes.'
 - title: 'Anduin: A sybil-resistant agentic marketplace reputation system'
   date: 2026-11
-  url: https://arxiv.org/abs/2611.05586v1
+  url: https://arxiv.org/abs/2611.05586
   category: ai-marketing
   subcategory: empirical
   authors:
@@ -407175,7 +407175,7 @@ papers:
     rule (collaborative filtering).'
 - title: Decision Models as Scalable Economic Surrogates that Capture Human Variation
   date: 2026-11
-  url: https://arxiv.org/abs/2611.05553v1
+  url: https://arxiv.org/abs/2611.05553
   category: ai-marketing
   subcategory: empirical
   authors:
@@ -407202,7 +407202,7 @@ papers:
     economic simulations more feasible.'
 - title: Circumventing the Computational Hardness of Computational Arbitrage
   date: 2026-10
-  url: https://arxiv.org/abs/2610.40831v1
+  url: https://arxiv.org/abs/2610.40831
   category: ai-marketing
   subcategory: empirical
   authors:
@@ -407233,7 +407233,7 @@ papers:
 - title: 'ID2Pattern: Pretraining Generalizable Identity Behavior Patterns for Transaction
     Risk Foundation Models'
   date: 2026-10
-  url: https://arxiv.org/abs/2610.41988v1
+  url: https://arxiv.org/abs/2610.41988
   category: ai-marketing
   subcategory: empirical
   authors:
@@ -407265,7 +407265,7 @@ papers:
     to generalize to new users and markets.
 - title: Does Frontier AI Strengthen Cyber Defense? Evidence from Project Glasswing
   date: 2026-11
-  url: https://arxiv.org/abs/2611.06629v1
+  url: https://arxiv.org/abs/2611.06629
   category: ai-marketing
   subcategory: empirical
   authors:
@@ -407292,7 +407292,7 @@ papers:
     firms in different countries.'
 - title: 'TIDE: Tree-Induced Fine-Grained Diagnostic Evaluation from Model Behaviors'
   date: 2026-10
-  url: https://arxiv.org/abs/2610.29985v1
+  url: https://arxiv.org/abs/2610.29985
   category: ai-marketing
   subcategory: empirical
   authors:
@@ -407323,7 +407323,7 @@ papers:
 - title: 'Koi: Evidence-Guided, Self-Calibrating Planning for Multi-Cloud, Heterogeneous
     LLM Inference Fleets'
   date: 2026-10
-  url: https://arxiv.org/abs/2610.24355v1
+  url: https://arxiv.org/abs/2610.24355
   category: ai-marketing
   subcategory: empirical
   authors:
@@ -407357,7 +407357,7 @@ papers:
     70.8.'
 - title: Creative Product Design under Brand Image Constraints
   date: 2026-11
-  url: https://arxiv.org/abs/2611.17762v1
+  url: https://arxiv.org/abs/2611.17762
   category: ai-marketing
   subcategory: empirical
   authors:
@@ -407389,7 +407389,7 @@ papers:
     design generation under brand image constraints.
 - title: 'Thinking Fast, Trading Late: System One Decision Models vs the Market'
   date: 2026-11
-  url: https://arxiv.org/abs/2611.03985v1
+  url: https://arxiv.org/abs/2611.03985
   category: ai-marketing
   subcategory: empirical
   authors: []
@@ -407416,7 +407416,7 @@ papers:
     market reads the news first.'
 - title: Online-Adaptive Fuzzy Cognitive Maps for Neuro-symbolic Financial Forecasting
   date: 2026-11
-  url: https://arxiv.org/abs/2611.13388v1
+  url: https://arxiv.org/abs/2611.13388
   category: ai-marketing
   subcategory: empirical
   authors:
@@ -407445,7 +407445,7 @@ papers:
     to 85.7% on the state-directional accuracy.'
 - title: 'A Compute Center Anyone Can Join: A Peer-to-Peer System for AI Inference'
   date: 2026-11
-  url: https://arxiv.org/abs/2611.01865v1
+  url: https://arxiv.org/abs/2611.01865
   category: ai-marketing
   subcategory: empirical
   authors:
@@ -407476,7 +407476,7 @@ papers:
     be a building; it can be a protocol that anyone can join.'
 - title: Benchmarking Forecasting Agents on Yesterday's Tomorrows
   date: 2026-10
-  url: https://arxiv.org/abs/2610.40940v1
+  url: https://arxiv.org/abs/2610.40940
   category: ai-marketing
   subcategory: empirical
   authors:
@@ -407509,7 +407509,7 @@ papers:
 - title: 'LiveSearch: Questions as Executable Verifier Code for a Live Benchmark of
     Professional-Source Financial Search Agents'
   date: 2026-10
-  url: https://arxiv.org/abs/2610.37166v2
+  url: https://arxiv.org/abs/2610.37166
   category: ai-marketing
   subcategory: empirical
   authors:
@@ -407542,7 +407542,7 @@ papers:
     by aggregate accuracy.'
 - title: Who Moved the Frontier? Paying Open Frontier Challenges with Free Identities
   date: 2026-11
-  url: https://arxiv.org/abs/2611.14974v1
+  url: https://arxiv.org/abs/2611.14974
   category: ai-marketing
   subcategory: empirical
   authors:
@@ -407572,7 +407572,7 @@ papers:
     rule our results would support.'
 - title: Test-Time Communication in Trading Agent Swarms
   date: 2026-10
-  url: https://arxiv.org/abs/2610.37448v1
+  url: https://arxiv.org/abs/2610.37448
   category: ai-marketing
   subcategory: empirical
   authors:
@@ -407605,7 +407605,7 @@ papers:
     to a no-peer baseline.'
 - title: 'FIDES-Live: Evaluating Behavioral Concordance in Sequential Trading Agents'
   date: 2026-10
-  url: https://arxiv.org/abs/2610.36476v1
+  url: https://arxiv.org/abs/2610.36476
   category: ai-marketing
   subcategory: empirical
   authors:
@@ -407639,7 +407639,7 @@ papers:
 - title: Real Computation or Merely Naming? A Pre-Registered Mechanism Audit of 25
     Cognitive-Architecture Modules in an LLM-Based Agent System
   date: 2026-10
-  url: https://arxiv.org/abs/2610.41604v1
+  url: https://arxiv.org/abs/2610.41604
   category: ai-marketing
   subcategory: empirical
   authors:
@@ -407673,7 +407673,7 @@ papers:
 - title: 'Investor''s Last Exam: Can AI Agents Do Equity Investment Without Seeing
     the Future?'
   date: 2026-10
-  url: https://arxiv.org/abs/2610.38342v1
+  url: https://arxiv.org/abs/2610.38342
   category: ai-marketing
   subcategory: empirical
   authors:
@@ -407707,7 +407707,7 @@ papers:
     foundation for training and evaluating financial agents.
 - title: 'Seeing Like a Shopper: Validating Vision-Language Models as Synthetic Consumers'
   date: 2026-10
-  url: https://arxiv.org/abs/2611.09977v1
+  url: https://arxiv.org/abs/2611.09977
   category: ai-marketing
   subcategory: empirical
   authors:
@@ -407742,7 +407742,7 @@ papers:
 - title: 'Beyond Named Mechanisms: Economic Institutions as a Design Space for Artificial
     Agents'
   date: 2026-11
-  url: https://arxiv.org/abs/2611.15017v1
+  url: https://arxiv.org/abs/2611.15017
   category: ai-marketing
   subcategory: empirical
   authors:
@@ -407776,7 +407776,7 @@ papers:
 - title: Aligned, Conflicting, or Unspecified? A Diagnostic Benchmark for Multimodal
     Time Series Forecasting
   date: 2026-11
-  url: https://arxiv.org/abs/2611.17680v1
+  url: https://arxiv.org/abs/2611.17680
   category: ai-marketing
   subcategory: empirical
   authors:
@@ -407810,7 +407810,7 @@ papers:
 - title: 'Cross-Lingual Reusability of LLM Pipelines: Financial Extraction, Multilingual
     Reasoning, and Semantic Screening'
   date: 2026-10
-  url: https://arxiv.org/abs/2610.27043v1
+  url: https://arxiv.org/abs/2610.27043
   category: ai-marketing
   subcategory: empirical
   authors:
@@ -407845,7 +407845,7 @@ papers:
     nor self-reported confidence reliably predicts cross-lingual accuracy.'
 - title: 'StockASkill: A Local-First AgentSkill for Intelligent Stock Selection'
   date: 2026-11
-  url: https://arxiv.org/abs/2611.09528v1
+  url: https://arxiv.org/abs/2611.09528
   category: ai-marketing
   subcategory: empirical
   authors:
@@ -407879,7 +407879,7 @@ papers:
 - title: Can We Stop the Backtest Yet? Anytime-Valid Promotion Tests for Adaptive
     Financial Research Agents
   date: 2026-11
-  url: https://arxiv.org/abs/2611.03384v1
+  url: https://arxiv.org/abs/2611.03384
   category: ai-marketing
   subcategory: empirical
   authors:
@@ -407915,7 +407915,7 @@ papers:
     LaTeX editing, author and venue metadata, compilation, and layout checks.
 - title: A Smart Instant Book Filter Model based on Dual-Objective Optimization
   date: 2026-10
-  url: https://arxiv.org/abs/2610.36287v1
+  url: https://arxiv.org/abs/2610.36287
   category: ai-marketing
   subcategory: empirical
   authors:
@@ -407952,7 +407952,7 @@ papers:
 - title: 'AllPath: Layered Verification for a Deployed, Self-Revising LLM Trading
     Agent under Human-Gated and Autonomous Regimes'
   date: 2026-10
-  url: https://arxiv.org/abs/2610.26662v1
+  url: https://arxiv.org/abs/2610.26662
   category: ai-marketing
   subcategory: empirical
   authors:
@@ -407987,7 +407987,7 @@ papers:
     and a production incident taxonomy, none observable in a backtest.'
 - title: The Control Layer Behind Rule-Following Agents Trading Across Market Conditions
   date: 2026-10
-  url: https://arxiv.org/abs/2610.26324v2
+  url: https://arxiv.org/abs/2610.26324
   category: ai-marketing
   subcategory: empirical
   authors:
@@ -408025,7 +408025,7 @@ papers:
 - title: When Does a Recommendation Spark Curiosity? Theory, Measurement, and Field
     Evidence
   date: 2026-11
-  url: https://arxiv.org/abs/2611.14938v1
+  url: https://arxiv.org/abs/2611.14938
   category: consumer-behavior
   subcategory: empirical
   authors:
@@ -408060,7 +408060,7 @@ papers:
 - title: 'Accuracy Is Not Welfare: Evaluating AI Buyers under Strategic Price Complexity
     in a Synthetic Duopoly'
   date: 2026-11
-  url: https://arxiv.org/abs/2611.16471v1
+  url: https://arxiv.org/abs/2611.16471
   category: consumer-behavior
   subcategory: empirical
   authors:
@@ -408080,7 +408080,7 @@ papers:
 - title: 'Factors Influencing Rural Female Workforce Participation in India, 2017-
     2025: An Econometric Analysis Using District-Level Panel Data'
   date: 2026-11
-  url: https://arxiv.org/abs/2611.15430v1
+  url: https://arxiv.org/abs/2611.15430
   category: consumer-behavior
   subcategory: empirical
   authors:
@@ -408106,7 +408106,7 @@ papers:
 - title: Systematic Evaluation of Training Data Generation Strategies for Machine
     Learning-Based Molecular and Materials Property Prediction
   date: 2026-11
-  url: https://arxiv.org/abs/2611.16792v1
+  url: https://arxiv.org/abs/2611.16792
   category: ai-marketing
   subcategory: measurement
   authors:
@@ -408132,7 +408132,7 @@ papers:
     guidelines for selecting data acquisition strategies under a given labelling budget.
 - title: A Reliability Study of Explainable AI for Freight Mode Classification
   date: 2026-11
-  url: https://arxiv.org/abs/2611.15716v1
+  url: https://arxiv.org/abs/2611.15716
   category: ai-marketing
   subcategory: measurement
   authors:
@@ -408166,7 +408166,7 @@ papers:
     decisions.
 - title: Metamorphic Testing for Evaluating Robustness of Sentiment Analysis Models
   date: 2026-11
-  url: https://arxiv.org/abs/2611.02248v1
+  url: https://arxiv.org/abs/2611.02248
   category: ai-marketing
   subcategory: measurement
   authors:
@@ -408199,7 +408199,7 @@ papers:
     $RbSn_{0.5}Ge_{0.5}I_{3}$ solar cells from temperature- and illumination-dependent
     electrical measurements
   date: 2026-11
-  url: https://arxiv.org/abs/2611.16750v1
+  url: https://arxiv.org/abs/2611.16750
   category: ai-marketing
   subcategory: measurement
   authors:
@@ -408229,7 +408229,7 @@ papers:
 - title: 'ACAM-J-MARS: Multi-Atlas Riemannian Spectral Representations for Decoding
     Advanced Meditation States from fMRI'
   date: 2026-10
-  url: https://arxiv.org/abs/2610.39171v1
+  url: https://arxiv.org/abs/2610.39171
   category: ai-marketing
   subcategory: measurement
   authors:
@@ -408264,7 +408264,7 @@ papers:
 - title: 'Statistical Inference under Performativity: From Policy Feedback to Self-Evolving
     Systems'
   date: 2026-10
-  url: https://arxiv.org/abs/2611.00438v1
+  url: https://arxiv.org/abs/2611.00438
   category: ai-marketing
   subcategory: measurement
   authors:
@@ -408301,7 +408301,7 @@ papers:
 - title: 'Comparative Strategies for Handling Imbalanced QSAR Regression: A Case Study
     on hERG Activity Prediction'
   date: 2026-11
-  url: https://arxiv.org/abs/2611.01709v1
+  url: https://arxiv.org/abs/2611.01709
   category: ai-marketing
   subcategory: measurement
   authors:
@@ -408330,7 +408330,7 @@ papers:
 - title: 'The proton structure one mode at a time: a Neural Tangent Kernel analysis
     of a DIS fit'
   date: 2026-10
-  url: https://arxiv.org/abs/2610.36034v1
+  url: https://arxiv.org/abs/2610.36034
   category: ai-marketing
   subcategory: measurement
   authors:
@@ -408364,7 +408364,7 @@ papers:
 - title: 'Towards Myocardial Infarction Diagnosis: An Investigation into Machine Learning
     and Deep Learning Algorithms using ECG Data'
   date: 2026-10
-  url: https://arxiv.org/abs/2610.37709v1
+  url: https://arxiv.org/abs/2610.37709
   category: ai-marketing
   subcategory: measurement
   authors:
@@ -408395,7 +408395,7 @@ papers:
 - title: 'An Educated Guess: Deriving Statistically Aligned Gradient Estimates for
     Zeroth-Order Optimisation'
   date: 2026-11
-  url: https://arxiv.org/abs/2611.08712v1
+  url: https://arxiv.org/abs/2611.08712
   category: ai-marketing
   subcategory: measurement
   authors:
@@ -408426,7 +408426,7 @@ papers:
     to standard perturbation baselines and backpropagation.
 - title: A Random Matrix Analysis of Symmetric Tensor Unfolding
   date: 2026-11
-  url: https://arxiv.org/abs/2611.05137v1
+  url: https://arxiv.org/abs/2611.05137
   category: ai-marketing
   subcategory: measurement
   authors:
@@ -408455,7 +408455,7 @@ papers:
     of unfolding: square versus long.'
 - title: Accelerating SO(2)-Equivariant Materials Models through Low-Precision Emulation
   date: 2026-10
-  url: https://arxiv.org/abs/2610.35164v1
+  url: https://arxiv.org/abs/2610.35164
   category: ai-marketing
   subcategory: measurement
   authors:
@@ -408491,7 +408491,7 @@ papers:
 - title: Formalizing the Intrinsic Dimension of Objective Landscapes by a Generalized
     Notion of Co-dimension
   date: 2026-10
-  url: https://arxiv.org/abs/2610.39674v1
+  url: https://arxiv.org/abs/2610.39674
   category: ai-marketing
   subcategory: measurement
   authors:
@@ -408522,7 +408522,7 @@ papers:
 - title: 'RainCheck: Harnessing Historical Weather Data with Machine Learning for
     Rainfall Forecasting in Bangladesh'
   date: 2026-10
-  url: https://arxiv.org/abs/2610.38211v1
+  url: https://arxiv.org/abs/2610.38211
   category: ai-marketing
   subcategory: measurement
   authors:
@@ -408558,7 +408558,7 @@ papers:
 - title: Benchmarking Machine-Learning Classifiers for Neoantigen Immunogenicity Prediction
     and the Limits of SHAP Interpretability
   date: 2026-10
-  url: https://arxiv.org/abs/2611.00907v1
+  url: https://arxiv.org/abs/2611.00907
   category: ai-marketing
   subcategory: measurement
   authors: []
@@ -408591,7 +408591,7 @@ papers:
 - title: 'Bridging the Closed-World Gap: Interpretable Anomaly Detection via a Hybrid
     TSK-FCM Ensemble on the BETH Dataset'
   date: 2026-10
-  url: https://arxiv.org/abs/2610.30576v1
+  url: https://arxiv.org/abs/2610.30576
   category: ai-marketing
   subcategory: measurement
   authors:
@@ -408624,7 +408624,7 @@ papers:
 - title: Unit-Aware Differentially Private Quantum Machine Learning for Clinical and
     Wearable Health Data
   date: 2026-10
-  url: https://arxiv.org/abs/2610.28968v1
+  url: https://arxiv.org/abs/2610.28968
   category: ai-marketing
   subcategory: measurement
   authors:
@@ -408658,7 +408658,7 @@ papers:
 - title: 'Robust Remote ECG Monitoring under Energy Constraints: Anomaly Filtering
     versus Predictive Uncertainty'
   date: 2026-11
-  url: https://arxiv.org/abs/2611.01898v1
+  url: https://arxiv.org/abs/2611.01898
   category: ai-marketing
   subcategory: measurement
   authors:
@@ -408693,7 +408693,7 @@ papers:
     necessary.
 - title: 'WeatherDreamer: Learning a World Model from Multimodal Earth Observations'
   date: 2026-11
-  url: https://arxiv.org/abs/2611.18393v1
+  url: https://arxiv.org/abs/2611.18393
   category: ai-marketing
   subcategory: measurement
   authors:
@@ -408732,7 +408732,7 @@ papers:
 - title: 'InformedXRD: Reproducible Benchmarks and Physics-Informed Evaluation for
     Powder Diffraction Symmetry Classification'
   date: 2026-11
-  url: https://arxiv.org/abs/2611.01525v1
+  url: https://arxiv.org/abs/2611.01525
   category: ai-marketing
   subcategory: measurement
   authors:
@@ -408769,7 +408769,7 @@ papers:
     and checkpoints are released as shared infrastructure for PXRD-ML evaluation.'
 - title: 'DISCERN: Preserve at Write, Resolve at Read for Persistent LLM-Agent Memory'
   date: 2026-11
-  url: https://arxiv.org/abs/2611.15729v1
+  url: https://arxiv.org/abs/2611.15729
   category: ai-marketing
   subcategory: empirical
   authors:
@@ -408807,7 +408807,7 @@ papers:
 - title: 'CoReMem: Cost-Internalizing Memory for Successive Coding Tasks with Prospective
     Valuation'
   date: 2026-11
-  url: https://arxiv.org/abs/2611.17316v1
+  url: https://arxiv.org/abs/2611.17316
   category: ai-marketing
   subcategory: empirical
   authors: []
@@ -408834,7 +408834,7 @@ papers:
 - title: Counterexample-driven autonomous research with application to excess radiated
     energy in a Z-pinch
   date: 2026-11
-  url: https://arxiv.org/abs/2611.03721v2
+  url: https://arxiv.org/abs/2611.03721
   category: ai-marketing
   subcategory: empirical
   authors:
@@ -408865,7 +408865,7 @@ papers:
     plasma physics and demonstrate a new paradigm for physics research.'
 - title: Model-Free Runtime Measurement of Task-Relevant Information
   date: 2026-11
-  url: https://arxiv.org/abs/2611.14111v1
+  url: https://arxiv.org/abs/2611.14111
   category: ai-marketing
   subcategory: empirical
   authors:
@@ -408901,7 +408901,7 @@ papers:
     to complete required tasks.
 - title: Aligning AI Teams
   date: 2026-11
-  url: https://arxiv.org/abs/2611.17820v1
+  url: https://arxiv.org/abs/2611.17820
   category: ai-marketing
   subcategory: empirical
   authors:
@@ -408934,7 +408934,7 @@ papers:
 - title: 'Don''t Just Trust Your Memory: Evidence-Linked Memory Reduces Memory-Induced
     Degradation in LLM Agents'
   date: 2026-11
-  url: https://arxiv.org/abs/2611.14320v1
+  url: https://arxiv.org/abs/2611.14320
   category: ai-marketing
   subcategory: empirical
   authors:
@@ -408966,7 +408966,7 @@ papers:
     Our code is available at https://github.com/yukyeongleee/wikitrace
 - title: 'Teaching the Harness: Student-Aware Skill Transfer for LLM Agents'
   date: 2026-11
-  url: https://arxiv.org/abs/2611.13144v1
+  url: https://arxiv.org/abs/2611.13144
   category: ai-marketing
   subcategory: empirical
   authors:
@@ -408996,7 +408996,7 @@ papers:
 - title: 'OGDA: Ontology-Grounded Data Agents for Reliable Analysis over Heterogeneous
     Data Lakes'
   date: 2026-11
-  url: https://arxiv.org/abs/2611.12114v1
+  url: https://arxiv.org/abs/2611.12114
   category: ai-marketing
   subcategory: empirical
   authors:
@@ -409028,7 +409028,7 @@ papers:
 - title: 'OutfitterBench: Evaluating LLM Agents on Long-Horizon Resource Allocation
     and Commitment Coordination'
   date: 2026-11
-  url: https://arxiv.org/abs/2611.17933v1
+  url: https://arxiv.org/abs/2611.17933
   category: ai-marketing
   subcategory: empirical
   authors:
@@ -409063,7 +409063,7 @@ papers:
 - title: 'Voluntary Servitude: Weaponized Safety Warning Mechanisms for Controlling
     AI Agents'
   date: 2026-11
-  url: https://arxiv.org/abs/2611.04393v1
+  url: https://arxiv.org/abs/2611.04393
   category: ai-marketing
   subcategory: empirical
   authors:
@@ -409097,7 +409097,7 @@ papers:
 - title: 'NIBench: benchmarking autonomous AI agents for execution, skill evolution
     and scientific judgment in neuroimaging'
   date: 2026-11
-  url: https://arxiv.org/abs/2611.15831v1
+  url: https://arxiv.org/abs/2611.15831
   category: ai-marketing
   subcategory: empirical
   authors:
@@ -409134,7 +409134,7 @@ papers:
     access to data does not always improve judgment.
 - title: 'RoboColosseum: Evaluating Physical Intelligence at Scale In-The-Wild'
   date: 2026-11
-  url: https://arxiv.org/abs/2611.02497v1
+  url: https://arxiv.org/abs/2611.02497
   category: ai-marketing
   subcategory: empirical
   authors:
