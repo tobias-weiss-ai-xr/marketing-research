@@ -1,21 +1,21 @@
 # Concept Graph Analysis
 
-**Generated:** 31 nodes, 275 edges, 1 components, 1 communities (modularity -3178.363). Edges = co-occurrence.
+**Generated:** 31 nodes, 275 edges, 1 components, 1 communities (modularity -3366.92). Edges = co-occurrence.
 
 ## Top hubs (by PageRank)
 
-- **framework** — PR 0.1523, degree 29, df 3458
-- **quantitative** — PR 0.0871, degree 28, df 1809
-- **qualitative** — PR 0.0777, degree 29, df 1326
-- **survey** — PR 0.0770, degree 27, df 1507
-- **Surveys, Trends & Meta-Studies** — PR 0.0664, degree 18, df 2362
-- **case study** — PR 0.0614, degree 27, df 1246
-- **AI & Marketing** — PR 0.0612, degree 19, df 3714
-- **literature review** — PR 0.0552, degree 29, df 1117
-- **Digital & Performance Marketing** — PR 0.0416, degree 18, df 1853
-- **Brand Strategy & Management** — PR 0.0412, degree 18, df 1831
-- **Consumer Behavior & Psychology** — PR 0.0368, degree 17, df 1909
-- **Social Media & Creator Marketing** — PR 0.0367, degree 18, df 2008
+- **framework** — PR 0.1529, degree 29, df 3567
+- **quantitative** — PR 0.0871, degree 28, df 1860
+- **qualitative** — PR 0.0778, degree 29, df 1375
+- **survey** — PR 0.0766, degree 27, df 1542
+- **AI & Marketing** — PR 0.0652, degree 19, df 4029
+- **Surveys, Trends & Meta-Studies** — PR 0.0647, degree 18, df 2362
+- **case study** — PR 0.0604, degree 27, df 1259
+- **literature review** — PR 0.0546, degree 29, df 1137
+- **Digital & Performance Marketing** — PR 0.0432, degree 18, df 1960
+- **Brand Strategy & Management** — PR 0.0402, degree 18, df 1831
+- **Consumer Behavior & Psychology** — PR 0.0360, degree 17, df 1915
+- **Social Media & Creator Marketing** — PR 0.0358, degree 18, df 2008
 
 ## Bridge nodes (high betweenness — connect clusters)
 
@@ -32,7 +32,7 @@
 
 ## Bridge edges (high edge-betweenness)
 
-- framework ↔ open access (weight 2, EB 6.8167)
+- framework ↔ open access (weight 3, EB 6.8167)
 - literature review ↔ open access (weight 4, EB 6.8167)
 - qualitative ↔ open access (weight 2, EB 6.8167)
 - benchmark ↔ open access (weight 2, EB 4.4)
