@@ -1,6 +1,6 @@
 # 📚 Paper list
 
-17554 papers · generated from `papers.yaml` — do not edit by hand.
+17559 papers · generated from `papers.yaml` — do not edit by hand.
 
 
 - [📚 AI & Marketing](#ai-&-marketing)
@@ -2571,6 +2571,7 @@
 - [2025] **IBM Watson Advertising Revolutionizes Brand Engagement By Delivering Personalized AI-Driven Marketing Experiences** [[paper](https://doi.org/10.1109/iccsp64183.2025.11089251)]
 - [2025] **Multimodal Sentiment Analysis Approach Combining Transfer Learning and Generative AI of E-Commerce Product Reviews** [[paper](https://doi.org/10.1109/icera66156.2025.11087376)]
 - [2025] **Understanding Generative AI Implementation in Digital Advertising Among Retail SMEs in Pakistan** *Advances in computational intelligence and robotics book series* [[paper](https://doi.org/10.4018/979-8-3373-4327-3.ch007)]
+- [2025] **AI is the Strategy: From Agentic AI to Autonomous Business Models onto Strategy in the Age of AI** *arXiv (Cornell University)* [[paper](https://arxiv.org/abs/2506.17339)]
 - [2025] **Artificial Intelligence in Content Creation** *International Journal For Multidisciplinary Research* [[paper](https://doi.org/10.36948/ijfmr.2025.v07i03.45053)]
 - [2025] **Creativity, Ethics, and Regulation in the Age of Generative AI** *Advances in marketing, customer relationship management, and e-services book series* [[paper](https://doi.org/10.4018/979-8-3693-3799-8.ch003)]
 - [2025] **From Content Automation to Capability Trap: Rethinking Marketing Capabilities in the Era of Generative AI** *Manexia Journal of Business Management and Creative Economy* [[paper](https://doi.org/10.66203/manexia.01203)]
@@ -2667,6 +2668,7 @@
 - [2024] **The Impact of AI-Driven Personalization on Consumer Behavior and Brand Engagement in Online Marketing** *Studies in systems, decision and control* [[paper](https://doi.org/10.1007/978-3-031-67890-5_43)]
 - [2024] **The Role Of Artificial Intelligence In Enhancing Business Innovation And Creativity In The Cosmetics Industry Of Dubai** *Asian Journal of Logistics Management* [[paper](https://doi.org/10.14710/ajlm.2024.24556)]
 - [2024] **Unlocking artificial intelligence for strategic market development and business growth: innovations, opportunities, and future directions** *Edelweiss Applied Science and Technology* [[paper](https://doi.org/10.55214/25768484.v8i6.3263)]
+- [2024] **Transforming Business with Generative AI: Research, Innovation, Market Deployment and Future Shifts in Business Models** *arXiv (Cornell University)* [[paper](https://arxiv.org/abs/2411.14437)]
 - [2024] **Advancements and Applications of Artificial Intelligence in Pharmaceutical Sciences: A Comprehensive Review** *Iranian journal of pharmaceutical research* [[paper](https://doi.org/10.5812/ijpr-150510)]
 - [2024] **Applications of ChatGPT and generative artificial intelligence in transforming the future of various business sectors** [[paper](https://doi.org/10.70593/978-81-981367-8-7_1)]
 - [2024] **Artificial Intelligence in Ethical Business Decision Making** *Advances in computational intelligence and robotics book series* [[paper](https://doi.org/10.4018/979-8-3693-4322-7.ch010)]
@@ -2703,6 +2705,7 @@
 - [2024] **An Exploration of Consumer Engagement Strategies Through the Lens of Artificial Intelligence in Marketing Personalization** *Advances in marketing, customer relationship management, and e-services book series* [[paper](https://doi.org/10.4018/979-8-3693-7122-0.ch008)]
 - [2024] **Personalization and Customization Strategies With AI in Service Marketing** *Advances in marketing, customer relationship management, and e-services book series* [[paper](https://doi.org/10.4018/979-8-3693-7122-0.ch024)]
 - [2024] **Steering Generative AI Toward Beneficence** *Advances in information security, privacy, and ethics book series* [[paper](https://dx.doi.org/10.4018/979-8-3693-5298-4.ch014)]
+- [2024] **AI-Driven Business Model Innovation: Pioneering New Frontiers in Value Creation** *Springer (book chapter)* [[paper](https://doi.org/10.1007/978-3-031-57511-2_10)]
 - [2024] **Artificial intelligence in digital marketing** *SCIENTIA FRUCTUOSA* [[paper](https://doi.org/10.31617/1.2024(155)04)]
 - [2024] **Artificial Intelligence-Powered Customer Experience Management (Moving from Mass to Hyper-Personalization in light of Relationship Marketing)** *International Journal for Scientific Research* [[paper](https://dx.doi.org/10.59992/ijsr.2024.v3n6p9)]
 - [2024] **Developing artificial intelligence enabled Marketing 4.0 framework: an Industry 4.0 perspective** *Qualitative Market Research An International Journal* [[paper](https://doi.org/10.1108/qmr-06-2023-0086)]
@@ -3004,6 +3007,7 @@
 - [2025] **Role of AI in Social Media Marketing – A Study on Enhancement of Customer E Experience** *Advanced International Journal for Research* [[paper](https://doi.org/10.63363/aijfr.2025.v06i06.2759)]
 - [2025] **The Impact of Artificial Intelligence on Modern Marketing Strategies: A Conceptual Study** *International Journal of Advanced Research in Commerce Management & Social Science* [[paper](https://doi.org/10.62823/ijarcmss/8.4(i).8262)]
 - [2025] **ARTIFICIAL INTELLIGENCE IN INTERNATIONAL BUSINESS** *Black Sea Economic Studies* [[paper](https://doi.org/10.32782/bses.96-46)]
+- [2025] **A systematic review of AI-driven business models for advancing Sustainable Development Goals** *Array* [[paper](https://doi.org/10.1016/j.array.2025.100539)]
 - [2025] **AI-Driven Marketing Personalization** *Account and Financial Management Journal* [[paper](https://doi.org/10.47191/afmj/v10i11.04)]
 - [2025] **Artificial Intelligence in Green Marketing: A Systematic Literature Review** *Sustainability* [[paper](https://doi.org/10.3390/su172210382)]
 - [2025] **Investigating How Perception, Opportunities, and Challenges of AI-Powered Chatbots Influence Customer Engagement and Future Acceptance** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.17658144)]
@@ -3371,6 +3375,7 @@
 - [2025] **Technological Innovation in Digital Brand Management: Leveraging Artificial Intelligence and Immersive Experiences** *Journal of Research Innovation and Technologies* [[paper](https://doi.org/10.57017/jorit.v4.2(8).06)]
 - [2025] **The Effects of Chatbot Gender on Consumer Buying Intention for Products: Human-AI Interactions in the E-Commerce Context** *University of Chicago* [[paper](https://doi.org/10.6082/fnmzg-vmt37)]
 - [2025] **The Impact of AI-Enhanced Brand Image on Consumer Purchase Intention: A Comparative Study** *International Scientific Journal of Engineering and Management* [[paper](https://doi.org/10.55041/isjem04422)]
+- [2025] **The Role of Artificial Intelligence in Business Model Innovation of Digital Platform Enterprises** *Systems* [[paper](https://doi.org/10.3390/systems13070507)]
 - [2025] **AI-Driven Robotic Marketing** *Advances in computational intelligence and robotics book series* [[paper](https://doi.org/10.4018/979-8-3373-1867-7.ch005)]
 - [2025] **Artificial Intelligence and Change in the Media Industry: Opportunities, Challenges, and Ethical Considerations** *Communications in Humanities Research* [[paper](https://doi.org/10.54254/2753-7064/2025.22842)]
 - [2025] **Artificial Intelligence in Scalable Content Creation for Micro-influencer Marketing Agencies** *Asian Journal of Research in Computer Science* [[paper](https://doi.org/10.9734/ajrcos/2025/v18i6692)]

@@ -1,27 +1,27 @@
 # Trends (12-Month View)
 
 **Generated:** 2026-11-29  
-**Window:** since 2025-11 — 12511 of 17554 papers
+**Window:** since 2025-11 — 12512 of 17559 papers
 
 ## 🔥 Keyword Bursts
 
 | Keyword | Recent | Total | Burst |
 |---------|--------|-------|-------|
-| agentic | 223 | 229 | 1.4× |
+| agentic | 223 | 230 | 1.4× |
 | world model | 11 | 11 | 1.4× |
 | teaming | 3 | 3 | 1.4× |
 | deep rl | 1 | 1 | 1.4× |
 | survey | 1725 | 1855 | 1.3× |
-| policy | 995 | 1082 | 1.3× |
-| agent | 938 | 1018 | 1.3× |
-| imitation | 562 | 615 | 1.3× |
+| policy | 996 | 1084 | 1.3× |
+| agent | 938 | 1019 | 1.3× |
+| imitation | 563 | 616 | 1.3× |
 | causal | 444 | 480 | 1.3× |
 | planning | 443 | 488 | 1.3× |
 | benchmark | 367 | 388 | 1.3× |
 | uncertainty | 282 | 297 | 1.3× |
 | transfer | 218 | 232 | 1.3× |
-| autonomous | 208 | 233 | 1.3× |
 | memory | 165 | 177 | 1.3× |
+| diffusion | 156 | 175 | 1.3× |
 
 ## 📈 Fastest-Growing Cells
 

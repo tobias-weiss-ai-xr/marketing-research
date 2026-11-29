@@ -108,15 +108,15 @@ This repo is designed to be driven by coding agents (OpenCode, Claude Code, …)
 
 ## 📊 Corpus Statistics
 
-**17,554 papers** across **11 categories**.
-Sources: **arXiv** 1429 (8%) · **DOI** 14408 (82%) · **Other** 1717 (10%).
+**17,559 papers** across **11 categories**.
+Sources: **arXiv** 1431 (8%) · **DOI** 14411 (82%) · **Other** 1717 (10%).
 Full paper list: [GitHub Pages site](https://tobias-weiss-ai-xr.github.io/marketing-research).
 
 ### Top categories
 
 | Category | Papers | Recent | |
 |----------|--------|--------|-
-| AI & Marketing | **4024** | 2716 | ████████████ |
+| AI & Marketing | **4029** | 2717 | ████████████ |
 | Surveys, Trends & Meta-Studies | **2362** | 1923 | ███████░░░░░ |
 | Social Media & Creator Marketing | **2008** | 1482 | ██████░░░░░░ |
 | Digital & Performance Marketing | **1960** | 1451 | ██████░░░░░░ |
@@ -130,7 +130,7 @@ Full paper list: [GitHub Pages site](https://tobias-weiss-ai-xr.github.io/market
 
 ## 📚 Paper list
 
-All **17554 papers** (grouped by category, subcategory and year) live in **[PAPERS.md](PAPERS.md)** — kept out of this README to keep it readable.
+All **17559 papers** (grouped by category, subcategory and year) live in **[PAPERS.md](PAPERS.md)** — kept out of this README to keep it readable.
 
 Browsable alternatives:
 

@@ -173,6 +173,10 @@ guest lecture, the slides and demo live in [lecture/](lecture/README.md):
 
 ---
 
+## 7c. AI-driven business models track
+
+See [docs/students/ai_business_models_track.md](docs/students/ai_business_models_track.md) for a curated reading path (autonomous business models, GenAI transformation, SDG alignment) and suggested research angles.
+
 ## 7b. New: notebooks & export tools
 
 - Reproducible analysis: `notebooks/01_explore_corpus.ipynb`, `notebooks/02_gaps_and_topics.ipynb`

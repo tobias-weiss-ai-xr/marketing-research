@@ -1,7 +1,7 @@
 # Literature Review
 
 **Generated:** 2026-11-29  
-**Corpus:** 17,554 papers across 11 categories
+**Corpus:** 17,559 papers across 11 categories
 
 > Synthesis of the corpus. Category insights are grounded in title/abstract analysis of the papers themselves.
 
@@ -11,7 +11,7 @@
 
 | Rank | Category | Papers |
 |------|----------|--------|
-| 1 | AI & Marketing | 4024 |
+| 1 | AI & Marketing | 4029 |
 | 2 | Surveys, Trends & Meta-Studies | 2362 |
 | 3 | Social Media & Creator Marketing | 2008 |
 | 4 | Digital & Performance Marketing | 1960 |
@@ -21,7 +21,7 @@
 | 8 | Analytics, Attribution & Measurement | 642 |
 
 **Time span:** 1987–2026 (median year 2016)
-**Dominant aspects:** Empirical Studies (6990), Frameworks & Models (3205), Reviews & Surveys (2659)
+**Dominant aspects:** Empirical Studies (6990), Frameworks & Models (3208), Reviews & Surveys (2660)
 
 ---
 
@@ -35,7 +35,7 @@
 | Digital Marketing | 1960 | 1451 | 244 | +495% | 74% | 120.9 |
 | Consumer Behavior | 1915 | 1398 | 263 | +432% | 73% | 116.5 |
 | Cx Retail | 1360 | 964 | 241 | +300% | 71% | 80.3 |
-| Ai Marketing | 4024 | 2716 | 756 | +259% | 68% | 226.3 |
+| Ai Marketing | 4029 | 2717 | 759 | +258% | 67% | 226.4 |
 | Analytics | 642 | 400 | 170 | +135% | 62% | 33.3 |
 | Content Marketing | 591 | 347 | 170 | +104% | 59% | 28.9 |
 | B2B | 370 | 194 | 102 | +90% | 52% | 16.2 |
@@ -84,7 +84,7 @@
 
 ### AI & Marketing (`ai-marketing`)
 
-**Corpus size:** 4024 papers
+**Corpus size:** 4029 papers
 
 **Recent papers:**
 

@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "total_papers": 17554,
+    "total_papers": 17559,
     "generated_date": "2026-11-29",
     "last_paper_date": "2026-11",
     "first_paper_date": "1987-01",
@@ -15,11 +15,11 @@
     "analysis_window": {
       "last_12m_start": "2025-11"
     },
-    "recent_12m": 12511,
-    "prior_12m": 2803
+    "recent_12m": 12512,
+    "prior_12m": 2806
   },
   "by_category": {
-    "ai-marketing": 4024,
+    "ai-marketing": 4029,
     "analytics": 642,
     "b2b": 370,
     "brand": 1831,
@@ -32,11 +32,11 @@
     "survey": 2362
   },
   "by_subcategory": {
-    "case-study": 1742,
+    "case-study": 1743,
     "empirical": 6990,
-    "framework": 3205,
+    "framework": 3208,
     "measurement": 1647,
-    "review": 2659,
+    "review": 2660,
     "theory": 1311
   },
   "by_year": {
@@ -59,8 +59,8 @@
     "2021": 6,
     "2022": 2,
     "2023": 172,
-    "2024": 2496,
-    "2025": 2714,
+    "2024": 2498,
+    "2025": 2717,
     "2026": 12131
   },
   "by_cell": {
@@ -70,18 +70,18 @@
     "consumer-behavior/empirical": 836,
     "digital-marketing/empirical": 774,
     "brand/empirical": 680,
-    "ai-marketing/framework": 621,
+    "ai-marketing/framework": 624,
     "survey/review": 575,
     "ai-marketing/measurement": 482,
     "survey/framework": 469,
     "brand/framework": 426,
-    "ai-marketing/review": 418,
+    "ai-marketing/review": 419,
     "cx-retail/framework": 381,
     "consumer-behavior/framework": 348,
     "cx-retail/empirical": 328,
     "digital-marketing/framework": 317,
     "social-media/framework": 309,
-    "ai-marketing/case-study": 294,
+    "ai-marketing/case-study": 295,
     "digital-marketing/case-study": 294,
     "analytics/measurement": 288,
     "social-media/review": 286,
@@ -146,15 +146,15 @@
     },
     {
       "keyword": "framework",
-      "papers": 3575
+      "papers": 3576
     },
     {
       "keyword": "autonomous",
-      "papers": 208
+      "papers": 209
     },
     {
       "keyword": "model",
-      "papers": 4360
+      "papers": 4361
     },
     {
       "keyword": "method",
@@ -166,11 +166,11 @@
     },
     {
       "keyword": "scalable",
-      "papers": 151
+      "papers": 152
     },
     {
       "keyword": "system",
-      "papers": 3583
+      "papers": 3584
     }
   ],
   "momentum": [
@@ -243,13 +243,13 @@
     {
       "id": "ai-marketing",
       "name": "Ai Marketing",
-      "total": 4024,
-      "recent": 2716,
-      "prior": 756,
-      "growth_pct": 259.3,
-      "recent_share": 0.675,
-      "papers_per_month": 226.3,
-      "score": 326.8
+      "total": 4029,
+      "recent": 2717,
+      "prior": 759,
+      "growth_pct": 258.0,
+      "recent_share": 0.674,
+      "papers_per_month": 226.4,
+      "score": 325.4
     },
     {
       "id": "analytics",
@@ -302,8 +302,8 @@
       "2020": 1,
       "2021": 1,
       "2023": 79,
-      "2024": 590,
-      "2025": 779,
+      "2024": 592,
+      "2025": 782,
       "2026": 2573
     },
     "analytics": {
@@ -403,7 +403,7 @@
       "keyword": "survey",
       "recent": 1725,
       "total": 1855,
-      "burst_score": 1.3,
+      "burst_score": 1.31,
       "recent_share": 0.1379
     },
     {
@@ -415,22 +415,22 @@
     },
     {
       "keyword": "framework",
-      "recent": 3575,
-      "total": 4000,
+      "recent": 3576,
+      "total": 4001,
       "burst_score": 1.25,
-      "recent_share": 0.2857
+      "recent_share": 0.2858
     },
     {
       "keyword": "autonomous",
-      "recent": 208,
-      "total": 233,
+      "recent": 209,
+      "total": 235,
       "burst_score": 1.25,
-      "recent_share": 0.0166
+      "recent_share": 0.0167
     },
     {
       "keyword": "model",
-      "recent": 4360,
-      "total": 5050,
+      "recent": 4361,
+      "total": 5055,
       "burst_score": 1.21,
       "recent_share": 0.3485
     },
@@ -439,7 +439,7 @@
       "recent": 3141,
       "total": 3641,
       "burst_score": 1.21,
-      "recent_share": 0.2511
+      "recent_share": 0.251
     },
     {
       "keyword": "dataset",
@@ -450,57 +450,57 @@
     },
     {
       "keyword": "scalable",
-      "recent": 151,
-      "total": 178,
+      "recent": 152,
+      "total": 179,
       "burst_score": 1.19,
       "recent_share": 0.0121
     },
     {
       "keyword": "system",
-      "recent": 3583,
-      "total": 4271,
+      "recent": 3584,
+      "total": 4273,
       "burst_score": 1.18,
       "recent_share": 0.2864
     },
     {
       "keyword": "analysis",
-      "recent": 3806,
-      "total": 4588,
+      "recent": 3807,
+      "total": 4591,
       "burst_score": 1.16,
-      "recent_share": 0.3042
+      "recent_share": 0.3043
     },
     {
       "keyword": "human",
-      "recent": 1258,
-      "total": 1525,
+      "recent": 1259,
+      "total": 1527,
       "burst_score": 1.16,
       "recent_share": 0.1006
     },
     {
       "keyword": "review",
-      "recent": 2987,
-      "total": 3716,
+      "recent": 2988,
+      "total": 3717,
       "burst_score": 1.13,
-      "recent_share": 0.2387
+      "recent_share": 0.2388
     },
     {
       "keyword": "tool",
       "recent": 1665,
-      "total": 2125,
+      "total": 2126,
       "burst_score": 1.1,
       "recent_share": 0.1331
     },
     {
       "keyword": "novel",
       "recent": 423,
-      "total": 544,
+      "total": 546,
       "burst_score": 1.09,
       "recent_share": 0.0338
     }
   ],
   "source_breakdown": {
-    "arxiv": 1429,
-    "doi": 14408,
+    "arxiv": 1431,
+    "doi": 14411,
     "other": 1717
   },
   "venues": [
@@ -582,7 +582,7 @@
     },
     {
       "name": "arXiv (Cornell University)",
-      "papers": 54
+      "papers": 56
     }
   ],
   "gaps": {

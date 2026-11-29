@@ -414650,3 +414650,63 @@ papers:
     privacy, algorithmic bias, and transparency concerns, supported by a SWOT analysis
     and a structured comparison between traditional and AI-driven marketing approaches.'
   venue: ''
+- title: 'Transforming Business with Generative AI: Research, Innovation, Market Deployment and Future Shifts in Business Models'
+  date: 2024-11
+  url: https://arxiv.org/abs/2411.14437
+  category: ai-marketing
+  subcategory: framework
+  authors:
+  - Narotam Singh
+  - Vaibhav Chaudhary
+  - Nimisha Singh
+  - Neha Soni
+  - Amita Kapoor
+  abstract: This paper explores the transformative impact of Generative AI (GenAI) on the business landscape, examining its role in reshaping traditional business models, intensifying market competition, and fostering innovation. By applying the principles of Neo-Schumpeterian economics, the research analyses how GenAI is driving a new wave of creative destruction, leading to the emergence of novel business paradigms and value propositions. The findings reveal that GenAI enhances operational efficiency, facilitates product and service innovation, and creates new revenue streams, positioning it as a powerful catalyst for substantial shifts in business structures and strategies. However, the deployment of GenAI also presents significant challenges, including ethical concerns, regulatory demands, and the risk of job displacement. By addressing the multifarious nature of GenAI, this paper provides valuable insights for business leaders, policymakers, and researchers, guiding them towards a balanced and responsible integration of this transformative technology. Ultimately, GenAI is not merely a technological advancement but a driver of profound change, heralding a future where creativity, efficiency, and growth are redefined.
+  venue: arXiv (Cornell University)
+- title: 'AI is the Strategy: From Agentic AI to Autonomous Business Models onto Strategy in the Age of AI'
+  date: 2025-06
+  url: https://arxiv.org/abs/2506.17339
+  category: ai-marketing
+  subcategory: framework
+  authors:
+  - René Bohnsack
+  - Mickie de Wet
+  abstract: This article develops the concept of Autonomous Business Models (ABMs) as a distinct managerial and strategic logic in the age of agentic AI. While most firms still operate within human-driven or AI-augmented models, we argue that we are now entering a phase where agentic AI (systems capable of initiating, coordinating, and adapting actions autonomously) can increasingly execute the core mechanisms of value creation, delivery, and capture. This shift reframes AI not as a tool to support strategy, but as the strategy itself. Using two illustrative cases, an Israeli startup pursuing autonomy by design and a hypothetical reconfiguration of Ryanair as an AI-driven incumbent, we depict the evolution from augmented to autonomous business models. We show how ABMs reshape competitive advantage through agentic execution, continuous adaptation, and the gradual offloading of human decision-making. This transition introduces new forms of competition between AI-led firms, termed synthetic competition, where strategic interactions occur at rapid, machine-level speed and scale. It also challenges foundational assumptions in strategy, organizational design, and governance. By positioning agentic AI as the central actor in business model execution, the article invites us to rethink strategic management in an era where firms increasingly run themselves.
+  venue: arXiv (Cornell University)
+- title: The Role of Artificial Intelligence in Business Model Innovation of Digital Platform Enterprises
+  date: 2025-06
+  url: https://doi.org/10.3390/systems13070507
+  category: ai-marketing
+  subcategory: case-study
+  authors:
+  - Zhengang Zhang
+  - Yichen Kang
+  - Yushu Lu
+  - Peilun Li
+  abstract: 'The advancement of artificial intelligence (AI) offers new opportunities for business model innovation in digital platform enterprises. Despite growing interest in AI applications, the specific mechanisms through which digital platform firms leverage AI to drive business model innovation remain insufficiently explored, particularly from the integrated perspective of resource mobilization and organizational capability reconfiguration. To address this gap, this study conducts a single-case analysis of a highly successful digital platform enterprise in China. The findings reveal that AI technologies enable digital platform enterprises to develop organizational capabilities in intelligent connectivity, intelligent development, and intelligent governance. AI-enabled organizational capabilities evolve through three progressive stages: AI-assisted, AI-augmented, and AI-integrated. At each stage, these capabilities are shaped through different types of resource actions, namely entry-oriented resource patchwork, depth-oriented resource arrangements, and coordination-oriented resource orchestration. This study offers practical insights for digital platform enterprises seeking to leverage AI technologies for business model innovation.'
+  venue: Systems
+- title: 'AI-Driven Business Model Innovation: Pioneering New Frontiers in Value Creation'
+  date: 2024-07
+  url: https://doi.org/10.1007/978-3-031-57511-2_10
+  category: ai-marketing
+  subcategory: framework
+  authors:
+  - Annabeth Aagaard
+  - Christopher Tucci
+  abstract: This chapter delves into the transformative impact of AI on business model innovation, exploring how it redefines value creation and how it impacts nine common components of business models. It offers an in-depth examination of AI's role as a dynamic catalyst, reshaping strategic thinking and operational approaches within contemporary business landscapes. By presenting an archetype model, it delineates the strategic pathways through which companies evolve as they embed AI into their business modeling, underscoring AI's significant role in crafting novel value propositions, value creation, and redefining traditional business models. The analysis ventures beyond mere technological integration to highlight the imperative of adapting business strategies in the face of AI advancements, offering insights into leveraging AI for enduring competitive advantage.
+  venue: Springer (book chapter)
+- title: A systematic review of AI-driven business models for advancing Sustainable Development Goals
+  date: 2025-12
+  url: https://doi.org/10.1016/j.array.2025.100539
+  category: ai-marketing
+  subcategory: review
+  authors:
+  - MD. Azam Khan
+  - Arifur Rahman
+  - Farhad Uddin Mahmud
+  - Kanchon Kumar Bishnu
+  - Mumtahina Ahmed
+  - M.F. Mridha
+  - Zeyar Aung
+  abstract: Artificial Intelligence (AI) is changing how businesses operate and contributing to the United Nations Sustainable Development Goals (SDGs). This paper reviews how AI-driven business models support economic growth, environmental protection, and social well-being. It examines key technologies like machine learning, natural language processing, computer vision, and autonomous systems, and their use in industries such as healthcare, energy, and logistics. This paper introduces a comprehensive taxonomy that classifies AI technologies according to their roles in sustainable business models. The taxonomy outlines how different technologies contribute to data analysis, decision-making, process automation, and human-AI interaction, helping to explain how AI creates, delivers, and captures value aligned with the SDGs. The study also reviews recent works, outlining their achievements and limitations, particularly for underexplored SDGs. Common challenges, including ethical issues, resource limitations, and policy gaps are identified. The paper highlights the need for AI frameworks that are scalable, transparent, and inclusive.
+  venue: Array
