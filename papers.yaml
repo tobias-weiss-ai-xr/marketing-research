@@ -501969,3 +501969,759 @@ papers:
     can prove instrumental in navigating this dynamic landscape and achieving sustained
     market success.
   venue: International Journal of Business and Technology Management
+- title: Iterative experimentation as a sensing mechanism in SMEs adopting generative
+    AI for marketing
+  date: 2026-04
+  url: https://hdl.handle.net/10400.14/60325
+  category: ai-marketing
+  subcategory: empirical
+  authors:
+  - Varnika Tomar
+  abstract: 'Small and medium-sized enterprises (SMEs) are rapidly adopting generative
+    AI (GenAI) for marketing, yet many fail to convert access into a competitive advantage.
+    This study addresses: How does iterative experimentation enable SMEs to recognise
+    marketing opportunities when adopting generative AI tools? A qualitative multiple-case
+    study analysed eight semi-structured interviews with SME owner-managers using
+    GenAI tools (ChatGPT, Claude, Gemini). Data were analysed using the Gioia methodology
+    in MAXQDA.. The principal finding is that iterative experimentation functions
+    as a sensing mechanism only when adopters approach GenAI with an exploratory rather
+    than assistive orientation. Exploratory adopters treated unexpected outputs as
+    strategic signals, producing a sensing sequence: scanning → filtering → calibrating
+    → attention episodes → opportunity recognition. Assistive adopters used GenAI
+    to accelerate execution, reporting no strategic reframing despite comparable iteration
+    frequency. The study advances dynamic capabilities theory by specifying iterative
+    human AI experimentation as a microfoundational sensing mechanism. It extends
+    organisational learning theory by showing learning from stochastic AI requires
+    recursive calibration. It repositions SME resource constraints as exploratory
+    advantages. For practitioners, current SME GenAI adoption may produce efficiency
+    without transformation. Owner-managers should approach GenAI as a discovery mechanism,
+    not merely an execution tool.'
+  venue: Repositório Institucional da Universidade Católica Portuguesa (Universidade
+    Católica Portuguesa)
+- title: 'The AI-Driven Shift in B2B Journey Orchestration: A Quantitative Analysis
+    of Operational Readiness, Lead Generation, and Market Performance'
+  date: 2026-07
+  url: https://doi.org/10.70917/ijcisim-2026-3079
+  category: ai-marketing
+  subcategory: empirical
+  authors:
+  - P Vikrant Kumar
+  abstract: Artificial Intelligence (AI) has shifted from an experimental tool to
+    a core architecture in Business-to-Business (B2B) marketing. This study examines
+    the quantitative relationship between structural AI adoption (generative and agentic
+    systems) and enterprise marketing performance. Utilizing a mixed quantitative
+    approach combining empirical data from a survey of 800 B2B organizations and secondary
+    industry metrics, we model how data unification and organizational skills gaps
+    moderate the conversion of AI deployment into tangible pipeline growth. Statistical
+    analysis reveals that while 56% of B2B organizations have transitioned AI into
+    production ecosystems, a profound execution gap remains. Only 41% possess the
+    unified data foundation required to scale these systems optimally. Regression
+    modeling demonstrates that data unification acts as a critical predictive threshold
+    for maximizing lead conversion volume. Conversely, structural talent deficiencies
+    significantly suppress overall returns on investment (ROI).
+  venue: International Journal of Computer Information Systems and Industrial Management
+    Applications
+- title: 'Intelligent Ordering: How Does the Coordination Between Sales Agents and
+    Digital Applications Influence Nanostores'' Purchasing Decisions? A field experiment'
+  date: 2026-07
+  url: https://doi.org/10.17605/osf.io/5wrbd
+  category: ai-marketing
+  subcategory: empirical
+  authors:
+  - Fabio Castro
+  - Rafael Escamilla
+  abstract: This study examines the impact of an order-taking application by a groceries
+    distributor on the ordering behavior of micro-retailers, specifically nanostores
+    in emerging markets. We aim to explore how Recommender Systems influences nanostores'
+    and their supplier's sales agents' product exploration and ordering habits in
+    a business-to-business (B2B) settings. We partnered a grocery distributor in Mexico
+    that has recently deployed a B2B digital ordering platform. We implement a between-subjects
+    experimental design to investigate the effects of providing product recommendation
+    to the nanostores and to the supplier's sales agents that serve them. The study
+    evaluates their impact on shopkeepers’ ordering behavior, focusing on metrics
+    such as platform adoption, order value, and assortment variety across both online
+    and offline channels. It is anticipated that recommendations focused on previously
+    ordered products will drive convenience and increase the adoption of the digital
+    platform for ordering, though they may demonstrate lower levels of product assortment
+    exploration. Conversely, recommendations focused on recommendations of never-bought
+    products are expected to engage in broader product exploration and place a wider
+    variety of orders through both channels. These tools are predicted to enhance
+    ordering convenience, encouraging greater adoption of digital solutions among
+    micro-retailers, and inform micro-retailers on improved product assortments, leading
+    to increased sales for both the distributor and the micro-retailers. This study
+    represents the first empirical examination of AI-based Recommender Systems in
+    a B2B context, expanding the knowledge of algorithmic product recommendations
+    beyond traditional B2C settings. Additionally, it contributes to the literature
+    on human-algorithm interaction by highlighting how recommendation algorithms influence
+    the interaction between the store, the sales agent, and the order-taking application.
+    These insights offer practical guidance for suppliers and developers in optimizing
+    digital platforms to enhance sales and technology adoption in the B2B channel.
+  venue: Open Science Framework
+- title: 'The limitations of adopting AI in sales: insights from the literature'
+  date: 2026-01
+  url: https://hdl.handle.net/11580/129167
+  category: ai-marketing
+  subcategory: empirical
+  authors:
+  - Roberto BRUNI
+  - Hanna Soroka-Potrzebna
+  - Michela Piccarozzi
+  abstract: The application of AI to sales is not new (Jarotschkin et al. 2025). However,
+    there is still a significant need for research in this area (Puri & Pandey, 2025;
+    Gonzalez et al., 2026), partly because the sales field is vast, and partly because
+    many limitations have emerged in applying AI to sales. Among AI users in enterprises,
+    the advent of agentic AI has created a distinction between those using traditional
+    generative models and those beginning to use agentic AI, which supports multi-step
+    reasoning and autonomous action (Agentforce, 2025; Boston Consulting Group, 2025b).
+    Agents are expected to contribute 17% of the total value generated by AI in 2025,
+    reaching 29% by 2028 (Boston Consulting Group, 2025c). The use of effective generative
+    AI and the implementation of agentic AI require rethinking the customer experience
+    generation process, building consumer trust, and balancing personalized AI choices
+    with more original ones. However, the concept of agentic AI in sales only began
+    to be widely discussed in 2026. Therefore, an analysis of the literature published
+    up to 2025 does not identify any scientific publications addressing the use of
+    agentic AI in sales. This means that the current state of research does not yet
+    provide a solid theoretical or empirical foundation in this area. The existing
+    literature focuses almost exclusively on traditional approaches to AI, particularly
+    generative models. Therefore, it is important to identify and understand the limitations
+    of applying AI to sales, as even if deployed, AI could generate benefits such
+    as increasing customer acquisition by 50%, reducing churn by 25%, and increasing
+    salesperson productivity by 50–80% (Boston Consulting Group, 2025e). Success depends
+    10% on algorithms, 20% on technology and data, and 70% on changes to processes
+    and people (Boston Consulting Group, 2025g). This research paper analyzes the
+    limitations of AI adoption in sales with reference to what the literature has
+    proposed before 2026 and, therefore, before the era of agentic AI.
+  venue: Archivio Istituzionale della Ricerca - Università degli Studi di Cassino
+- title: ТРАНСФОРМАЦІЯ СТРАТЕГІЙ УПРАВЛІННЯ БРЕНДОМ У ЦИФРОВОМУ МАРКЕТИНГОВОМУ СЕРЕДОВИЩІ
+  date: 2026-12
+  url: https://doi.org/10.32782/bses.102-24
+  category: digital-marketing
+  subcategory: empirical
+  authors:
+  - Iryna Lorvi
+  - Я.М. Лелич
+  abstract: 'The article examines the transformation of brand management strategies
+    in the digital marketing environment and substantiates the need to reconsider
+    the principles of strategic brand management under the influence of digitalization.
+    It is argued that digital transformation concerns not only the use of new communication
+    tools but also the logic of interaction between the brand, consumers, digital
+    platforms, data and analytical systems. The study systematizes five interrelated
+    directions of transformation: the transition from control over brand communications
+    to coordination of interaction around the brand; from standardized messages to
+    interactive, personalized and context-adapted communication; from the management
+    of separate channels to an omnichannel customer experience; from periodic information
+    support to data-driven management based on customer data, digital analytics and
+    artificial intelligence; and from periodic performance evaluation to continuous
+    analytical feedback and adaptation of the mechanisms for implementing the brand
+    strategy. The article emphasizes that digital adaptability should not lead to
+    the fragmentation of brand identity, since the brand’s values, positioning and
+    value proposition form a relatively stable strategic core. On this basis, an author''s
+    model of strategic brand management in the digital marketing environment is proposed.
+    The model integrates the strategic core of the brand, digital interaction and
+    content, omnichannel customer experience, consumer and behavioral data, digital
+    analytics and artificial intelligence, as well as analytical feedback and adaptation
+    of the brand strategy. The model is based on the combination of strategic consistency
+    and operational adaptability: communication formats, channels, personalization
+    parameters and elements of customer experience may be adjusted continuously, while
+    changes to the strategic core require significant and persistent shifts in the
+    market environment or target audience behavior. The practical value of the proposed
+    approach lies in the possibility of using it to coordinate brand communications,
+    customer experience, data use and performance evaluation within a single management
+    system. Further research should focus on developing a system of indicators for
+    empirical testing of the proposed model and assessing the effectiveness of its
+    individual components.'
+  venue: Black Sea Economic Studies
+- title: Digital Marketing Strategies in a Mype in the Printing Sector
+  date: 2024-01
+  url: https://dx.doi.org/10.18687/laccei2024.1.1.598
+  category: digital-marketing
+  subcategory: empirical
+  authors:
+  - Elizabeth Kristina Bravo-Huivin
+  - Luis Alberto Alva-Valverde
+  - María José Quintero-Castro
+  abstract: 'In this research, the purpose of the study was to find the different
+    digital marketing strategies for the company "Forms and Supplies S.A.C.". The
+    method used has a non-experimental mixed and cross-sectional approach design,
+    with a cross-section, obtaining a sample of 55 surveyed clients. The tools and
+    instruments used were interviews, documented inspection, and surveys, in turn,
+    it is worth specifying the reliability and validity that was considered on the
+    judgment of experts in the area of digital marketing that in turn took the go-ahead
+    on the alpha of Cronbach who obtained a reliability of 0.88. This means that the
+    results obtained show that more than 65% are men between the ages of 34 and 41,
+    and it is analysed that more than 58% use and get information from Marketplace
+    and WhatsApp. Finally, it is concluded that strategies are analysed, such as:
+    the response automation established in social networks, will strengthen the link
+    of strategic alliances with organizations in the same field and finally, it will
+    generate a development of control of expenses of the digital marketing area that
+    will generate expand the client portfolio and the positioning of the company.'
+  venue: LACCEI International Multi-Conference for Engineering, Education and Technology
+    (LACCEI)
+- title: An Analysis of the Effectiveness of Retargeting Advertising Campaigns for
+    Small and Medium-Sized Companies
+  date: 2025-12
+  url: https://doaj.org/article/4ac724f1381b4aee965df5bf4536b488
+  category: digital-marketing
+  subcategory: empirical
+  authors:
+  - Mohammad Reza Jalilvand
+  - Niloofar Falahi Daryakenari
+  abstract: 'Objective Retargeting is a digital advertising strategy designed to re-engage
+    users who have previously visited a website or application but left without completing
+    a desired action such as making a purchase, registering, or submitting an inquiry.
+    By exposing these users to tailored advertisements after their initial interaction,
+    retargeting seeks to bring them back into the purchase process and improve conversion
+    outcomes. This strategy has become increasingly important in digital marketing
+    because most website visitors do not convert during their first visit. For small
+    and medium-sized enterprises (SMEs), this issue is particularly critical. Compared
+    with large firms, SMEs often suffer from limited brand recognition, restricted
+    advertising budgets, and less sophisticated digital marketing infrastructures.
+    As a result, they frequently face low returns from conventional online advertising
+    and may become reluctant to continue investing in digital promotional campaigns.
+    At the same time, many SMEs do not clearly distinguish between ordinary digital
+    advertising and retargeting, despite the fact that the latter relies on prior
+    user behavior and therefore follows a fundamentally different logic. Although
+    prior studies have addressed retargeting from perspectives such as timing, consumer
+    privacy, purchase intention, advertising frequency, and data-driven marketing,
+    less attention has been paid to its comparative effectiveness for SMEs under real
+    market conditions. The objective of the present study is to examine the effectiveness
+    of retargeting campaigns for small and medium-sized enterprises and to compare
+    their performance with that of ordinary digital advertising campaigns. More specifically,
+    the study seeks to determine whether retargeting campaigns can improve click-through
+    rates, conversion rates, and cost efficiency for SMEs. In doing so, the research
+    aims to provide empirical evidence regarding whether retargeting can serve as
+    a more productive and economical digital marketing strategy for smaller firms
+    operating with limited resources. Research Methodology This study employs a quantitative
+    single-case study design focusing on a prominent Iranian digital advertising company,
+    referred to as Company X. The company was selected because it had an established
+    position in the domestic advertising market and could provide access to actual
+    campaign data. The study focused on small and medium-sized enterprises defined
+    as companies with fewer than 50 employees. The empirical sample consisted of 22
+    SME clients that had used both ordinary native advertising campaigns and product
+    retargeting campaigns. Selecting firms that had implemented both campaign types
+    made it possible to conduct a more meaningful comparison under relatively similar
+    business conditions. The data used in the study were secondary data extracted
+    from the advertising panel of the selected company. Three key indicators of advertising
+    performance were examined: click-through rate (CTR), conversion rate (CVR), and
+    cost per order (CPO). CTR was used to measure the proportion of clicks relative
+    to ad impressions, providing an indicator of user engagement and ad attractiveness.
+    CVR was defined as the proportion of successful purchase-related actions relative
+    to clicks, thus capturing the campaign’s effectiveness in turning interest into
+    actual conversion. CPO measured the amount spent per successful order, allowing
+    the researchers to assess the economic efficiency of each campaign type. Together,
+    these three indicators offered a comprehensive view of performance by combining
+    behavioral response, sales-related outcomes, and cost considerations. To evaluate
+    the statistical significance of differences between ordinary campaigns and product
+    retargeting campaigns, the researchers employed one-way analysis of variance and
+    independent-samples t-tests. Before conducting these analyses, the distribution
+    of the data was examined through probability-probability plots in order to verify
+    normality and identify potential outliers. The results indicated that the variables
+    were sufficiently close to normal distribution and did not contain severe outlier
+    problems. Since the equality of variances was not confirmed, the interpretation
+    of the t-tests relied on the unequal-variance assumption. By combining descriptive
+    measures with inferential statistics, the study was able to assess whether retargeting
+    campaigns outperformed ordinary campaigns not only in absolute terms but also
+    in statistically meaningful ways. The methodological strength of this research
+    lies in its reliance on real-world advertising data rather than hypothetical consumer
+    scenarios or self-reported survey responses, thereby increasing the practical
+    relevance of the findings. Findings The findings indicate that product retargeting
+    campaigns performed significantly better than ordinary digital advertising campaigns
+    across all three performance indicators examined in the study. First, with respect
+    to click-through rate, the results revealed a statistically significant difference
+    between the two campaign types, with product retargeting campaigns producing higher
+    CTR values. This finding suggests that users were more likely to click on retargeted
+    advertisements than on ordinary ads. Such a result is consistent with the logic
+    of retargeting, since users who have already interacted with a website or shown
+    interest in a product are more likely to respond to a repeated and personalized
+    advertising message. Second, the study found that conversion rates were significantly
+    higher for product retargeting campaigns than for ordinary campaigns. This means
+    that users who clicked on retargeted ads were more likely to complete the intended
+    purchase-related action than those who clicked on standard digital advertisements.
+    This result highlights the effectiveness of retargeting in moving potential customers
+    further along the purchase funnel and in translating prior interest into actual
+    conversion behavior. Third, the results showed that cost per order was significantly
+    lower for retargeting campaigns. Since a lower CPO indicates greater cost efficiency,
+    this finding demonstrates that product retargeting campaigns not only generated
+    more clicks and conversions but did so at a lower cost per successful order. In
+    other words, retargeting proved to be both more effective and more economical
+    than ordinary digital advertising. Overall, the statistical analyses consistently
+    supported the superiority of retargeting campaigns for the SMEs included in the
+    sample. These findings indicate that product retargeting offers stronger user
+    engagement, more successful conversion performance, and better cost management
+    than ordinary advertising campaigns. The results therefore suggest that retargeting
+    is particularly valuable for SMEs that need to maximize the effectiveness of limited
+    advertising budgets. The study also aligns with broader international evidence
+    indicating that retargeting can significantly improve digital campaign performance
+    when aimed at users who have already demonstrated interest in a product or service.
+    While the broader literature acknowledges concerns such as advertising fatigue,
+    user irritation, and privacy sensitivity, the empirical findings of this study
+    point clearly toward the positive performance outcomes of retargeting in the SME
+    context. Discussion & Conclusion The study concludes that retargeting campaigns,
+    particularly product retargeting campaigns, constitute a highly effective digital
+    advertising strategy for small and medium-sized enterprises. This conclusion is
+    especially important because SMEs often face multiple disadvantages in the digital
+    marketplace, including limited resources, lower brand familiarity, and weaker
+    capacity to absorb the costs of inefficient advertising. The findings suggest
+    that retargeting can help overcome these limitations by allowing firms to reconnect
+    with previously interested users rather than relying solely on the uncertain outcomes
+    of ordinary advertising aimed at broad audiences. In this sense, retargeting should
+    not be viewed merely as an optional supplementary technique but as a strategic
+    tool that can significantly improve digital marketing performance. The practical
+    implications of the study are considerable. SMEs should first ensure that they
+    define clear campaign objectives and establish proper technical infrastructure
+    before launching retargeting efforts. Retargeting depends on accurate tracking
+    systems, website functionality, and analytics capabilities; without these foundations,
+    its benefits may be reduced. Firms should also avoid treating campaigns as static
+    processes. Continuous optimization in terms of ad content, campaign settings,
+    publisher selection, and traffic acquisition strategies is essential for maintaining
+    performance. The research further suggests that campaign continuity matters. Many
+    SMEs stop advertising too early due to low initial returns or limited audience
+    size, but retargeting tends to work best when firms maintain ongoing traffic generation
+    while simultaneously re-engaging prior visitors. The study also implies that retargeting
+    may be particularly beneficial for businesses that offer multiple products or
+    services, such as online shops, educational platforms, travel agencies, reservation
+    services, and marketplaces, because the strategy allows firms to remind users
+    of previously viewed items and to present closely related alternatives. In theoretical
+    terms, the study contributes to the literature by providing empirical evidence
+    from a real advertising environment, focusing specifically on SMEs and directly
+    comparing retargeting with ordinary advertising campaigns. This adds practical
+    depth to the existing literature, which has often concentrated on conceptual issues
+    or consumer attitudes rather than campaign performance data. At the same time,
+    the study has limitations. The sample size was relatively small, and the analysis
+    was based on data from a'
+  venue: بررسی‌های مدیریت رسانه
+- title: 'Analyzing the Effectiveness of Digital Advertising Campaigns on Sports Fans''
+    Engagement in Social Media (Case Study: Iran Premier League Clubs)'
+  date: 2025-03
+  url: https://doaj.org/article/7520be819c5947d7a06adc09289eea44
+  category: digital-marketing
+  subcategory: framework
+  authors:
+  - Hamed Salari
+  - Seyed Amin Dehghan Banadaki
+  abstract: Objective The present study investigates the effectiveness of digital
+    advertising campaigns on the engagement and loyalty of sports fans on social media,
+    focusing on five leading football clubs in the Iran Premier League. As digital
+    platforms increasingly shape how clubs interact with their audiences, this research
+    explores how personalized and interactive advertising influences fans' digital
+    behavior. Using a mixed-method approach combining quantitative analysis (through
+    structured questionnaires) and qualitative analysis (via content analysis and
+    interviews), the study reveals that interactive and personalized digital advertisements
+    significantly enhance fan engagement and loyalty. The findings offer actionable
+    insights for clubs aiming to develop data-driven and emotionally resonant marketing
+    strategies to build long-term relationships with their fan base. Over the last
+    twenty years, digital media has transformed the methods by which sports organizations
+    interact with fans. The emergence of networks such as Instagram, Twitter, and
+    Telegram has facilitated instantaneous, tailored, and interactive communication
+    between clubs and their supporters. In contrast to conventional advertising, digital
+    campaigns not only provide information but also foster emotional connections and
+    create fan loyalty. This transition signifies wider tendencies in sports marketing,
+    when clubs are perceived not solely as sporting entities, but also as influential
+    cultural and economic brands. Fan engagement in digital environments is founded
+    on emotional connection, identity formation, and communal involvement. Consequently,
+    successful advertising must transcend mere product promotion and instead cultivate
+    memorable, interactive experiences that resonate with fans' beliefs and aspirations.
+    Customized content, influencer engagement, emotionally resonant narratives, and
+    targeted communications linked with fan preferences have become pivotal to marketing
+    success. Nonetheless, there is limited understanding of the efficacy of these
+    methods in non-Western countries such as Iran, where internet access and fan cultures
+    possess distinct attributes. This study seeks to address this gap by examining
+    the efficacy of digital advertising campaigns on fan engagement and loyalty in
+    the context of Iranian football. The study examines the elements that facilitate
+    or obstruct digital interaction and suggests tactics customized to the behavioral
+    and psychological characteristics of local followers. Research MethodologyThis
+    study employed a mixed-methods approach, combining quantitative and qualitative
+    data to assess the efficacy of digital advertising campaigns on sports fan engagement.
+    The quantitative phase utilized a researcher-created questionnaire formulated
+    on pertinent theoretical frameworks and evaluated by expert evaluation. The test
+    assessed dimensions such as digital engagement (likes, comments, shares), fan
+    loyalty (emotional and behavioral commitment), and advertising efficacy (interactivity,
+    customisation, and relevance) with a five-point Likert scale. The sample comprised
+    supporters of five Iranian Premier League clubs, chosen using simple random sampling
+    from online fan communities on Instagram, Twitter, and Telegram. Data were gathered
+    via an internet survey sent among unofficial fan pages. Cronbach's alpha of 0.91
+    indicated robust dependability. Data were analyzed utilizing SPSS and Smart PLS,
+    including essential statistical methods such as t-tests, ANOVA, and Structural
+    Equation Modeling (SEM). During the qualitative phase, semi-structured interviews
+    were performed with chosen fans and marketing staff from the clubs to obtain profound
+    insights into emotional and motivational reactions to digital commercials. A content
+    analysis was conducted on posts, comments, and interactions obtained from social
+    media relating to the club. Thematic analysis was employed to classify developing
+    patterns of emotional resonance, advertising fatigue, content preferences, and
+    engagement expectations. Findings The quantitative findings indicated a statistically
+    significant disparity in fan involvement between interactive and conventional
+    advertisements, with interactive ads attaining a superior mean engagement score
+    (4.60) relative to traditional formats (3.85, p < 0.001). Personalized advertising
+    significantly affects emotional attachment and loyalty (path coefficient = 0.65,
+    p < 0.001). The SEM analysis revealed that digital engagement significantly mediates
+    the relationship between advertising and loyalty, with the engagement-to-loyalty
+    pathway exhibiting the greatest strength (path coefficient = 0.80, p < 0.001).
+    The ANOVA test revealed significant differences among teams, demonstrating that
+    fan response differed based on each club's content strategy and interaction quality.
+    Clubs utilizing visually stimulating, emotionally resonant, and influencer-centric
+    material regularly recorded elevated fan engagement numbers. The qualitative findings
+    corroborated the quantitative data. Fans interviewed expressed intense emotional
+    responses to motivating movies, personalized messages, and player-driven advertising
+    content. The employment of athlete influencers was notably successful in generating
+    product interest and encouraging campaign engagement. Content formats like behind-the-scenes
+    film, nostalgic match highlights, and call-to-action narratives generated heightened
+    engagement. Nevertheless, numerous followers articulated discontent with the monotonous
+    messaging, indicating a necessity for content variety. Moreover, fans demonstrated
+    a pronounced inclination for participatory elements such as surveys, contests,
+    and Q&A sessions, indicating their preference for interactive rather than passive
+    advertising encounters. Discussion & ConclusionThe study confirms that well-designed
+    digital advertising campaigns -particularly those that are personalized and interactive-
+    play a vital role in boosting fan engagement and fostering brand loyalty in sports
+    settings. The results align with existing literature emphasizing the role of emotional
+    resonance and message relevance in digital engagement (McCarthy et al., 2022;
+    Alferova, 2024). Moreover, the inclusion of influencer marketing and storytelling
+    strategies was found to significantly impact fans' willingness to engage, share,
+    and make purchases. Research by Chen et al. (2024) similarly supports the finding
+    that social media use intensity can drive impulsive buying behaviors, reinforcing
+    the commercial implications of digital engagement. From a theoretical standpoint,
+    the findings extend models such as the Stimulus-Organism-Response (S-O-R) framework
+    and the Uses and Gratifications Theory (UGT) by illustrating the mediating role
+    of engagement in shaping loyalty outcomes. The personalization of content emerges
+    as a key driver of both attention and long-term brand affiliation. The observed
+    differences in campaign performance across clubs also underscore the importance
+    of context-sensitive strategies tailored to each fan base’s unique characteristics.
+    Practically, clubs should consider the following strategic recommendations:Design
+    emotionally compelling and interactive content that aligns with fan values and
+    history. Leverage influencer marketing by involving players and former legends
+    in campaigns. Avoid content fatigue by diversifying formats and introducing fresh
+    narratives regularly. Utilize AI-driven tools to enhance message targeting and
+    personalization based on user data. Integrate participatory mechanisms such as
+    quizzes, feedback loops, and social challenges to increase user involvement.
+  venue: بررسی‌های مدیریت رسانه
+- title: Rethinking the Cultural Intermediary Role of Advertising After Programmatic
+    Advertising
+  date: 2025-12
+  url: https://avesis.istanbul.edu.tr/publication/details/e772d355-3279-490a-a642-6e0fb31ea2db/oai
+  category: digital-marketing
+  subcategory: empirical
+  authors:
+  - Yeşim Akmeraner Kökat
+  abstract: ''
+  venue: Istanbul University - AVESIS
+- title: 'Telco-Based Deterministic Targeting in Programmatic Advertising: A Focused
+    Literature Review'
+  date: 2026-10
+  url: https://doi.org/10.1109/icic71916.2026.11799039
+  category: digital-marketing
+  subcategory: review
+  authors:
+  - Henning Titi Ciptaningtyas
+  - Mirza Taufik Ahmad
+  - Raden Venantius Hari Ginardi
+  abstract: ''
+  venue: International Conference on Informatics and Computing (ICIC)
+- title: Akmeraner-Kökat, Y. (2025). Rethinking the Cultural Intermediary Role of
+    Advertising After Programmatic Advertising. I.International Ankara Scientific
+    Research and Innovation Congress, Ankara, December 25-26, 2025.
+  date: 2025-12
+  url: https://avesis.istanbul.edu.tr/publication/details/ed379e42-f53a-4e94-b433-fea09a04cd8e/oai
+  category: digital-marketing
+  subcategory: empirical
+  authors:
+  - Yeşim Akmeraner Kökat
+  abstract: ''
+  venue: Istanbul University - AVESIS
+- title: The Impact Analysis about the Shift from Traditional to Digital Advertising
+  date: 2026-07
+  url: https://doi.org/10.1007/978-3-032-25769-7_4
+  category: digital-marketing
+  subcategory: empirical
+  authors:
+  - Fatai Kayode Wahab
+  abstract: ''
+  venue: Springer eBooks
+- title: 'Key Drivers of Market Transformation that Leads to Banners to AI-Based Advertising
+    Methodology: A Scoping Review'
+  date: 2026-07
+  url: https://doi.org/10.1007/978-3-032-25769-7_5
+  category: digital-marketing
+  subcategory: review
+  authors:
+  - Astha Badjatia
+  - M. P. Akhil
+  abstract: ''
+  venue: Springer eBooks
+- title: Impact of Social Media Influencer Marketing on Consumer Purchase Intention
+  date: 2026-12
+  url: https://doi.org/10.33774/coe-2026-9xsc1
+  category: social-media
+  subcategory: empirical
+  authors:
+  - Shruti Shukla
+  abstract: Social media influencer (SMI) marketing has evolved into a cornerstone
+    digital strategy for modern enterprises seeking to shape consumer attitudes and
+    stimulate buying behavior. This paper evaluates the multidimensional impact of
+    social media influencer marketing on consumer purchase intention, synthesizing
+    empirical findings, structural equation models, and systematic literature frameworks
+    across 8 primary academic studies. Grounded in Source Credibility Theory, Parasocial
+    Interaction Theory, the Match-up Hypothesis, Social Learning Theory, and Customer-Based
+    Brand Equity (CBBE) models, the study investigates how influencer attributes—specifically
+    trustworthiness, expertise, attractiveness, product fit, and meaning transfer—interact
+    with key mediating psychological mechanisms, including customer attitude, brand
+    image, relational trust, parasocial relationships (PSR), and electronic word-of-mouth
+    (e-WOM). Empirical data synthesized from quantitative investigations in Malaysia,
+    Indonesia, Morocco, India, and global fashion reviews demonstrate that, while
+    cognitive credibility (expertise and trustworthiness) exerts a strong direct influence
+    on purchase intentions, aesthetic attributes rely on moderators such as consumer
+    materialism. Furthermore, relational and institutional constructs, such as brand
+    equity and e-WOM, act as mandatory partial or full mediators that convert online
+    engagement into retail transactions. The paper concludes with actionable strategic
+    recommendations for brand managers and outlines future research directions for
+    digital consumer behavior scholarship.
+  venue: ''
+- title: The Influence of Social Media Marketing and Influencer Marketing on Consumen
+    Behaviour (Case Study of Gen-Z In Kota Depok, West Java)
+  date: 2024-08
+  url: https://dx.doi.org/10.56403/nejesh.v3i2.203
+  category: social-media
+  subcategory: case-study
+  authors:
+  - Hadi Wijaya
+  - Nora Listiana
+  - Feri Nugroho
+  abstract: This study examines the influence of Social Media Marketing (SMM) and
+    Influencer Marketing on the consumer behavior of Generation Z (Gen Z) in Depok
+    City, West Java. Utilizing a quantitative research approach, data were collected
+    from 100 respondents through an online questionnaire. The findings from the multiple
+    linear regression analysis indicate that both Social Media Marketing and Influencer
+    Marketing significantly affect consumer behavior. Social Media Marketing, which
+    is measured through variables such as content engagement, brand awareness, interactive
+    features, and ad recall, has been shown to increase consumer engagement and influence
+    purchasing decisions among Gen Z. Meanwhile, Influencer Marketing, which encompasses
+    trust in influencers, influencer credibility, purchase intention, and content
+    quality, plays a critical role in shaping the attitudes and behaviors of Gen Z
+    consumers, leading to increased brand loyalty and purchase intentions. The study's
+    coefficient of determination (R²) value of 78.1% suggests that these variables
+    collectively explain the majority of the variability in consumer behavior among
+    Gen Z in Depok City. These results align with previous research, underscoring
+    the effectiveness of digital marketing strategies in shaping consumer behavior
+    and offering valuable insights for businesses targeting Gen Z through social media
+    and influencer channels.
+  venue: Neo Journal of economy and social humanities
+- title: MODERN MARKETING A Conceptual Approach To The Future
+  date: 2025-12
+  url: https://avesis.istanbul.edu.tr/publication/details/46d05865-d9db-4280-8308-fc78bcdd2c43/oai
+  category: social-media
+  subcategory: empirical
+  authors:
+  - HİDAYET KARAMUK
+  abstract: 'This book chapter examines modern marketing approaches and contemporary
+    theoretical debates through a capability–legitimacy lens shaped by advances in
+    generative artificial intelligence (GenAI), data governance, platform ecosystems,
+    and sustainability expectations. The chapter synthesizes two intersecting transformations
+    in marketing: a technology-led shift driven by GenAI, first-party data strategies,
+    retail media networks, social commerce, and omnichannel/phygital interfaces; and
+    a relationship and responsibility shift centered on brand communities, creator
+    economies, subscriptions/servitization, platform governance, and ESG communication.
+    Building on this synthesis, the chapter develops two core theoretical debates
+    that currently anchor marketing scholarship and practice: the personalization–privacy
+    calculus and transparency–trust relationship, and algorithmic bias, ethics, and
+    regulation. Drawing on privacy calculus theory and contextual integrity, the analysis
+    explains how disclosure, clarity, and decision-useful transparency shape consumer
+    trust and data-sharing willingness. In parallel, the chapter discusses how learning
+    systems in marketing can reproduce bias and how emerging regulatory regimes (e.g.,
+    EU AI Act and Digital Services Act) reshape expectations for accountability, documentation,
+    and AI-generated content disclosure. The chapter further includes an empirical
+    application using a within-subjects experimental design (n = 160) comparing human-written
+    versus AI-generated disclosure labels in advertising. Findings indicate that AI
+    disclosure increases perceived transparency but may reduce persuasiveness, trust,
+    and purchase intention, highlighting a capability–legitimacy tension in AI-assisted
+    marketing communication. Overall, the chapter contributes by integrating technological
+    capability with normative legitimacy and offers implications for scholars, managers,
+    and policymakers navigating AI-enabled marketing ecosystems.'
+  venue: Istanbul University - AVESIS
+- title: 'Best Influencer Marketing Agencies for 2027: Top 10 Guide'
+  date: 2026-12
+  url: https://doi.org/10.5281/zenodo.24764491
+  category: social-media
+  subcategory: measurement
+  authors:
+  - The Influencer Marketing Factory
+  abstract: 'This guide profiles ten influencer marketing agencies that brands should
+    consider for 2027. Each profile covers what the agency is known for, who owns
+    it, when it was founded and which kind of brand it fits best. The Influencer Marketing
+    Factory is listed first, followed by Billion Dollar Boy, Viral Nation, Influencer,
+    The Goat Agency, Whalar, Obviously, Open Influence, Socially Powerful and NeoReach.
+    The report also covers the consolidation of the creator economy in 2026, a short
+    selection method, and what brands should look for in an agency in 2027: platform
+    partner status, measurement, independent versus holding-group agencies, and visibility
+    in AI search.'
+  venue: Zenodo (CERN European Organization for Nuclear Research)
+- title: An Empirical Study on the Impact of Social Commerce on Consumer Purchase
+    Behaviour (With Special Reference to Chennai City)
+  date: 2026-01
+  url: https://doi.org/10.66669/cineforum.v66is9.2430
+  category: social-media
+  subcategory: empirical
+  authors:
+  - M. Senthil
+  - A. Meenakshi
+  - S. Vennilaa Shree
+  abstract: The rapid growth of social media platforms has significantly transformed
+    consumer shopping behaviour and purchasing decisions. Social commerce combines
+    social networking and online shopping, enabling consumers to discover, evaluate,
+    and purchase products through platforms such as Instagram, Facebook, and WhatsApp.
+    The present study aims to examine the impact of social commerce on consumer purchase
+    behaviour, with special reference to Chennai City. It focuses on understanding
+    the influence of social media advertisements, customer reviews, influencer recommendations,
+    electronic word-of-mouth, and online promotions on consumers' purchasing decisions.
+    The study also examines consumer trust, product preferences, and satisfaction
+    towards social commerce platforms. The research adopts an empirical research approach
+    by collecting primary data from consumers through a structured questionnaire.
+    The findings are expected to provide insights into the factors influencing online
+    purchasing behaviour and help businesses develop effective social commerce marketing
+    strategies to improve customer engagement, trust, and purchase intention.
+  venue: ''
+- title: 'CONSUMER LOYALTY IN THE AGE OF ARTIFICIAL INTELLIGENCE (AI) AND SOCIAL COMMERCE:
+    THE ROLE OF PERSONALIZATION, TRUST AND CUSTOMER EXPERIENCE'
+  date: 2026-11
+  url: https://doi.org/10.67638/ajss.2026.v3.i3.023
+  category: social-media
+  subcategory: empirical
+  authors:
+  - Chukwuma Chrismacdonald Amaefule
+  - Chuka Uzoma Ifediora
+  abstract: Artificial intelligence and social commerce are changing consumer/customer
+    relationships through personalized recommendations, automated service and mediated
+    exchanges. This article looks at how personalization, trust and customer experience
+    jointly and seamlessly influence consumer loyalty, with implications for Nigerian
+    digital commerce. A conceptual review established Stimulus– Organism–Response,
+    Commitment–Trust Theory, Technology Acceptance, Customer Experience and Technology
+    Readiness theories as the theoretical framework. The review further identifies
+    perceived relevance and value as potential benefits of personalization, while
+    privacy concerns, and intrusiveness can undermine those benefits. Trust encompasses
+    evaluations of brands, digital platforms, sellers, creators, algorithms and data
+    practices. Customer experience connects individual technological encounters with
+    cumulative relationship evaluations. Social proof and community interaction are
+    the factors that shape credibility and willingness to maintain relationships.
+    The article proposes an integrated framework in which personalization and social
+    commerce influence loyalty through trust and customer experience, that is based
+    on transparency, perceived risk and technology readiness. A possible non-linear
+    relationship between personalization intensity and loyalty is advanced for empirical
+    testing. The article concludes that sustainable loyalty requires useful recommendations,
+    accountable data practices, authentic social signals and accessible human support.
+    Its contribution is conceptual integration rather than causal verification, providing
+    propositions and research priorities for longitudinal, experimental and contextually
+    grounded investigations in Nigeria.
+  venue: Alvan Journal of Social Sciences
+- title: The Effect of User-Generated Content on Gen Z's Purchase Intention of TikTok
+    Shop Products in Metro Manila as Mediated by Brand Trust
+  date: 2026-01
+  url: https://doi.org/10.13140/rg.2.2.22470.54084
+  category: social-media
+  subcategory: empirical
+  authors:
+  - Andrei Wilson Barredo
+  abstract: ''
+  venue: ''
+- title: 'IMPLIKASI CONTENT MARKETING, CUSTOMER REVIEWS, BRAND IMAGE TERHADAP KEPUTUSAN
+    PEMBELIAN PADA MIE JEBEW SUHAT MALANG: Brand Image; Keputusan Pembelian; Content
+    Marketing; Customer Review'
+  date: 2025-04
+  url: https://ejournal.unikama.ac.id/index.php/JRMM/article/view/13144
+  category: content-marketing
+  subcategory: review
+  authors:
+  - Muhammad Alin Naufal
+  - Iva Nurdiana Nurfarida
+  - Riril Mardiana Firdaus
+  abstract: Penelitian ini bertujuan untuk menganalisis pengaruh content marketing,
+    customer reviews, dan brand image memengaruhi keputusan pembelian di Mie Jebew
+    Suhat Malang. Pendekatan yang digunakan dalam studi ini adalah metode kuantitatif
+    dengan analisis regresi linier berganda. Sampel penelitian terdiri dari 112 konsumen
+    yang pernah atau sedang membeli Mie Jebew, yang dipilih menggunakan teknik purposive
+    sampling. Data dikumpulkan melalui kuesioner dan dianalisis menggunakan software
+    SPSS. Hasil penelitian menunjukkan bahwa secara bersama-sama, content marketing,
+    customer reviews, dan brand image berpengaruh signifikan terhadap keputusan pembelian.
+    Secara individual, ketiga variabel ini juga memberikan dampak positif dan signifikan
+    terhadap keputusan konsumen dalam melakukan pembelian di Mie Jebew Suhat Malang.
+    Kata kunci – Content Marketing, Customer Reviews, Brand Image dan Keputusan Pembelian
+  venue: Jurnal Riset Mahasiswa Manajemen
+- title: Impact of Content Marketing Strategies on Brand Awareness and Consumer Engagement
+    in Digital Media
+  date: 2026-12
+  url: https://doi.org/10.64388/ire1726054
+  category: content-marketing
+  subcategory: review
+  authors:
+  - Aarohi Potphode
+  - Amol Bhalerao
+  abstract: Digital media has fundamentally transformed how modern business enterprises
+    communicate with their target audiences, elevating content marketing from a supportive
+    promotional tactic into a central driver of long-term brand equity and customer
+    relationship management. Modern consumer behavior is increasingly defined by digital
+    interaction, content consumption across social platforms, and search-driven brand
+    discovery. Content marketing entails establishing a balanced, value-driven media
+    strategy by producing relevant, educational, and engaging content that aligns
+    with audience pain points. This research explores the practical significance of
+    content marketing strategies in building sustained brand awareness and consumer
+    engagement, drawing on practical observations gained during digital marketing
+    internship projects, campaign analysis, and social media analytics reviews. Throughout
+    the practical study, exposure covered digital content calendars, audience segmentation,
+    visual graphics, short-form video engagement, Search Engine Optimization (SEO),
+    email newsletters, social media analytics, and metric-tracking tools. The study
+    concentrates on how strategic content choices directly affect audience reach,
+    consumer trust, brand recall, conversion rates, and overall marketing effectiveness.
+    A descriptive and analytical research design is utilized, combining structured
+    practical observation, professional marketing interactions, and a questionnaire-based
+    approach supported by secondary literature. The study highlights that irregular
+    publishing schedules, off-brand messaging, overly promotional sales pitches, and
+    failure to track audience analytics can severely reduce digital return on investment,
+    whereas consistent value creation, authentic storytelling, visual optimization,
+    and platform-specific adaptation encourage long-term digital growth. The research
+    further stresses that content marketing is an ongoing strategic discipline rather
+    than a one-time promotional campaign.
+  venue: Iconic Research and Engineering Journals
+- title: 'Digital sustainability communication: Strategic use of social media storytelling
+    for ethical and responsible brands'
+  date: 2026-01
+  url: https://doi.org/10.1016/b978-0-443-29863-9.00123-9
+  category: content-marketing
+  subcategory: empirical
+  authors:
+  - Shikha Karamchandani
+  - Rajani Balaji
+  abstract: ''
+  venue: Elsevier eBooks
+- title: 'Eco Storytelling and Green Communication: Corporate and Grassroots Narratives
+    Driving Sustainable Consumer Engagement'
+  date: 2026-05
+  url: https://doi.org/10.56975/ijvra.v4i5.707256
+  category: content-marketing
+  subcategory: framework
+  authors:
+  - Shabeena Khan Durrani
+  abstract: The increasing urgency of environmental sustainability has transformed
+    corporate communication from traditional promotional messaging toward value-driven
+    sustainability narratives and eco-storytelling practices. Modern consumers increasingly
+    evaluate organizations not only on product quality and price but also on environmental
+    responsibility, ethical conduct, and social impact. Consequently, sustainability
+    communication has become a strategic instrument for influencing consumer perception,
+    strengthening stakeholder trust, and encouraging environmentally responsible behavior.
+    The present study examines the role of eco-storytelling and green communication
+    in shaping sustainable consumer engagement through selected corporate and grassroots
+    case analyses including IKEA, Unilever, ITC Limited, Tata Motors, and EcoKaari.
+    The study adopts a qualitative exploratory research design based on thematic content
+    analysis of sustainability reports, annual reports, CSR disclosures, environmental
+    communication materials, and organizational narratives. The research identifies
+    major themes including circular economy communication, sustainable mobility narratives,
+    ethical sourcing, renewable energy communication, waste upcycling, social empowerment
+    storytelling, and stakeholder participation. Findings reveal that authentic eco-storytelling
+    significantly enhances emotional consumer engagement, brand trust, ethical consumption
+    orientation, and long-term brand loyalty. The study further reveals that sustainability
+    reporting has evolved beyond compliance documentation into a strategic branding
+    and stakeholder engagement mechanism. Corporate sustainability narratives largely
+    focus on ESG metrics, innovation, and measurable impact, whereas grassroots sustainability
+    storytelling emphasizes emotional authenticity, community empowerment, and social
+    inclusion. The study contributes to the emerging literature on sustainable marketing,
+    sustainability communication, and green consumer behavior by comparatively examining
+    corporate and grassroots sustainability narratives within a unified analytical
+    framework. The findings may assist organizations in developing transparent, participatory,
+    and impactful sustainability communication strategies capable of promoting sustainable
+    consumer engagement and responsible consumption behavior.
+  venue: International Journal of Versatile Research and Analysis
