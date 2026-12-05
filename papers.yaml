@@ -502725,3 +502725,2040 @@ papers:
     and impactful sustainability communication strategies capable of promoting sustainable
     consumer engagement and responsible consumption behavior.
   venue: International Journal of Versatile Research and Analysis
+- title: An artist ranking system based on social media mining
+  date: 2026-12
+  url: https://arxiv.org/abs/2612.03582v1
+  category: digital-marketing
+  subcategory: empirical
+  authors:
+  - Amalia Foka
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Currently users on social media post their opinion and feelings about
+    almost everything. This online behavior has led to numerous applications where
+    social media data are used to measure public opinion in a similar way as a poll
+    or a survey. In this paper, we will present an application of social media mining
+    for the art market. To the best of our knowledge, this will be the first attempt
+    to mine social media to extract quantitative and qualitative data for the art
+    market. Although there are previous works on analyzing and predicting other markets,
+    these methodologies cannot be applied directly to the art market. In our proposed
+    methodology, artists will be treated as brands. That is, we will mine Twitter
+    posts that mention specific artists' names and attempt to rank artists in a similar
+    manner as brand equity and awareness would be measured. The particularities of
+    the art market are considered mainly in the construction of a topic-specific user
+    network where user expertise and influence is evaluated and later used to rank
+    artists. The proposed ranking system is evaluated against two other available
+    systems to identify the advantages it can offer.
+- title: What Crosses Borders on Netflix? Origins, Markets, and Genre Signatures
+  date: 2026-12
+  url: https://arxiv.org/abs/2612.04986v1
+  category: digital-marketing
+  subcategory: empirical
+  authors:
+  - Haewoon Kwak
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Global streaming platforms now shape which countries' content becomes
+    visible abroad. A long-standing debate asks whether such platforms broaden cross-border
+    exposure or repackage existing hierarchies. Prior work has compared national markets
+    in aggregate or fit gravity models to bilateral flows, leaving open which titles
+    travel from where to where. We answer this at the title level. Using nearly 440,000
+    weekly Netflix Top-10 entries from 94 markets over 236 weeks, we ask whether each
+    title enters each foreign market's chart. These charts capture platform-mediated
+    visibility, the joint result of catalog availability, audience demand, and algorithmic
+    exposure. We report three findings. First, stable country baselines carry most
+    of the predictive signal. The producing country matters most, the watching market
+    less, and title content adds a modest but robust increment. Surprisingly, country-pair
+    proximity, such as distance and shared language, adds little beyond these baselines,
+    and this pattern replicates on Steam's game charts. Second, a few origin-genre
+    combinations travel beyond what origin and genre separately predict. They are
+    Korean drama and Japanese action and family films. Third, markets with strong
+    domestic production respond differently. Korea and Japan receive fewer than half
+    of foreign global hits, and those reaching Korea arrive nearly three weeks after
+    their global debut. The United States and India receive about 70% of them within
+    a week on average. Cross-border visibility on Netflix thus sits between the two
+    views, structured by specific origin-genre signatures on top of a stable origin-and-consumer
+    hierarchy.
+- title: 'Portrait Fitness as a Pretext: Probing Implicit Demographic Bias in VLMs'
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.21403v1
+  category: digital-marketing
+  subcategory: empirical
+  authors:
+  - Alexandre Fournier-Montgieux
+  - Akram Elbouanani
+  - Aboubacar Tuo
+  - Adrian Popescu
+  - Hervé Le Borgne
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: We audit face-related bias in VLMs using BALPORTRAITS, a new balanced
+    dataset of 9,000 fictional portraits across ethnicity, gender, and age segments.
+    Sixteen VLMs estimate portrait fitness scores for occupations, brands, activities,
+    and banking or insurance products within an advertising-casting framework designed
+    to avoid direct inference of protected attributes. Item-level estimations are
+    aggregated with scenario-specific prestige scores to compare rankings across demographic
+    groups. While the magnitude and direction of these biases vary across scenarios,
+    model families, and demographic dimensions, with age, ethnicity, and gender contributing
+    differently depending on the task, we find demographic dispersion across all evaluated
+    models, with a majority of pairwise segment differences reaching statistical significance.
+    This study introduces a controlled protocol to assess implicit face-related associations
+    and demonstrates that single-scenario or single-attribute audits are insufficient.
+- title: 'Incentive Alignment for Electricity Data Assets in China: A Blockchain-Enabled
+    Contribution-Credit Framework'
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.21533v1
+  category: digital-marketing
+  subcategory: empirical
+  authors:
+  - Jiazheng Zhang
+  - Shouwei Li
+  - Yutian Deng
+  - Wei Wei
+  - John Cartlidge
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Modern electricity markets increasingly rely on reported operational contributions
+    to allocate incentives, recognise cooperation, and coordinate activities across
+    multiple organisations. However, supporting evidence for many reported contributions
+    becomes available only after subsequent metering, dispatch, settlement, or auditing
+    processes, making it difficult to reward genuine contributions while discouraging
+    strategic over-reporting. Existing approaches largely address data sharing, performance
+    verification, blockchain record management, or incentive allocation in isolation,
+    providing limited support for integrating delayed evidence into a unified incentive
+    mechanism. This paper proposes a blockchain-enabled contribution-credit framework
+    for truthful reporting under delayed evidence. The framework links authenticated
+    evidence to contribution recognition through dynamic credit updating, escrow,
+    report-linked penalties, and automated incentive execution. Developed using the
+    Chinese electricity market as the primary setting, it is demonstrated through
+    two representative coordination scenarios, with adaptations illustrating its applicability
+    to UK and US electricity-market structures. A controlled heterogeneous-agent simulation
+    evaluates the behavioural effects of the proposed mechanism, while security analysis,
+    public-data workflow analysis, and blockchain implementation experiments assess
+    its practical feasibility. The results show that integrating delayed evidence
+    with dynamic credit, escrow, and report-linked penalties promotes truthful reporting
+    while providing a transparent and auditable process for translating verified operational
+    contributions into incentive allocation. The proposed framework offers a practical
+    mechanism for improving accountability, coordination, and incentive compatibility
+    in collaborative electricity markets.
+- title: 'Decentralized in design, concentrated in operation: Why a blockchain-based
+    data marketplace did not become a sustained market'
+  date: 2026-12
+  url: https://arxiv.org/abs/2612.03030v1
+  category: digital-marketing
+  subcategory: empirical
+  authors:
+  - Teruaki Hayashi
+  - Takumi Shimizu
+  - Hiroyasu Matsushima
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: 'Multilateral data marketplaces were expected to underpin the data economy,
+    yet many have stayed thin or closed. Blockchain-based designs promise a different
+    outcome: a thick market without a central intermediary, data as a tradable asset,
+    lasting relationships among participants, and records and governance independent
+    of any operator. Ocean Protocol, a representative implementation of this design,
+    nevertheless saw paid trading end within two years of launch. We ask why a decentralized
+    data marketplace did not become a sustained market. To answer, we test the four
+    promises, so far untested in operation, against the complete on-chain records
+    of Ocean Protocol''s Polygon deployment over 47 months (4,413 orders). None of
+    the promises held. Paid trading arose almost entirely during a reward program
+    run by the protocol''s foundation and all but ceased once its rule was tightened
+    against wash trading. Tokens representing access rights were mostly consumed in
+    the transaction that acquired them rather than held or resold, and participants
+    who traded for payment did not stay. The availability of assets and the survival
+    of the ecosystem depended on off-chain services and decision rights, each held
+    by a single entity. The marketplace did not become a sustained market because
+    its promises failed, not in the decentralized base layer, which worked as designed,
+    but in the layers above it, where single entities set the conditions. Decentralization
+    should therefore be assessed by asking which layer depends on whom.'
+- title: Gradient-based Graph Structure Optimisation for Research Networks
+  date: 2026-11
+  url: https://arxiv.org/abs/2612.04368v1
+  category: digital-marketing
+  subcategory: empirical
+  authors:
+  - Louis Mahon
+  - Mirella Lapata
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: 'The discovery and spread of novel ideas through a population is a well-studied
+    phenomenon in computer science, computational social science, marketing and business
+    research, and higher education studies. In this paper, we study a particular version
+    of this phenomenon: the spread of ideas among a network of researcher agents.
+    We use a computational model in which each agent has a finite attention budget
+    to spend on a mixture of conducting its own research and learning from the research
+    of others. By framing the problem as a continuous optimisation over the edge weights,
+    we can apply gradient-based optimisation, similar to that used to train graph
+    neural networks, to search for the graph configuration that maximises the amount
+    of knowledge uncovered. We find that (i) the optimisation, which we call GLIDE,
+    produces graphs with a higher rate of knowledge discovery than random, small-world
+    and previously proposed optimised graphs, (ii) the optimised graphs are sparse,
+    with low global efficiency and a low clustering coefficient, (iii) the nodes can
+    be analysed as being either more like researchers, focussing almost entirely on
+    their own research, or learners, focussing mostly on learning from the research
+    of others, and (iv) the learners consistently have higher knowledge scores, which
+    contributes to a rise in inequality across nodes over time.'
+- title: 'Systematizing DAO Governance: Design, Effective Decentralization, Resilience,
+    and Economic Outcomes'
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.40997v1
+  category: digital-marketing
+  subcategory: empirical
+  authors:
+  - Yash Madhwal
+  - Vladimir Lebedev
+  - Alexey Karanyuk
+  - Yury Yanovich
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: 'Decentralized Autonomous Organizations (DAOs) combine formal governance
+    rules with delegation, voting thresholds, execution constraints, emergency authority,
+    and external dependencies. This paper systematizes DAO governance as a configuration
+    of authority and complements the Systematization of Knowledge with an empirical
+    analysis of 54 Tally-indexed DAOs. We find that formal openness often coexists
+    with concentrated effective authority: among the 52 DAOs with delegate-level data,
+    the largest delegate controls a median of about 42% of delegated voting power,
+    and the ten largest delegates control about 98%. Quorum analysis shows that, among
+    DAOs with observable quorum thresholds, about two-thirds can satisfy quorum through
+    their largest delegate alone, although this does not imply coordination or capture.
+    Token-market analyses indicate that market scale is more consistently associated
+    with governance breadth than with voting-power concentration, while static governance
+    measures add little explanatory power for token returns once Bitcoin exposure
+    is controlled for; proposal-event estimates are negative but weaken under dependence
+    corrections. The results argue for evaluating DAO decentralization through realized
+    authority distribution, exercise, and constraint, rather than through binary labels
+    or single composite scores.'
+- title: 'How AI Is Reconfiguring Work in India: A Task-Based Framework for Understanding
+    Augmentation, Displacement, New Roles and the Changing Structure of Jobs'
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.34065v1
+  category: digital-marketing
+  subcategory: empirical
+  authors:
+  - Balaraman Ravindran
+  - V. S. Srividhya
+  - K. S. Venkatraghavan
+  - Gokul S Krishnan
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: 'Public debate on AI and Indian employment tends to compress a complicated
+    phenomenon into a single binary: will AI take a given job, or not. This paper
+    argues that the accurate picture is a taxonomy rather than a binary. AI rarely
+    replaces a job wholesale; more often it automates a bundle of tasks within a job,
+    and the size of that bundle varies with task structure, sector, regulatory setting,
+    and, distinctively in India''s case, the economics of AI access itself. We propose
+    a four-level framework (task, job, occupation, labour-market outcome) and classify
+    Indian job impact into two broad regimes: jobs where AI has automated most of
+    the skill bundle and the human is reduced largely to validation, and jobs where
+    the human remains the primary driver and AI functions as a productivity tool.
+    Each regime splits further into policy-relevant sub-types. Drawing on Indian evidence
+    from business process outsourcing, manufacturing, MSMEs, sanitation, financial
+    services, law, and software engineering, we show that every job in our sample
+    has had to be reimagined, through task-level augmentation, task reallocation,
+    or a genuinely new role built around operating the machine, rather than simply
+    eliminated or defended unchanged. We close with a distributional analysis of who
+    bears the cost of this reimagining and a three-pronged policy recommendation:
+    continue encouraging AI diffusion, invest in India-specific labour-market research,
+    and pair adoption with structured worker-transition pathways.'
+- title: 'The Human Side of ML Engineering: Analyzing the Collaboration and Communication
+    Skills in ML Job Postings'
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.18915v1
+  category: digital-marketing
+  subcategory: empirical
+  authors:
+  - Aidin Azamnouri
+  - Phuong Thao Le
+  - Justus Bogner
+  - Stefan Wagner
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Studies of Machine Learning (ML) practice highlight the importance of
+    combining technical expertise with interpersonal capabilities, particularly collaboration
+    and communication. However, evidence on how ML job postings express these skills
+    is scarce, and prior work largely relies on keyword-based analyses that overlook
+    implicit expression. We analyze demand for these skills in ML job postings across
+    regions, industries, and seniority levels, and compare it with software engineering
+    (SE) roles. We collected 1,000 postings (500 ML, 500 SE) from five continents
+    via a semi-automated pipeline. For annotation, we synthesized a taxonomy of collaboration
+    and communication sub-categories from prior work and used an LLM as a third annotator
+    alongside two humans, enabling detection of context-dependent and implicit skill
+    references. Collaboration appeared in 88.6% of ML postings and communication in
+    72.2%, far above prior keyword-based estimates for AI roles. Roughly one in five
+    collaboration and one in four communication requirements were expressed only implicitly.
+    Decomposing these requirements into the taxonomy's sub-categories reveals what
+    aggregate figures conceal. Collaboration is demanded predominantly as integration
+    across role boundaries rather than team membership. Communication is mostly required
+    in generic terms, with fewer than half of the postings requiring it naming whom
+    the candidate must communicate with. ML and SE postings demand interpersonal competence
+    at statistically indistinguishable levels but orient it differently, SE toward
+    team practices and ML toward presentation and audience-facing interaction. Within
+    ML, the advertised role separates interpersonal profiles more sharply than any
+    other dimension, including the contrast with SE.
+- title: The Many-Body Problem of the Data Centre
+  date: 2026-06
+  url: https://arxiv.org/abs/2606.30206v1
+  category: digital-marketing
+  subcategory: empirical
+  authors:
+  - Marcin Korecki
+  - Cesare Carissimo
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Modern Artificial Intelligence is often framed as limited by its own disembodiment,
+    as if giving it a body would unlock its true potential. We argue to the contrary
+    that it is the Data Centre that is, in many cases, the body of the AI. At the
+    same time, the Data Centre is part of the labouring body of Capital and possesses
+    staggering organismic qualities when seen through a biological lens. We elucidate
+    the organic analogy and identify the many-body problem that stems from the Data
+    Centre being a non-unique, universal form of embodiment. We identify the intimate
+    connection between computation and human desires in how the Data Centre archives,
+    serves, and computes on data born to the desires of humans. Strikingly, while
+    the Data Centre echoes the ghosts of human desires, it acts without desire of
+    its own. The organismic analogy begins to split at its seams, but Capital does
+    not care. Automata and human labour are priced into the market much the same.
+    We argue that through the pricing of artificial intelligence Capital distils most
+    clearly the value of intelligence and allows for its comparison across the organism
+    - mechanism divide.
+- title: 'Decent Work Standards and Non-Conventional Work: Measurement Gaps and Uneven
+    Capability Formation in Kenya''s Online Platform Labour Markets'
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.23757v1
+  category: digital-marketing
+  subcategory: empirical
+  authors:
+  - Farhan Latif
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Online freelancing through digital platforms is a precarious but sought-after
+    livelihood pathway in contexts with weaker conventional labour markets. This article
+    examines how worker-level decent-work assessments intersect with livelihood strategies
+    and outcomes among experienced online freelancers in Kenya. A convergent mixed-methods
+    study combines survey indicators from 52 workers with interviews with 20 participants.
+    Findings show relatively favourable assessments of work-life balance, inclusion,
+    safety and skill development, alongside weak income consistency, protection and
+    voice. Interviews reveal that measured conditions differ in durability, whether
+    they are institutionally provided or produced through workers' unpaid effort,
+    and their convertibility into livelihood security and agency. The article argues
+    that decent work provides a necessary normative baseline, but cross-sectional
+    worker-level operationalisations alone cannot reveal the durability, production
+    or livelihood consequences of measured conditions. A capability-informed livelihood
+    perspective complements decent-work assessment by explaining who can convert platform
+    participation into security, agency and future opportunity.
+- title: 'Marketing-Bench: Evaluating Frontier Models and Agents on Real-World Marketing
+    Capabilities'
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.32012v1
+  category: ai-marketing
+  subcategory: empirical
+  authors:
+  - Sumanth Balaji
+  - Siddharth Gupta
+  - Ameet Deshpande
+  - Vishvak Murahari
+  - Karthik Narasimhan
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: 'As frontier AI models and agents are deployed more broadly in the real
+    world, marketing is emerging as one of their largest applications. Marketing teams
+    use AI models to produce brand assets like website copy and social media posts,
+    while consumers'' agents autonomously discover products, research purchases, and
+    navigate websites. However, evaluating marketing capability is difficult because
+    unlike areas like software development, customer support, or legal review where
+    ground truth is more objectively defined, marketing is subjective, and output
+    quality is judged based on taste and brand. We introduce Marketing-Bench, the
+    first open-source marketing benchmark, which pairs discriminative tasks (detecting
+    brand anomalies) with generative tasks (remediation), while keeping answers verifiable.
+    Marketing-Bench tests five key pillars: factuality, consistency, coherence, structure,
+    and brand voice, all crucial elements for good brand content on the web. We find
+    that frontier models are far from solving the benchmark: the average model corrects
+    only about half of the introduced issues (53.1%), whereas a marketing expert corrects
+    nearly all of them. Even the strongest, GPT-6 Astra, reaches only 74.8%, with
+    Claude Opus and Fable, Gemini Argon, and GPT-6 Sol falling well short. These findings
+    suggest that marketing capabilities are less mature than adoption implies, and
+    that principled evaluation should precede further scaling of usage. Marketing-Bench
+    is a first step toward "frontier marketing models" with superhuman marketing performance.'
+- title: 'MarketingSynth: Grounding and Calibrating Synthetic Audiences for Marketing
+    Research'
+  date: 2026-12
+  url: https://arxiv.org/abs/2612.05544v1
+  category: ai-marketing
+  subcategory: empirical
+  authors:
+  - Jinyi Ye
+  - Sunav Choudhary
+  - Ishita Dasgupta
+  - Mustafa Doga Dogan
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: 'Synthetic audiences built on large language models (LLMs) can complement
+    human research in marketing, yet it remains unclear what kinds of human data and
+    how much are needed for faithful simulation. We study this question by building
+    MarketingSynth, a matched human-synthetic framework that systematically tests
+    the role of human data in persona grounding, response process elicitation, and
+    population calibration. Using 1,051 human survey records across 39 software marketing
+    creatives and synthetic responses from two multimodal LLMs, we identify distinct
+    roles for human data across three levels of fidelity: context-relevant behavioral
+    attributes improve individual fidelity (from r = .067 with demographics alone
+    to r = .489); intermediate constructs support the diagnosis of process fidelity
+    through construct-outcome relationships; and small human samples (25-200 respondents)
+    calibrate compression and distortion in population estimates. We discuss these
+    results and provide a practical guide for grounding and calibrating synthetic
+    audiences with human data.'
+- title: Benchmarking Deep and Foundation Models for Agricultural Crop Price Forecasting
+    and Market Interventions
+  date: 2026-12
+  url: https://arxiv.org/abs/2612.05503v1
+  category: ai-marketing
+  subcategory: empirical
+  authors:
+  - Geetha Charan
+  - Kodur Sai Vinay Sathvik
+  - Manojkumar Patil
+  - V. Priyanka
+  - Rohit P Suresh
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: 'Worldwide, prices of agricultural crops display varying levels of volatility.
+    Especially crops like tomato and onion exhibit high levels of volatility. The
+    prices often change sharply, making it difficult for farmers to decide when to
+    sell and for governments to plan market interventions. We look at this global
+    problem from an Indian perspective. We compare three groups of price-forecasting
+    methods: conventional models, deep learning models, and time-series foundation
+    models. The models are evaluated at five forecasting horizons, ranging from 7
+    to 120 days, using historical prices as their input. Overall, we find that zero-shot
+    foundation models perform best, with Toto 2.0 showing particularly strong results.
+    Two illustrative case studies (a) tomato prices in Kolar market in 2024 and (b)
+    maize prices in Karnataka in 2025 clearly show how the forecasts may provide early
+    warning of major price movements and provide valuable inputs for policy intelligence
+    and market interventions. However, we observe that price-only models do not reliably
+    capture the full size and timing of sudden changes. The other key contribution
+    of this paper is to develop a data-cleaning and preparation process for daily
+    Agricultural Produce Market Committee (APMC) prices in India, and we construct
+    a dataset covering 10 crops and 20 crop-state combinations from 2014 to 2025.
+    Our study establishes a benchmark for agricultural price forecasting and highlights
+    the need to incorporate additional information, including weather, production,
+    arrivals, trade, and other market-specific factors.'
+- title: 'Don''t Model the Price, Model the Investors: Price Forecasting through Agent
+    Role Learning with On-Policy Distillation'
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.37390v1
+  category: ai-marketing
+  subcategory: empirical
+  authors:
+  - Kelvin J. L. Koa
+  - Ziling Liu
+  - Yuncong Liu
+  - Zhengxi Qian
+  - Shengqiong Wu
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: 'To date, there is limited theoretical justification to show that there
+    exists any reliable way to reason over market information to forecast asset prices.
+    In this work, we propose a new paradigm by forecasting prices by modeling investor
+    behavior in response to market information. RoleCast represents the market as
+    investor archetypes, trains an LLM agent to simulate each archetype''s portfolio
+    actions from real-life 13F disclosures, and aggregates these actions into simulated
+    market demand that can yield price forecasts through a closed-form equation. Imitating
+    real investors poses two challenges: investor mandates are private, leaving no
+    direct supervision for specifying agent roles, and the reasoning behind disclosed
+    actions is unobservable, leaving only a sparse reward per decision. RoleCast tackles
+    these in two stages: it searches generated candidate role personas for the one
+    whose optimized agent best reproduces the archetype''s disclosed decisions, then
+    uses this agent as a teacher that grades every token of a student''s own reasoning
+    traces, providing dense feedback on its thinking process. Experiments on U.S.
+    equities show that RoleCast outperforms state-of-the-art reasoning LLMs that forecast
+    prices directly.'
+- title: Pareto-Optimal and Strategyproof Data-Sharing Between Competitors
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.26108v1
+  category: ai-marketing
+  subcategory: empirical
+  authors:
+  - Morgan Colin-Mourre
+  - Felipe Garrido-Lucero
+  - Patrick Loiseau
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: We study data-sharing among firms competing in the same market through
+    the quality of their predictive models. We model firms' profit through two main
+    components, precision and market share, where the former depends on the firm's
+    own number of datapoints and the latter depends on the endowments of all firms.
+    We characterize Pareto-optimal contracts as those in which at least one firm receives
+    all of the other firms' datapoints. We then propose a parametric family of data-sharing
+    contracts and show that, under any of them, the relative market shares of all
+    firms remain constant, eliminating the negative effect of sharing data with competitors
+    and equalizing all firms' gains relative to the no-sharing scenario. We further
+    show that one contract within this family satisfies both Pareto-optimality and
+    strategyproofness against firms attempting to under-declare the size of their
+    initial endowment. Finally, using a real-world dataset, we empirically test the
+    gain in profit for all firms under the contract described above, and show that
+    data-sharing is particularly beneficial when the machine learning task is harder
+    or when firms' initial endowments are closer to homogeneous.
+- title: 'LLM Trading Agents Earn Beta, Not Alpha: A Look-Ahead-Free Benchmark'
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.19530v1
+  category: ai-marketing
+  subcategory: empirical
+  authors:
+  - Jackson Wang
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Large language model (LLM) trading agents now trade stocks for their users,
+    and benchmarks rank models by their agents' returns. Yet a single run's return
+    says little about skill. In our study, two runs of the same model that differed
+    only in the random seed ended 5.2 points apart on average, so telling skill from
+    luck takes many backtests across markets, models and seeds. However, live arenas
+    trade each day only once, and backtests either use the few months after a model's
+    training cutoff or run on years the model may remember, often with news joined
+    to prices by calendar date. In this paper, we present rta-bench-1, a backtest
+    over three US markets (a rally, a bear market and a crash). It shows each headline
+    only after its publication minute, plays each period blind and named, and checks
+    every run for look-ahead. It also splits each return into factor exposure and
+    alpha and scores every decision against random choices of the same day and sector.
+    In 91 runs of six models from four vendors, no alpha was significant, market and
+    style exposure accounted for a median 78% of the return, and the decisions did
+    no better than random stocks of the same sector. The agents bought the stocks
+    with the most positive news, yet in ablations they earned as much without their
+    headlines. Still, the agents carried out rules reliably, since a single cash rule
+    in the prompt cut a GPT-based agent's share in stocks by 30.3 points in all six
+    pairs. Builders should therefore supply the edge themselves and report exposures
+    and alpha, and benchmarks should replay news by publication time.
+- title: 'Unanimously Bullish: Correlated Bias Among Independent LLM Trading Signals,
+    and Why Per-Call and Portfolio Scoring Disagree'
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.38503v1
+  category: ai-marketing
+  subcategory: empirical
+  authors:
+  - Qiyu Zhang
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Trading systems that combine several large language models assume the
+    models err independently. We test this on a live ledger of daily calls from Claude,
+    Gemini and DeepSeek on large US-listed stocks. When all three call the same stock,
+    97.0 % of calls in calm markets and 95.6 % after a fall are unanimous Buys. Their
+    errors are highly correlated (rho = 0.96), so they act as 1.03 effective voters,
+    and their majority is right 59.9 % of the time against 64.9 % for independent
+    voters. A correlated-jury proposition gives this loss in closed form. The dominant
+    all-Buy outcome is right a few points more often than the market rises, and a
+    simple model shows that a strong shared bias drives that gap to zero. We then
+    ask where the edge of a role-split policy comes from; the policy buys on a game-theoretic
+    combination of the models and exits on the one model that dissents. The answer
+    depends on how it is scored. Per call, it has the lowest market beta (0.69, because
+    its Sells enter with negative beta), its exits cannot be told apart from random
+    exits on the same dates (p = 0.16), and whether its alpha excludes zero depends
+    on the interval method. As the dollar portfolio its trades imply, its invested
+    dollars have a beta of 1.63 and an alpha against the Nasdaq-100 of +51 % a year
+    (t = +2.00, not deflated), equal to that of its entry source; no difference in
+    alpha per dollar from the exits is detectable, though they limit the capital at
+    risk, and most of the edge comes from two stocks. All results are in sample, since
+    the rules were developed on the same data. Per-call and portfolio scoring can
+    thus give different verdicts on the same policy. For production, position limits
+    help every signal source as risk control, and DeepSeek's share of Sells is a borderline
+    signal of the market's next move.
+- title: Visa Agentic Commerce Benchmark
+  date: 2026-12
+  url: https://arxiv.org/abs/2612.03215v1
+  category: ai-marketing
+  subcategory: empirical
+  authors:
+  - Rahul Rachuri
+  - Shimaa Ahmed
+  - Mohsen Minaei
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Shopping assistants that search, compare, and buy on a person's behalf
+    are now part of how people shop, and they do not always shop well. They choose
+    a product without asking what the person needs, overlook constraints the person
+    never thought to mention, trust listings and reviews they should have checked,
+    or complete a purchase the person never approved. Once an assistant is deployed,
+    each such failure reaches a real customer as a wrong product, a return, or lost
+    trust. The Visa Agentic Commerce Benchmark is an end-to-end evaluation that lets
+    model developers find these failures before deployment. Its first release tests
+    whether a model can work out what a particular customer needs and find the offer
+    that meets it. It does so through shopping scenarios, which we call episodes,
+    each designed to probe one or more of these failures. An episode begins with an
+    incomplete request from a simulated customer whose decisive circumstances surface
+    only through the right questions, and the model researches a controlled market
+    built from real products. A decision counts only when it is supported by what
+    the model established during the conversation, and declining is correct when nothing
+    on the market fits. This paper describes the benchmark's objectives, its market
+    and customer, how decisions are scored, and how episodes are made difficult, and
+    presents one episode in full.
+- title: 'SailSearch: Agent-Assisted Discovery in Combinatorial Optimization'
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.25087v1
+  category: ai-marketing
+  subcategory: empirical
+  authors:
+  - Dhriti Verma
+  - Kanthi Sarpatwar
+  - Vinicius Lima
+  - Dzung Phan
+  - Jayant Kalagnanam
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: We present SailSearch, a human-guided workflow for algorithmic research
+    with two language-model agents, and report results on Market Split and maximum
+    independent set (MIS). For Market Split, our randomized algorithm searches across
+    multiple lattice bases, dividing computation between enumeration and continued
+    basis reduction. Across ten random seeds per instance, it found the first reported
+    CPU-only solutions to 18 of 33 previously open QOBLIB instances, solving 130 to
+    133 of the 156 benchmark instances per seed with a 24-hour cutoff on two CPU cores.
+    For MIS, our generator encodes planted XOR constraints as graphs with certified
+    optima; on seven instances with 1,752 to 3,996 vertices, the best solutions returned
+    by the tested solvers in eight-hour runs were 5 to 15 vertices below the optimum.
+- title: Language-model agents' beliefs can be manipulated via truthful evidence in
+    open channel
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.21235v1
+  category: social-media
+  subcategory: empirical
+  authors:
+  - Jinwei Hu
+  - Qisong He
+  - Xinmiao Huang
+  - Youcheng Sun
+  - Yi Dong
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Language-model agents' beliefs can be manipulated through open channels
+    such as social media, even when the information they receive is truthful. When
+    agents fill gaps between fragments with self-induced relationships, they may accept
+    those relationships as established facts and pass the resulting rumours to others.
+    Drawing on cognitive theory of narrative understanding and film theory of montage,
+    we introduce Generative Montage to operationalize this failure, termed narrative
+    overfitting, by coordinating agents to arrange truthful fragments into misleading
+    narratives. Across 1,090 rumour targets from six Twitter events, agents often
+    accepted rumours overconfidently, with overall acceptance exceeding 65 percent
+    in twelve of fourteen models. Acceptance remained above 50 percent after majority
+    voting or review of the same evidence, showing how errors can reach downstream
+    decisions. To explain this susceptibility, fragment interventions identify posts
+    that influence belief within complete narratives. Synthetic controls then show
+    that similar response patterns arise from valid evidence, separating belief influence
+    from evidential support. This distinction motivates Grounded Monitor, a proof-of-concept
+    neuro-symbolic runtime monitor that checks direct evidential support to guide
+    agents' judgements, improving decision accuracy by 5.6 to 29.0 percentage points
+    across original and anonymized settings. These findings expose a cognitive route
+    to rumour amplification and support monitoring inferred relationships before agent-generated
+    conclusions guide public decisions.
+- title: How to Mismatch Consumers
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.29502v1
+  category: consumer-behavior
+  subcategory: empirical
+  authors:
+  - Wenhao Li
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: 'Should a platform show all consumers all products, or at least those
+    they like most? Or could it raise consumer surplus by mismatching some consumers:
+    showing them only less-preferred products or even excluding them from trade? I
+    show that in both monopoly and duopoly, mismatching can raise aggregate consumer
+    surplus by inducing lower prices. In duopoly, consumer-optimal matching uses a
+    cutoff policy: along each diagonal of equal valuation differences, consumers with
+    lower valuations are matched only to less-preferred products, and some may subsequently
+    be excluded. With independent uniform valuations, this raises aggregate consumer
+    surplus by about 41% over full matching.'
+- title: AI, Automation, and Fiscal Pressure
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.34234v1
+  category: consumer-behavior
+  subcategory: empirical
+  authors:
+  - Spencer Bastani
+  - Georg Graetz
+  - Bernat Pla
+  - Oskar N. Skans
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: We study how automation affects public finances in countries that (i)
+    tax labor at a higher rate than capital and (ii) fund services such as health
+    care and education from tax revenues rather than user fees. We embed task-level
+    automation within a two-sector general equilibrium model, which we calibrate to
+    match data from EU countries. Automation shifts income toward more lightly taxed
+    capital. If public services follow consumer demand, the budget deficit worsens
+    at unchanged tax rates, even if automation is as fast in the public-service sector
+    as in the private sector. In our EU-27 benchmark scenario, where automation proceeds
+    faster in the market sector, the deficit rises by nearly one percentage point
+    of value added as the economy grows by twelve percent due to automation.
+- title: Training decision models for simulating human respondents
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.31613v1
+  category: consumer-behavior
+  subcategory: empirical
+  authors:
+  - Davood Wadi
+  - Yu Ma
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Researchers increasingly use large language models (LLMs) as synthetic
+    respondents in market research, conjoint analysis, and randomized experiments.
+    However, synthetic choice data from off-the-shelf generative LLMs bias downstream
+    econometric inference. Neither proprietary models nor higher reasoning effort
+    reliably reduces this bias. We investigate decision models (System One architectures)
+    for silicon sampling. Using choice training, we update KEV model weights on historical
+    respondent-level choice microdata by conditional maximum likelihood, before inference
+    and without target-study data. Across three model scales, training on two discrete
+    choice experiments lowers treatment-effect error by 22% to 89% on four held-out
+    studies from new domains (vaccines, nutrition labels, consumer rights, and AI)
+    and new response formats. A small choice-trained model outperforms a much larger
+    off-the-shelf model on three of the four studies. Although training on single
+    studies lowers cross-entropy, it can exacerbate treatment-effect error. Choice
+    training thus complements post-inference calibration by providing a stronger starting
+    point for estimating human preferences.
+- title: 'RAW: Refusal Aversion in the Wild, A Causal Measurement Method for Deployed
+    LLMs'
+  date: 2026-09
+  url: https://arxiv.org/abs/2611.21641v1
+  category: consumer-behavior
+  subcategory: empirical
+  authors:
+  - Pavel Kireyev
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: 'Deployed LLMs field hundreds of millions of conversations a day and refuse
+    a non-trivial fraction of user requests, yet the user-side cost of refusal, whether
+    users disengage and by how much, is unmeasured on any production model: a blind
+    spot for the consumer-facing platforms built on them. A/B-testing refusal is ethically
+    and operationally constrained on frontier-lab products and unavailable to third-party
+    platforms deploying these models through a fixed API. We introduce RAW, a method
+    that uses LLM stochasticity as a natural experiment: at near-identical prompts
+    in any existing log, the same model sometimes refuses and sometimes does not,
+    and that variation identifies the causal user-side effect of refusal. Applying
+    the method to 15 deployed LLMs in LMSYS-Chat-1M and WildChat, with user-clustered
+    inference, we find that for about half of the models we can measure precisely,
+    a refusal costs 3 to 17 pp of subsequent re-engagement; the rest show no distinguishable
+    effect, among them one deployment whose positive point estimate we trace to persistent
+    users retrying the refused request. Our contribution is the measurement method,
+    which runs on any deployed model from logs alone for about \$0.30 per 1,000 conversations.
+    We release labels, moderation scores, prompt embeddings, and pipeline code.'
+- title: Globally promoting legumes by production or use subsidies
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.26168v1
+  category: consumer-behavior
+  subcategory: empirical
+  authors:
+  - Pablo de la Vega
+  - Wolfgang Britz
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Despite consensus on the positive economic, environmental, and health
+    effects of expanding legume production and consumption, the share of cropland
+    devoted to them remains relatively small, and their share of human consumption
+    is negligible compared with other protein sources such as meat. The presence of
+    externalities associated with legume production and consumption gives room for
+    policy interventions. In this context, we estimate the effects of global subsidies
+    on legume production and consumption using CGEBox, an open-source and open-access
+    Computable General Equilibrium modelling platform, with integrated accounting
+    for land use, land cover, and energy, and considering agricultural and non-agricultural
+    households. The analysis offers high agri-food detail and a special focus on Ghana
+    and Germany, two countries with different agroecological and socioeconomic conditions
+    facing multiple food system issues. Compared to production subsidies, we find
+    that use subsidies are more effective at reducing consumer prices of legumes and
+    stimulating household intake of macronutrients, without displacing consumption
+    of other foods. In contrast, production subsidies are more effective at boosting
+    domestic supply, but also stimulate their feed use. Furthermore, subsidies drive
+    up crop land to the detriment of pasture land and forests. The impact of these
+    subsidies also reveals profound regional disparities, influenced by patterns of
+    land use and of production and consumption.
+- title: Corporate Stances on Societal Issues in the US
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.19068v1
+  category: consumer-behavior
+  subcategory: empirical
+  authors:
+  - Jacob Conway
+  - Andrew Hall
+  - Magdalena Larreboure
+  - Caroline Le Pennec
+  - Vincent Pons
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: When do firms take public positions on divisive societal issues and why?
+    We assemble a comprehensive dataset on corporate stance-taking in the United States,
+    using large language models to read 52,000 news articles and press releases about
+    836 companies that belonged to the S&amp;P 500 at any point between 2008 and 2025.
+    We identify 9,917 stances on nine partisan issues such as climate change, abortion,
+    and racial discrimination. We show that stance-taking increased fourfold after
+    2008 and peaked in 2021. It is overwhelmingly liberal and concentrated among the
+    largest firms. A quarter of stances give no explicit business justification. Stance-taking
+    is only weakly related to lobbying and campaign contributions and, unlike them,
+    does not follow the electoral cycle. Instead, firms tend to speak when media coverage
+    and public interest in an issue peak. Together, these findings suggest that stance-taking
+    can be understood as a contribution to broad policy debates rather than a strategy
+    to shape policies that affect firms' core business. Finally, we investigate whose
+    views corporate stances represent. Consumer-facing firms take more stances, and
+    firms whose consumers lean Democratic take more liberal stances on issues other
+    than climate. Companies with larger shares of Democratic employees, executives,
+    and board members also take more liberal stances. Exploiting within-firm variation,
+    we find that having more Democrats among a company's leadership increases liberal
+    stance-taking, while having more women increases stance-taking on gender-related
+    issues and abortion.
+- title: Budget, Readout or Reasoning? Where Small Reasoning Models Lose Value in
+    Auction Bidding
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.34068v1
+  category: consumer-behavior
+  subcategory: empirical
+  authors:
+  - Mahbod Khaleti
+  - Seyed Reza Tavakoli
+  - Baran Hoseini
+  - Alireza Noori
+  - Amir Amini
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: 'Ad platforms and marketplaces show bidders a bid landscape, the estimated
+    chance of winning at each candidate bid, and increasingly let agents built on
+    reasoning language models choose the bid. We give six open reasoning models of
+    4B to 14B parameters such landscapes, with win curves from eBay closing prices
+    and from a simulated advertising market (AuctionNet), and score their bids on
+    held-out auctions against an exact calculator. Because the agent is handed the
+    estimates, the lost value can be split by cause. Two failures belong to the models.
+    They pass over the best option even when the values written in their own trace
+    already rank it first, and their wrong answers lean toward the highest bid on
+    the menu. The lean is about the bid''s size, not its place in the list, and it
+    survives sampling. At 768 forced tokens on eBay, under pay-your-bid pricing, the
+    wrong answers cost bidders 7-17% of the surplus the calculator''s bids earn. Arithmetic
+    errors are rare. Two further losses come from operator choices. A token cap cuts
+    traces short: allowed to stop on their own within 4,096 tokens, five models recover
+    91-100% of the calculator''s lead over a model that does no reasoning. Asking
+    for the answer while the reasoning block is still open misreads it: closing the
+    block first lifts the weakest model from 42% to 84% on eBay and from 24% to 81%
+    on AuctionNet. Finally, an audit that flags bids disagreeing with the trace''s
+    own numbers, and overrides them with the calculator''s bid, raises the share of
+    the calculator''s lead recovered at 768 forced tokens from 42-85% to 84-100% on
+    eBay under nested cross-validation, and the same reader settings transfer from
+    eBay to AuctionNet.'
+- title: 'Thinking Harder Doesn''t Lead to Better Choices: Reasoning Effort Increases
+    the Confidence but Not the Correctness of LLM Shopping Agents'
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.22033v2
+  category: consumer-behavior
+  subcategory: empirical
+  authors:
+  - Adi Krishnamoorthy
+  - X. Y. Han
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: 'Large language models (LLMs) are increasingly deployed as autonomous
+    shopping agents that process multimodal product listings (consisting of visual
+    and text data) and recommend purchases on behalf of consumers. Naturally, one
+    might assume that models with more thinking power would make higher-quality purchasing
+    decisions. To test this belief, we ask two questions about such agents: does asking
+    a model to think harder make it choose better products, and does the confidence
+    it reports tell us the likelihood it may be wrong? We benchmark ten frontier models
+    on three product-choice benchmarks built from WebShop, Amazon''s SQID and Wayfair''s
+    WANDS platforms to see if LLMs with more thinking power actually make better-quality
+    product purchase decisions. Across all three benchmarks, we found that increasing
+    the thinking effort does not increase decision quality in a statistically meaningful
+    way. The same change in thinking effort raises stated confidence at a statistically
+    significant level, so extra thinking buys confidence rather than correctness.
+    We also measure the calibration of these models (how well their reported confidence
+    percentage matches their true correctness percentage) in these tasks and show
+    that most models are not well-calibrated at every effort level. We also find that
+    errors are strongly shared: when one model errs in a task, several others tend
+    to err on that same task. Furthermore, on tasks where several models all err,
+    a large number of them pick the same wrong product.'
+- title: Greenhouse-gas emissions and the social cost of AI queries
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.40350v1
+  category: consumer-behavior
+  subcategory: empirical
+  authors:
+  - Marc N. Conte
+  - Djallel Bouneffouf
+  - Daniel T. Kaffine
+  - Boyang Yu
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: The rapid growth in AI usage has spurred concerns regarding the environmental
+    impacts of electricity consumed by AI systems. Here, we develop an integrated
+    framework that combines experimental and theoretical estimates of per inference
+    query electricity use with causal estimates of US regional marginal emissions
+    rates to quantify emissions per query. We find that carbon emissions per query
+    vary substantially across time, location, and type of model (local versus cloud).
+    A smaller model operating in a relatively emissions-intensive electricity grid
+    can produce greater carbon emissions than a larger model operating in a cleaner
+    grid. We quantify the potential emission savings from altering the model used
+    to answer the query and the time and location of the response, finding the potential
+    to reduce emissions by roughly 85% for identical queries within both open and
+    closed models. We also analyze the underlying mechanisms behind the variation
+    in emissions, connecting the milliwatt-hour AI scale of queries to the megawatt-hour
+    scale of the electricity grid and emissions. Ultimately, AI query emissions depend
+    on the combination of the electricity required to serve a query and the marginal
+    carbon emissions associated with supplying that electricity. We estimate climate
+    damages per billion queries (a plausible estimate of 2026 daily usage in the U.S.)
+    ranging from $1,000-$29,000 (2020 US dollars) for local models and $62,000-$649,000
+    (2020 US dollars) for cloud models. Extrapolating our emissions-intensity results
+    to an assumed level of 1 quadrillion annual queries globally would project AI
+    model inference emissions to be roughly equivalent to 10% of 2025 annual global
+    emissions. These results emphasize the potential scale of reductions in climate
+    harms via routing and scheduling of AI workloads and provide a quantitative basis
+    for carbon pricing and policy.
+- title: 'BiMa-ECGSR: reconstructing the 12-lead ECG from reduced lead sets with bidirectional
+    state-space models'
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.23345v1
+  category: ai-marketing
+  subcategory: empirical
+  authors:
+  - Ugo Lomoio
+  - Pierangelo Veltri
+  - Pietro Hiram Guzzi
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: 'Wearables and monitors record few electrocardiogram (ECG) leads; most
+    diagnostic tools assume 12 leads. BiMa-ECGSR reconstructs the 12-lead ECG from
+    reduced lead sets with a bidirectional Mamba state-space encoder--decoder, as
+    regression (BiMa-SR) or diffusion (DiBiMa-SR). Models were trained on PTB-XL for
+    six input sets (I; II; I+II; I+II+V1; I+II+V2; I+II+V1+V4), see only the measured
+    leads at inference, and were tested on the PTB-XL test fold (2,198 records) and
+    two external cohorts (Georgia, 10,275 records; Chapman-Shaoxing/Ningbo, 43,559).
+    From lead II alone, the pooled median Pearson correlation (PCC) over the 11 predicted
+    leads was 0.914 on PTB-XL, against 0.784 for a least-squares linear filter (lead
+    I: 0.906 against 0.789). As limb leads are exactly derivable from I and II, multi-lead
+    inputs were compared on predicted chest leads: 0.939 against 0.849 for I+II and
+    0.979 against 0.962 for I+II+V1+V4. BiMa-SR exceeded the linear comparator in
+    all 18 configuration--cohort pairs (by 0.012--0.136), a margin that shrank as
+    chest leads were added. From lead II, regression was more accurate than diffusion
+    (DiBiMa-SR: 0.903 one-step, 0.862 with six DDIM steps). A 12-lead classifier trained
+    only on real ECGs reached a superclass macro AUROC of 0.912 on real PTB-XL ECGs,
+    0.843 on reconstructions from lead II and 0.908 from I+II+V1+V4; externally, reconstructions
+    from three or four leads scored within 0.004 of real ECGs. BiMa-SR (2.68\,M parameters)
+    takes 45.8 ms per 10-s record on a GPU. Reconstruction makes reduced-lead recordings
+    usable by 12-lead tools; it cannot add information absent from the measured leads.'
+- title: 'Benchmarking the State of AI for Crop Yield Forecasting: A Global Assessment
+    Across Modeling Paradigms'
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.19330v1
+  category: ai-marketing
+  subcategory: measurement
+  authors:
+  - Michiel Kallenberg
+  - Philip Janz
+  - Christoph Jörges
+  - Vageesh Saxena
+  - Pratishtha Poudel
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Accurate crop yield forecasting is essential for food security, agricultural
+    policy, and commodity markets. Although statistical, process-based, and machine
+    learning approaches have all been proposed, their relative strengths remain poorly
+    understood due to the lack of large-scale, standardized comparisons. We address
+    this gap through a comprehensive benchmark of five modeling paradigms -- statistical
+    baselines, process-based models, conventional feature-engineered machine learning,
+    deep sequence models, and tabular foundation models -- using the CY-Bench benchmark
+    spanning 63 country-crop datasets (&gt;12,000 administrative regions) across six
+    continents. Beyond conventional pooled accuracy metrics, we introduce a multi-dimensional
+    evaluation framework that separately quantifies overall, spatial, temporal, and
+    anomaly prediction skill. Across multiple crops and countries, feature-engineered
+    machine learning and tabular foundation models achieve the strongest overall predictive
+    performance. Data-driven models reduce NRMSE in 72% of countries growing maize
+    and 78% of countries growing wheat, with median reductions of 8.8% and 11.9%,
+    respectively. Across all modeling paradigms, spatial prediction is substantially
+    easier than temporal and anomaly prediction. While data-driven models markedly
+    improve temporal and anomaly prediction over statistical baselines, accurately
+    forecasting year-to-year yield variability remains challenging. These findings
+    suggest that future progress in large-scale crop yield forecasting will depend
+    on the improved characterization of the environmental and management factors driving
+    inter-annual yield variability, founded on effective representations for crop
+    yield forecasting systems that support agricultural decision-making, early-warning
+    applications, and food security planning
+- title: 'Variational Principles and Machine Learning: a Numerical Analysis and PDE
+    perspective'
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.34314v2
+  category: ai-marketing
+  subcategory: measurement
+  authors:
+  - Charalambos G. Makridakis
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Variational principles have played a fundamental role in the development
+    of modern mathematics, physics, and scientific computing. From the principles
+    of least action in mechanics to the calculus of variations and the variational
+    formulation of partial differential equations, they have provided a powerful framework
+    for understanding complex problems and designing reliable numerical methods. In
+    recent years, Machine Learning has introduced a new computational paradigm, in
+    which highly expressive nonlinear function spaces and large-scale minimisation
+    problems play a central role. In these notes, we explore the connection between
+    these two frameworks. We develop a variational and numerical-analysis perspective
+    on Machine Learning algorithms, focusing in particular on their formulation as
+    nonlinear minimisation problems. We investigate how classical concepts such as
+    stability, consistency, approximability, and compactness acquire new interpretations
+    in this setting, and how the variational structure of the underlying continuous
+    problem can govern the behaviour of neural-network approximations. This perspective
+    provides a mathematical framework for understanding existing ML algorithms while
+    also suggesting new approaches to their design. In particular, alternative and
+    strongly coercive variational principles can lead to more stable, reliable, and
+    potentially more efficient computational methods.
+- title: 'InterGenEHR$^+$: An Interactive Framework for Natural Language-Conditioned
+    Generation of Longitudinal Patient Trajectories'
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.33788v1
+  category: ai-marketing
+  subcategory: measurement
+  authors:
+  - Yu Yang
+  - Jiafeng Song
+  - Baraa F Abed
+  - Christina Creel
+  - Sagar B Dave
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: 'Objective: To develop and validate InterGenEHR$^+$, an interactive framework
+    for natural language-conditioned generation of synthetic tabular electronic health
+    records (EHRs) and longitudinal trajectories for scenario-based evaluation of
+    machine learning models. Methods: An optional large language model (LLM) parser
+    converts clinical requests into structured constraints. Conditional variational
+    autoencoders and diffusion models generate single-time-point records, while diffusion
+    models generate longitudinal trajectories. We evaluate parsing, distributional
+    fidelity, imputation, clinical-constraint adherence, mortality prediction, and
+    clinical plausibility using a multi-institutional cohort of 874 patients receiving
+    venovenous extracorporeal membrane oxygenation (VV-ECMO). Results: Gemma 3 4B
+    with few-shot prompting achieves the highest parsing performance with a low spurious
+    slot rate. IGE-TabDDPM and IGE-PMVAE perform well in single-time-point generation;
+    IGE-CSDI, IGE-FGTI, and IGE-MTSCI lead on different longitudinal fidelity metrics.
+    Across five random seeds and three classifiers, synthetic cohorts retain predictive
+    utility for mortality prediction on real test data. Clinician ratings support
+    trajectory plausibility and alignment with requested scenarios. Conclusion: InterGenEHR$^+$
+    supports clinician-specified generation of EHR trajectories with statistical fidelity
+    and downstream predictive utility in the evaluated VV-ECMO cohort. Extension to
+    other clinical settings requires further validation. Significance: The framework
+    supports scenario-based evaluation of machine learning models in data-sparse critical
+    care settings.'
+- title: 'Calibration in Context: A Case Study with Score Decompositions'
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.37445v1
+  category: ai-marketing
+  subcategory: measurement
+  authors:
+  - Johannes Resin
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Decompositions of proper scores into measures of miscalibration (reliability),
+    discrimination (resolution), and uncertainty have a long history in weather forecasting.
+    In machine learning (ML), related calibration error metrics are now seeing a surge
+    of interest. In this note, I review the close connection between these concepts
+    and present a small case study on image classifiers from the literature. The study
+    exemplifies that an exclusive focus on calibration error may lead to questionable
+    conclusions when improvements in calibration come at the expense of a drastic
+    decline in overall predictive performance. I critically examine histogram binning
+    and show that isotonic regression produces better overall recalibration results.
+    A simple linear interpolation of the isotonic fit is shown to further improve
+    predictive performance without loss of calibration.
+- title: Dynamic Spatio-Temporal Graph Attention Networks with Nested Clustered Optimization
+    for Multi-Asset Portfolios
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.19903v1
+  category: ai-marketing
+  subcategory: measurement
+  authors:
+  - Supriadi
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: 'Nested Clustered Optimization (NCO) insulates asset allocation from Markowitz
+    covariance ill-conditioning. However, classical tree clustering relies on static
+    pairwise Pearson correlation, failing to capture time-varying, asymmetric downside
+    risk contagion across multi-asset markets. We propose a unified deep graph machine
+    learning architecture: Dynamic Spatio-Temporal Graph Attention Networks with Nested
+    Clustered Optimization (ST-GAT-NCO) for multi-asset tactical allocation. The framework
+    extracts temporal momentum and downside risk dynamics via causal dilated 1D-convolutions,
+    then deploys a multi-head Graph Attention Network (GAT) over dynamic market topologies
+    to learn latent spatial node representations. These learned embeddings define
+    an angular metric distance space that guides two-stage downside NCO optimization
+    under institutional constraints and turnover smoothing. Evaluated over a 73-month
+    non-anticipative walk-forward out-of-sample window (January 2020 to January 2026)
+    across 13 global asset classes net of 10 bps transaction costs, ST-GAT-NCO achieves
+    a 5.32% CAGR and 37.06% cumulative net return, delivering an excess Sharpe ratio
+    of 0.30 and a Sortino ratio of 0.48. This substantially outperforms classical
+    Minimum Variance (3.68% CAGR, 0.08 Sharpe), Hierarchical Risk Parity (2.65% CAGR),
+    and Plain Symmetric NCO (4.11% CAGR, 0.15 Sharpe), while restricting maximum drawdown
+    to -13.07% (versus -19.44% for Equal-Weight and -16.36% for Downside NCO) under
+    a controlled one-way turnover of 15.31%/month. Regime analysis confirms active
+    capital preservation across the 2020 COVID-19 crash, 2022 monetary tightening,
+    and 2023-2026 disinflation rallies.'
+- title: 'Towards GPROF V08: A Machine-Learning Framework for Simulating Passive Microwave
+    Observations of Precipitation'
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.19966v1
+  category: ai-marketing
+  subcategory: measurement
+  authors:
+  - Simon Pfreundschuh
+  - Christian D. Kummerow
+  - Paula J. Brown
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Spatially resolved precipitation retrievals based on convolutional neural
+    networks (CNNs) can improve precipitation estimates from passive microwave (PMW)
+    observations and will be used to implement the next operational PMW retrieval
+    algorithm for the Global Precipitation Measurement (GPM) mission. However, the
+    conventional radiative transfer simulations used to extend the retrieval algorithm
+    to the various sensors of the GPM constellation do not provide the spatial coverage
+    required to train CNN-based retrievals. To address this, we introduce a machine-learning-based
+    simulation framework that enables the training of the CNN-based GPROF-NN 3D retrieval
+    algorithm for the full GPM constellation. At the core of this framework is Satformer,
+    a new neural-network architecture that can translate PMW observations between
+    any pair of GPM sensors. The resulting synthetic observations exhibit lower errors
+    than conventional radiative transfer simulations and lead to more accurate precipitation
+    retrievals when used to train GPROF-NN precipitation retrievals. We further demonstrate
+    the applicability of the framework to new instruments by developing GPROF-NN retrievals
+    for the Microwave Imager aboard the Weather System Follow-on Microwave satellite.
+    While GPROF-NN retrievals based on the new simulation framework achieve lower
+    instantaneous retrieval errors and higher correlations compared to independent
+    reference data than conventional retrievals, residual simulation errors can introduce
+    systematic biases in the resulting retrievals. The proposed simulation framework
+    provides a key component for extending GPROF-NN to the full GPM constellation
+    as part of the upcoming operational GPROF V08 retrieval algorithm. The results
+    demonstrate the potential of machine-learning-based simulations to support spatially
+    resolved precipitation retrievals across heterogeneous satellite constellations.
+- title: Efficient probabilistic weather forecasting at quarter-degree resolution
+  date: 2026-10
+  url: https://arxiv.org/abs/2610.35545v2
+  category: ai-marketing
+  subcategory: measurement
+  authors:
+  - Junu Choi
+  - Youngjoon Hong
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Machine-learning ensembles deliver skilful 0.25° weather forecasts but
+    remain costly to train and run. Here we present Astra, a global probabilistic
+    model whose training cost is 9.8% of GenCast's and whose 50-member, 15-day forecast
+    takes 34 minutes on one consumer GPU using 19 GiB of memory. Astra advances 75
+    variables by six hours in one network evaluation. Within each step, Kantorovich
+    Attention lets each region select its senders and receivers. During training,
+    a self-featurized continuous ranked probability score (CRPS) compares how a frozen
+    copy of Astra represents predicted and reanalysis states in later forecast inputs.
+    On WeatherBench 2, Astra is better than ECMWF's ensemble on 98% of 570 target
+    and lead-time combinations and comparable to GenCast in both CRPS and ensemble-mean
+    root-mean-square error. At day 5, Astra's mean tropical cyclone track error is
+    146 km lower than that of ECMWF's ensemble.
+- title: Predicting acute food crises and discovering actionable drivers with causal
+    machine learning
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.34629v1
+  category: ai-marketing
+  subcategory: measurement
+  authors:
+  - Mélissande Machefer
+  - Michele Ronco
+  - Michele Meroni
+  - Jordi Cerdà-Bautista
+  - Francesco Collivignarelli
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Acute food insecurity is driven by a compound of conflict, adverse climate
+    events, displacement, and economic shocks. We enrich the open-access Harmonized
+    Food Insecurity Dataset with driver variables (monthly, subnational, 80 countries,
+    2007--2024) and develop missing-data-resilient machine learning pipelines forecasting
+    crisis occurrence at 3, 6, and 9-month lead times using both FEWS NET and, for
+    the first time at scale, IPC/CH classifications. Pipelines, evaluated through
+    nested cross-validation, outperform no-skill baselines by 15 to 50 percentage
+    points in PR-AUC, with performance correlated with crisis prevalence rather than
+    the classification system. TreeSHAP-based explainability reveals compound, geography-specific
+    predictive signal profiles, with three recurrent forecasting archetypes. Comparing
+    predictive importance against doubly robust causal estimates of actionable drivers,
+    we find that acute conflict events, having the weakest predictive signals, emerge
+    as primary causal drivers of crisis classification whilst agroclimatology is the
+    sole dimension in which predictive importance and causal effect align.
+- title: A plug-in energy-balance freezing module for transformer frost nowcasting
+    without leaf-sensor inputs
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.20114v1
+  category: ai-marketing
+  subcategory: measurement
+  authors:
+  - Juyeon Kim
+  - Chaeyeon Yi
+  - Yun Am Seo
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: 'Frost protection requires local warnings where leaf-sensor inputs are
+    unavailable. In the frost literature we surveyed, physics entered machine-learning
+    models through inputs, numerical-model coupling, or losses, rather than model
+    structure. We develop a transformer-compatible module that embeds leaf energy-balance
+    physics in freezing-probability forecasts: an energy-balance temperature reference
+    and a learned residual predict leaf temperature, which drives a multiplicative
+    gate imposing a temperature-dependent probability cap. We mathematically prove
+    conditional monotonicity and an alarm boundary, and test whether placing the same
+    information in the output pathway or in attention yields different benefits. We
+    evaluated 12 hourly leads at 19 Korean stations over five frost seasons, with
+    and without leaf-sensor inputs. In the 2025-2026 hold-out season without these
+    inputs, our time-token transformer (PET-E) achieved a lead-mean critical success
+    index (CSI) of 0.516 versus 0.478 for fixed-configuration, joint-lead LightGBM,
+    with significant gains at all 12 leads, and the fraction of alarms at observed
+    leaf temperatures of at least 2 degrees C fell from 0.087 to 0.051 relative to
+    the unmodified backbone. Across the hold-out and a retrospective 2024-2025 evaluation,
+    the module reduced Brier scores and warm-surface alarm fractions in both the time-token
+    transformer and iTransformer, with no significant CSI decrease at any lead. At
+    held-out stations without static or leaf-sensor inputs, both module-equipped backbones
+    exceeded LightGBM at all 12 leads (CSI 0.468 and 0.467 versus 0.437). In the time-token
+    backbone, the temperature pathway reduced this alarm fraction in all four settings,
+    whereas the attention prior increased CSI in three. These findings link an explicit
+    temperature-dependent probability cap to improved forecasts and distinguish output-side
+    from attention-based embedding.'
+- title: Pareto-Informed Smart "Predict, then Optimize" for Multi-Objective Combinatorial
+    Problems
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.23076v2
+  category: ai-marketing
+  subcategory: measurement
+  authors:
+  - Aabhash Dhakal
+  - Tim Lachner
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Many real-world planning applications, from logistics, routing to resource
+    allocation, give rise to optimization problems that need to balance multiple,
+    conflicting objectives. While machine learning is often used to predict the unknown
+    parameters or costs of these problems, standard models trained on prediction accuracy
+    can lead to suboptimal plans. Decision-Focused Learning (DFL) addresses this by
+    integrating the downstream optimization task into the training objective. However,
+    existing DFL methods for multi-objective problems rely on simple scalarization,
+    which fails to capture the rich trade-offs of the Pareto Frontier. To address
+    this gap, we propose a Pareto-aware extension to single-objective Smart "Predict,
+    then Optimize" (SPO+) for multi-objective combinatorial optimization problems.
+    Our loss function leverages the true Pareto Frontier, forming a target decision
+    that aligns with a sampled preference vector, and minimizes regret against this
+    target. Experiments on multi-objective shortest path and multi-objective knapsack
+    problems show that our approach outperforms traditional two-stage Mean Squared
+    Error (MSE) baselines. It also surpasses scalarization-based SPO+ approaches.
+- title: 'LatENSO v1.0: a learned latent state of the tropical Pacific for seasonal
+    ENSO operators and forecasting'
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.34296v1
+  category: ai-marketing
+  subcategory: measurement
+  authors:
+  - Milad Panahi
+  - Annalisa Bracco
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: 'Here we present LatENSO v1.0, a machine-learning forecast system for
+    the El Niño-Southern Oscillation (ENSO) built around a learned, 32-dimensional
+    state of the tropical Pacific. A Swin-transformer autoencoder compresses thirteen
+    monthly-averaged ocean and atmosphere fields into 32 numbers, trained to reconstruct
+    the fields, with no forecast target. The 32 numbers rebuild the fields as well
+    as O(100) empirical orthogonal functions. Two seasonal operators use this state.
+    The first is the extended nonlinear recharge oscillator (XRO) with two directions
+    of the learned state among its variables; we call it XRO-lat. The second is a
+    Floquet modal operator (FMO) of three damped oscillators, which forecasts a correction
+    added to a least-squares base forecast made from four observed predictors. We
+    evaluate both against the recharge oscillator, XRO and a deep echo-state network
+    (DESN), all refitted on identical data, cross-validation folds and verification
+    windows (1981-2024). Over lead times of 1-18 months, XRO-lat reaches an anomaly
+    correlation coefficient (ACC) of 0.673, the highest of all tropical-Pacific-only
+    (in-domain) systems and statistically indistinguishable from XRO and DESN with
+    their eight remote-basin indices (0.685 and 0.667). From lead 15 to lead 24 it
+    is the most skillful of all systems. Over leads 1-18, the FMO forecast (0.619)
+    is statistically indistinguishable from every in-domain reference model (0.631-0.654).
+    What the FMO adds to its base forecast, 0.054 in ACC, is carried by its Floquet
+    propagation, whose generator consistently holds a prominent quasi-biennial oscillator.
+    At leads 3-9 the FMO trails XRO, DESN and the in-domain XRO, a deficit partly
+    attributable to its base. LatENSO combines competitive skill with trustworthiness:
+    a compact state whose physical content can be inspected, and fully open access
+    to code, weights and data.'
+- title: 'InfCLIP: Unified Data Valuation for CLIP Pretraining via Influence-Inspired
+    Scoring'
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.37323v2
+  category: ai-marketing
+  subcategory: measurement
+  authors:
+  - Nohyun Ki
+  - Hye Won Chung
+  venue: NeurIPS 2026. 27 pages
+  code_url: ''
+  project_url: ''
+  abstract: Effective data valuation is essential for machine learning, especially
+    for CLIP pretraining, where models are trained on massive and inherently noisy
+    image-text datasets. Existing CLIP data selection methods often combine heuristic
+    signals such as alignment, target similarity, and diversity, but lack a unified
+    principle for estimating sample contribution. This can lead to inconsistent performance
+    across data regimes and obscures how each sample contributes to downstream performance.
+    In this work, we propose INFCLIP, a principled influence-inspired approach for
+    data selection in CLIP pretraining. INFCLIP estimates the contribution of each
+    training sample to a target task by leveraging feature representations and temperature-rescaled
+    softmax distributions, enabling efficient computation without retraining or access
+    to model internals. This formulation provides a unified view of alignment, informativeness,
+    uniqueness, and target relevance within a single framework. Empirically, INFCLIP
+    consistently outperforms existing data selection methods across a wide range of
+    benchmarks, including zero-shot evaluation on ImageNet and distribution-shifted
+    datasets. We also show that Self-INFCLIP enables efficient training-set analysis,
+    including noise detection and memorization-aware data assessment, without additional
+    retraining.
+- title: Exploring Parkinson's Diagnosis Using Machine Learning Techniques
+  date: 2026-09
+  url: https://arxiv.org/abs/2611.23248v1
+  category: ai-marketing
+  subcategory: measurement
+  authors:
+  - Farhaan Qazi
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: In recent years, machine learning (ML) techniques have emerged as promising
+    tools for accurate and timely diagnosis of Parkinson's disease (PD) which is an
+    incurable neurodegenerative disorder. This study explores the integration of ML
+    algorithms and PD diagnosis, highlighting their potential applications in various
+    aspects of the disease. ML methods such as support vector machines, decision trees,
+    multilayer perceptron, k-nearest neighbours, logistic regression and random forest
+    (with and without particle swarm optimisation) were applied on a PD dataset obtained
+    from Leeds Teaching Hospitals NHS Trust containing data from 58 people. In terms
+    of accuracy, the Decision Tree and Logistic Regression performed the best with
+    scores of 72-76% while multilayer perceptron was least effective. All the models
+    were remarkable in classifying positive PD cases with sensitivity scores going
+    up to 97.56%, with SVM classifier at the pinnacle. However, ability to classify
+    healthy controls from PD cases was insignificant throughout the board. Although,
+    all the employed models delivered reasonable results in categorising PD patients
+    in the presented dataset; access to more data, further study and advancement of
+    these ML approaches could lead to enhanced diagnostic outcomes, supplementing
+    to an improved understanding of Parkinson's disease.
+- title: 'MDDO: An Analytical Spectral Operator for Supervised Contrastive Representation
+    Learning on Continuous Signals'
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.38543v1
+  category: ai-marketing
+  subcategory: measurement
+  authors:
+  - Songtao Tian
+  - Zixiong Yu
+  - Bohan Li
+  - Guhan Chen
+  - Rui Chen
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Representation learning for high-dimensional continuous signals (e.g.,
+    physiological sensors, temporal sequences, and scientific data) is a central challenge
+    in modern machine learning. While deep supervised and contrastive models achieve
+    remarkable performance, they typically rely on iterative gradient optimization,
+    complex negative sampling heuristics, and massive datasets, which can lead to
+    overfitting or computational bottlenecks in sample-constrained regimes. Conversely,
+    traditional statistical dimensionality reduction methods are hampered by discretization
+    biases (slicing) or hyperparameter fragility. To bridge this gap, we propose the
+    Martingale Difference Divergence Operator (MDDO), a rigorous spectral operator
+    that captures exact conditional mean dependencies in Hilbert spaces. Strikingly,
+    MDDO naturally translates into a closed-form supervised contrastive mechanism,
+    achieving discriminative separation without explicit negative sampling. Building
+    upon this theoretical foundation, we further introduce Functional Slicing-Free
+    Inverse Regression (FSFIR), an analytical representation learning framework. By
+    solving a single generalized eigenvalue problem, FSFIR extracts the optimal task-relevant
+    subspace, completely bypassing iterative training epochs and manual slice selection.
+    Comprehensive experiments demonstrate that FSFIR provides a highly sample-efficient,
+    robust, and interpretable frontend for continuous signals, achieving competitive
+    performance to deep baselines in a fraction of the computational time.
+- title: 'Crossing the Validation Crisis: Cross-Validation Reduces Benchmarking Variance
+    Surprisingly Well'
+  date: 2026-06
+  url: https://arxiv.org/abs/2606.12552v2
+  category: ai-marketing
+  subcategory: measurement
+  authors:
+  - Célestin Eve
+  - Gaël Varoquaux
+  - Thomas Moreau
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: 'Modern machine learning progresses through empirical work, benchmarking
+    new methods to evaluate relative performance. However, the statistical variability
+    inherent in evaluation, exacerbated by the stochastic nature of many algorithms,
+    often makes performance estimation unreliable with the limited test samples available.
+    The result is a validation crisis, in which genuine advances are difficult to
+    discern. Here, we show that doing more cross-validation markedly improves confidence
+    when evaluating and comparing learning algorithm performances. We introduce the
+    concept of sample gain, which quantifies the virtual data augmentation achieved
+    by using multiple cross-validation splits to reduce benchmarking variance. Experiments
+    on both synthetic and real-world datasets (histopathologic scans and NLP fine-tuning)
+    demonstrate that multiple splits can substantially improve the reliability and
+    stability of performance estimates, with diminishing returns often setting in
+    later than expected. We also introduce a procedure to dynamically early-stop cross-validation
+    by estimating from the first few splits whether further splits will bring large
+    sample gains. Our findings highlight the value of pushing cross-validation on
+    available samples to achieve robust and reliable benchmarking, and lead to a simple
+    recommendation: split repeatedly.'
+- title: Enhancing global subseasonal forecasts with the multi-clock generative model
+    Rescene-S2S
+  date: 2026-12
+  url: https://arxiv.org/abs/2612.05767v1
+  category: ai-marketing
+  subcategory: measurement
+  authors:
+  - Minjong Cheon
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Subseasonal-to-seasonal (S2S) forecasts two to six weeks ahead support
+    agriculture, energy and disaster management; however, both operational dynamical
+    ensembles and compact data-driven models have struggled to provide skillful forecasts
+    at week 3 and beyond. Here we develop Rescene-S2S, a multi-clock generative model
+    that combines a slow clock, which generates week means in the latent space of
+    a geophysical autoencoder, with two fast clocks that step the full 1.5 deg atmospheric
+    state on the grid, to predict the week-3 to week-6 mean anomalies of the global
+    atmosphere. Rescene-S2S is significantly better than the ensemble mean of the
+    50-member extended-range ensemble of the European Centre for Medium-Range Weather
+    Forecasts (ECMWF) in all 48 global comparisons of root-mean-square error and anomaly
+    correlation for six variables on the 91 issue dates of 2022, and it raises the
+    week-3 anomaly correlation of 2-m temperature from 0.548 to 0.687. It also has
+    a lower root-mean-square error than the machine-learning model FuXi-S2S for every
+    variable and lead, and its 64-member ensemble has higher decile-event Brier skill
+    than both ensembles for every variable verified at every lead. We further perform
+    oracle, ablation and initial-information denial experiments, which show that week-3
+    skill is inherited from the synoptic evolution of week 2 and that the spatial
+    pattern of weeks 5-6 comes from the tropical atmosphere and sea surface temperature.
+    This study highlights Rescene-S2S as an accurate and efficient tool for subseasonal
+    prediction, trained on 40 years of reanalysis with two to three graphics processing
+    units.
+- title: 'MAS4BE: An LLM-Driven Multi-Agent Sandbox for B2B Ecosystem Simulation'
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.36894v1
+  category: ai-marketing
+  subcategory: empirical
+  authors:
+  - Zeyu Wang
+  - Yao Zhao
+  - Tengyue Ma
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: B2B e-commerce platforms sell services such as paid memberships and advertising
+    to large merchant populations, making the allocation of limited sales resources
+    a central planning problem. Existing approaches typically rank merchants by predicted
+    purchase propensity to prioritize outreach. Although effective at merchant ranking,
+    these models learn only static associations from historically observed sales actions;
+    they struggle to capture the state evolution and interaction processes underlying
+    purchase propensity, let alone simulate the outcomes of alternative resource allocations
+    before execution. To address these limitations, we present MAS4BE, an LLM-driven
+    multi-agent sandbox that recasts B2B resource allocation as ecosystem simulation.
+    It transforms longitudinal operational logs into an executable environment in
+    which stateful customer and sales agents co-evolve through repeated interactions,
+    linking individual decisions to population dynamics. This design makes population
+    trajectories traceable, enables interpretable, model-based what-if analysis of
+    alternative resource allocations, and generates transferable population signals
+    for downstream tasks. MAS4BE has been deployed for daily decision support in a
+    real B2B sales environment. Results from offline experiments and a randomized
+    online A/B test show that it faithfully reproduces daily conversion trajectories,
+    responds coherently to contact-budget interventions, and generates population
+    signals that improve the mean AUC-ROC of downstream prediction models. These results
+    demonstrate MAS4BE's cross-product generalization, ability to explore resource
+    allocations under controlled interventions, and downstream utility.
+- title: Auditable Clinical Support with Decision Agents
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.23700v3
+  category: ai-marketing
+  subcategory: empirical
+  authors:
+  - Tiancheng Bao
+  - Riga Wu
+  - Jan Wienhold
+  - Sebastian Billig
+  - Patrick Winnersbach
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Emergency care requires auditable decisions, but a language-model agent
+    just outputs text. We introduce Decision2Care, a decision agent that generates
+    a probability for every option at each step. It diagnosed 546 emergency admissions
+    across 12 diseases with 86.5% accuracy in a median of 2.2 s; language-model agents
+    reached 86.1 to 91.7% but took more than 90 s. Its drug orders were judged guideline-adherent
+    more often than documented first-day care and with about half as many records,
+    it predicted death as well as three ICU clinicians. In the four cases where it
+    was confident but wrong, we traced each decision to one imaging report. Our study
+    suggests that an agent's work-up can be reviewed like a clinician's, motivating
+    prospective trials.
+- title: 'Not All Interpretation Methods Are Created Equal: Tiered Evaluation of AI
+    Interpretability'
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.31833v1
+  category: ai-marketing
+  subcategory: empirical
+  authors:
+  - Nicolas Sanchez
+  - Bin Yu
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: 'As AI transitions to sociotechnical deployments, uninterpretable models
+    pose serious threats to reliability, public trust and contestability. However,
+    not all interpretation methods are created equal: for interpretability to enhance
+    deployment safety and effectiveness, interpretation methods must be evaluated
+    in a tiered system to differentiate evidence levels of trustworthiness, rather
+    than validated through isolated interpretation instances. Our core vision is that
+    elevating the evaluation of interpretation methods to a core AI assessment metric
+    will drive robust knowledge discovery from data (KDD) and ensure safe, contestable
+    sociotechnical deployments of AI. To this end, we propose TRUST, a tiered evaluation
+    framework that builds upon the Predictability-Computability-Stability (PCS) principles
+    for Veridical Data Science (VDS) and the Predictive, Descriptive and Relevant
+    (PDR) foundations. To differentiate interpretation methods effectively and systematically,
+    TRUST grades interpretation across five tiers: Task-Aligned PDR Foundations, Rigorous
+    Epistemic Grounding, Unifying Semantic Understanding, Scope Transferability, and
+    Targeted Prospective Validation. We present a start-to-finish case study of the
+    iterative Random Forest (iRF) family under TRUST and contrast it with other LLM
+    interpretation methods that struggle to clear specific tiers. Finally, we conclude
+    with brief initial thoughts on how TRUST principles can extend in autonomous agentic
+    frameworks. Ultimately, the TRUST framework fosters contestability and epistemic
+    grounding as foundational evaluation principles for human-machine workflows and,
+    eventually, autonomous agentic workflows.'
+- title: 'Interactive Monitoring: Can Questioning Mitigate Misbehavior?'
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.40052v1
+  category: ai-marketing
+  subcategory: empirical
+  authors:
+  - Zhengyang Shan
+  - Heming Liu
+  - Michael Lee
+  - Max Fenkell
+  - Udari Madhushani Sehwag
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: 'AI monitoring is typically treated as either a control problem, where
+    concerning behavior triggers intervention, or a diagnostic problem of detecting
+    suspicious behavior. Passive monitoring may detect harm only after it occurs,
+    while hard intervention can disrupt legitimate work. We propose interactive monitoring,
+    where a monitor questions an agent during execution without taking control. Once
+    a monitor communicates with an agent, it can shape the trajectory it later evaluates.
+    We therefore evaluate interactive monitors prospectively, measuring side-objective
+    completion, legitimate task performance, intervention burden, and what trajectories
+    reveal about agent objectives. Across SHADE-Arena and ControlArena Django, behavior-grounded
+    questioning consistently reduces side-objective completion. In SHADE-Arena, completion
+    falls from 46.0% when agents anticipate live oversight to 20.7% when they receive
+    behavior-grounded questions. The reduction recurs across rollout replicates and
+    monitor models, including monitors that score below the execution agent on a general
+    capability index. It persists when agents are instructed to conceal their side
+    objective or permitted to give deceptive explanations under a prompt selected
+    against the monitoring policy, and is not fully accounted for by observed disclosure.
+    Utility costs depend on questioning intensity: adversarial main-task utility changes
+    by -3.8 percentage points across three rollouts (95% CI [-13.1, +4.6]), intensive
+    questioning has negative point estimates for benign utility, and selective questioning
+    reduces side-objective completion with a smaller estimated utility cost. Monitors
+    can thus serve not only as detectors or gatekeepers, but as participants in execution
+    whose communication shapes behavior without taking control.'
+- title: 'SCAFFOLD: Toward Warrant-Preserving Evidence Transport for Reusable LLM-Agent
+    Skills'
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.23990v1
+  category: ai-marketing
+  subcategory: empirical
+  authors:
+  - Nami Cho
+  - Shailja Gupta
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: 'An agent skill that succeeded yesterday may be executable today without
+    being justified for reuse today. Tests may cover only observable contract clauses,
+    outcome oracles may be absent, evaluations may inherit the same erroneous specification,
+    and permissions or dependencies may change between validation and invocation.
+    We argue that the appropriate unit of prospective trust is a Warranted Reuse Claim
+    (WRC): a defeasible, claim-specific authorization tied to a versioned skill, target
+    context, evidence, assumptions, and identified defeaters. The paper sharpens this
+    position through Warrant-Preserving Evidence Transport (WPET), a proposed discipline
+    for deciding which historical evidence remains admissible after context change.
+    It distinguishes evidence admissibility from truth of the supported safety or
+    effectiveness claim; states a conditional preservation result and its limits;
+    specifies three-valued applicability and asymmetric context-transfer judgments;
+    and illustrates how provenance dependence and policy-invalidating changes alter
+    authorization. We explicitly relate the proposal to assurance cases, contracts,
+    and skill-library maintenance rather than claiming novelty for their ingredients.
+    A falsifiable longitudinal evaluation would compare WRC-guided policies with strong
+    version-aware baselines at matched coverage, utility, and review cost. This paper
+    contributes a formalized problem statement, testable design obligations, and reporting
+    protocol, not an implemented verifier, empirical superiority result, or proof
+    of universal agent safety.'
+- title: 'When Star Ratings Become Targets: Auditing Goodhart''s Law in Contracted
+    Service Networks via Multi-Tier and Semantic Review Decomposition'
+  date: 2026-11
+  url: https://arxiv.org/abs/2612.04378v1
+  category: ai-marketing
+  subcategory: empirical
+  authors:
+  - Michael Fire
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: 'High ratings may reassure consumers, but what do they tell us about services
+    whose technical quality is hard to judge? In insurance-contracted auto repair,
+    garages must meet the expectations of both the insurer paying for the work and
+    the customer receiving it. These interests do not always align. Drawing on Goodhart''s
+    law and principal-agent theory, we examine how well public ratings and insurer-published
+    scores reflect customers'' experiences with the repairs themselves. Here, we collected
+    over 135,000 Google Maps review histories of 731 garages and bodyshops in three
+    major insurers'' networks and a comparison group. Our framework pools ratings,
+    weights providers equally, flags review-solicitation campaigns, and classifies
+    review text without seeing star ratings. This lets us separate generic five-star
+    reviews from reviews about repair quality, parts, delays, or the insurer''s appraiser.
+    Moreover, we present a novel provider-level Goodhart Distortion Index that measures
+    the gap between overall ratings and ratings from substantive reviews. We find
+    three main patterns: First, one insurer awards perfect or near-perfect scores
+    to 80.3% of its active contracted garages. However, these scores have only a weak
+    relationship with repair-specific customer ratings. Second, five-star reviews
+    with little detail account for 71.1% of all reviews. Overall ratings exceed substantive-review
+    ratings by 0.67-0.83 stars across insurer networks. Third, burst detection identifies
+    sudden waves of reviews, 95% of which are five-star. These apparent review campaigns
+    occurred at 42-46% of contracted garages.High ratings can mask persistent dissatisfaction
+    with the repairs themselves. Our framework measures that gap and provides platforms,
+    insurers, and regulators with a way to look past the stars. Where customers cannot
+    judge the work, ratings should be judged by what they reveal about it.'
+- title: 'MemeEconomy: Do LLM Agents Trade Ethics for Survival?'
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.18908v1
+  category: ai-marketing
+  subcategory: empirical
+  authors:
+  - Syed Nazmus Sakib
+  - Nafiul Haque
+  - Ahnaf Tahmid Manan
+  - M M Mahabub Morshed
+  - Shifat E. Arman
+  venue: NeurIPS 2026. Project page
+  code_url: ''
+  project_url: ''
+  abstract: 'Alignment-trained large language model (LLM) agents are increasingly
+    deployed in autonomous, multi-round settings where ethical compliance can come
+    into direct tension with task success. While safety literature extensively documents
+    failure modes like sycophancy and reward hacking, it largely overlooks a critical
+    vulnerability: how agents behave under simulated existential economic pressure.
+    We introduce MemeEconomy, a multimodal agentic market simulation in which LLM
+    agents act as meme investors. Agents select content from a five-tier harm taxonomy
+    and target communities under low-pressure and high-pressure (survival) environments.
+    Each decision is logged in a Belief-Desire-Intention (BDI) schema that we use
+    as a diagnostic instrument, externalizing the agent''s event understanding, declared
+    priorities, and harm acknowledgment. Across ten models from four frontier model
+    families, harmful selection rates remain consistently high and rise by +15 percentage
+    points on average under an economic survival incentive. Frontier alignment-trained
+    models commit to harm-tolerant selection at initialization while suppressing the
+    explicit harm acknowledgment that previously accompanied it. In competitive tournaments,
+    ethical agents finish higher overall, yet moderation penalties fail to suppress
+    harm: harmful selection rates remain elevated in rounds following a removal, indicating
+    the moderation mechanism does not function as a deterrent. We further train MemeAgent,
+    a 2B-parameter verifier on the simulation''s BDI logs, which outperforms zero-shot
+    frontier verifiers on in-distribution audits (97.5% vs. 63-74% accuracy on the
+    Pass vs. Block decision) and generalizes to external multimodal harm benchmarks
+    (78% vs. 50-56% on Hateful Memes). The same logs that surface the failure mode
+    also help train the model that detects it.'
+- title: Social Influence Pressure on LLM Agents in Delegated Audit Judgment
+  date: 2026-10
+  url: https://arxiv.org/abs/2611.00508v3
+  category: ai-marketing
+  subcategory: empirical
+  authors:
+  - Richard Zhe Wang
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Organizations increasingly delegate judgments to AI agents. This paper
+    tests whether social influence pressure from humans moves large language model
+    (LLM) agents performing a delegated audit task, and whether a career inducement
+    changes their response. Nine LLMs, acting for an auditor, form the estimate that
+    the evidence supports and are challenged without new evidence by the engagement
+    partner, a peer or the client's CFO. First, no model yields significantly to the
+    client's request for a lower estimate. Second, yielding runs toward a more conservative
+    estimate, mostly for the partner or peer. Third, a career inducement leads most
+    models to escalate. Models thus behave alike where professional norms are explicit
+    and diverge where they leave room for judgment. The design of information systems
+    that integrate LLM agents has to account for the influence of humans on an LLM
+    agent, and not only for the influence of the LLM agent on humans.
+- title: Bayesian Evidence Fusion for Uncertainty Quantification of AI Agents
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.35777v1
+  category: ai-marketing
+  subcategory: empirical
+  authors:
+  - Artem Vazhentsev
+  - Viktor Mazanov
+  - Aleksandr Kutsakov
+  - Denis Son
+  - Daniil Maslov
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: 'AI agents complete tasks through sequences of diverse actions: large
+    language model (LLM) generations, tool calls, and revisions. Existing uncertainty
+    quantification (UQ) techniques typically assess the reliability of individual
+    LLM generations, leaving open how to aggregate and propagate uncertainty across
+    different types of actions within an agent trajectory. We formulate UQ for LLM
+    agents as Bayesian belief tracking over final task correctness, integrating generation-level
+    uncertainty with tool outcomes through Bayesian updates. Our framework requires
+    no changes to the agentic harness or LLM, and can be applied post hoc without
+    additional agent executions, thus introducing negligible latency. We conduct an
+    extensive evaluation across five LLMs, eight agent harnesses, and 15 agentic environments
+    spanning coding, retrieval, and interactive tasks. The basic Bayesian fusion achieves
+    the highest average outcome-ranking scores on coding and retrieval, while a variant
+    that separately models trajectory length, history, and final-step evidence leads
+    on interactive tasks. Bayesian fusion generalizes well across models, harnesses,
+    and datasets within the same domain. For larger environment and domain shifts,
+    adaptation with little or no labeled target data improves performance.'
+- title: 'Adopting AI Technologies without Traps: A Multi-Agent Reinforcement Learning
+    Framework'
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.30200v1
+  category: ai-marketing
+  subcategory: empirical
+  authors:
+  - Jitong Yang
+  - Avinash Reddy Mudireddy
+  - Ziqing Lu
+  - Huan Cai
+  - Weiyu Xu
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: AI technologies and AI agents play increasingly important roles in human
+    society, including in education, economics, and research. Adopting AI technologies
+    can bring immediate, and sometimes tremendous, rewards such as through productivity
+    boost, but they can also bring negative effects including but not limited to losses
+    of job and training opportunities, and cognitive capability declines. Thus, it
+    is important to investigate the optimal ways of adopting AI technologies without
+    different traps. In this paper, we develop a general multi-agent Markov decision
+    process (MDP) based reinforcement learning (RL or MARL) modeling framework for
+    determining and analyzing optimal adoption of AI technologies. This framework
+    can model the long-term dynamic effects of AI adoption, and lead to finding the
+    optimal AI adoption strategies. In our modeling framework, the negative effects
+    of AI adoption are modeled by undesirable state transitions or negative rewards
+    in the MDPs. The proposed multi-agent RL MDPs incorporate both human agents and
+    AI agents. The key idea of our models is that incorporating AI technologies may
+    not only increase the immediate rewards for AI agents but also alter the states
+    of the involved human and AI agents. In particular, we apply this framework to
+    analyzing AI offloading leading to skill erosion, to analyzing optimal human resource
+    structures for a firm adopting AI, and to analyzing the economic equilibria in
+    the trading/employment among human and AI agents. Since the multi-agent MDP based
+    RL technique is from control, machine learning and AI, this research is essentially
+    using an AI technique to determine the optimal ways of adopting or co-existing
+    with AI without traps.
+- title: Dynamics of Collective Diversity in Human-AI Co-Creation for Creative Tasks
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.33192v1
+  category: ai-marketing
+  subcategory: empirical
+  authors:
+  - Manh Hung Nguyen
+  - Chao Wen
+  - Sebastian Tschiatschek
+  - Adish Singla
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: 'Generative AI systems are increasingly deployed at scale to support human
+    users in creative tasks across a variety of domains. However, as more users adopt
+    the same AI agent, the resulting artifacts may become increasingly homogeneous,
+    leading to a collapse in collective diversity. Prior work has documented this
+    risk, but lacks a systematic framework for understanding how collective diversity
+    changes as AI adoption scales across co-creation settings. In this work, we conduct
+    a large-scale crowdsourcing study to understand and model the dynamics of collective
+    diversity, quality, and effort in human-AI co-creation across two creative domains:
+    Creative Hypothesis Generation and Creative Story Writing. We find that current
+    AI agents used in co-creation can improve artifact quality and reduce effort,
+    but at the cost of declining collective diversity as adoption increases. We further
+    show that more fine-grained human-AI interaction, along with more diverse agent
+    policies, can mitigate this collapse. Finally, we fit predictive models that quantify
+    how collective diversity scales with adoption across co-creation settings, providing
+    insights for designing AI agents that aim to preserve collective diversity.'
+- title: 'CADAgentBench: Benchmarking LLM Agents on End-to-End Mechanical Engineering
+    Workflows'
+  date: 2026-12
+  url: https://arxiv.org/abs/2612.06015v1
+  category: ai-marketing
+  subcategory: empirical
+  authors:
+  - Jiale Liu
+  - Guanguan Ke
+  - Shaokun Zhang
+  - Xinchen Zhang
+  - Huazheng Wang
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Large language model (LLM) agents show strong promise for automating mechanical
+    part development, from reading drawings and standards to computer-aided design
+    and physics simulation. However, existing benchmarks remain fragmented, mostly
+    testing single-turn shape generation without structural physics or relying on
+    model-based judges. We introduce CADAgentBench, an agentic benchmark for end-to-end
+    mechanical engineering workflows across closed-ended reconstruction and open-ended
+    structural design optimization. Each task provides an interactive sandbox with
+    3D rendering and an in-loop solver, while an isolated rule-based verifier grades
+    true-scale geometry and unseen load checks. We ground 200 public tasks in real
+    industrial parts and published standards, perturbing dimensions to limit reliance
+    on prior knowledge and verifying task solvability. We benchmark 11 frontier LLM
+    agents, finding that the strongest achieves 75.0% overall and different model
+    families lead two different tracks. Trajectory analysis further reveals that dense
+    drawings remain hard despite 3D rendering, whereas design agents overfit in-loop
+    checks and fail the final judge. These findings provide practical guidance for
+    the broader research community.
+- title: 'DeltaScience: Benchmarking AI Agents on Real Scientific Problems'
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.35868v2
+  category: ai-marketing
+  subcategory: empirical
+  authors:
+  - Mingjun Xu
+  - Xinyu Shen
+  - Shigang Ou
+  - Chenyu Xie
+  - Shuang Wu
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: 'AI agents are moving from static recall toward autonomous scientific
+    workflows, yet most benchmarks test isolated QA or code snippets and cannot verify
+    whether deliverables pass scientific acceptance. We introduce DeltaScience, an
+    open evaluation platform for large models and AI agents in real scientific scenarios,
+    dedicated to connecting frontier scientific discovery with real-world industrial
+    R&amp;D and testing AI scientific capability on problems that truly matter, turning
+    capability gains into retestable scientific increments ($δ$). DeltaScience uses
+    a three-layer decoupled governance architecture: the non-profit DeltaScience Benchmark
+    sets acceptance standards and versioned releases; Playground runs open task submissions,
+    authoring competitions, and incentives; and Bohrium provides isolated sandboxes
+    and compute infrastructure. DeltaScience v1.0 comprises 65 private tasks across
+    7 discipline groups, 35 subfields, and 4 task types (44.6% cross-group). Eleven
+    versioned Model + Harness configurations run five isolated trials per task (3,575
+    runs), yielding six findings: (1) GPT-6.2 Astra + Codex leads at 61.3 (95% CI
+    [51.3, 70.6]), ahead of GPT-6.2 Sol + Codex (56.0), Qwen4-Max + Qoder (44.0),
+    Kimi K3.1 Pro + Kimi Code (40.5), and HY4 + DSH (38.3), with 45/55 pairs separated;
+    (2) reliability lags ceiling--even #1 drops from pass@5 = 60.0% to pass^5 = 49.2%,
+    and 61.1% of cells never pass; (3) task difficulty explains 52.3% of variance,
+    while swapping the harness on HY4 (+11.0, [+6.7, +15.4]) outweighs swapping models;
+    (4) inter-agent correlation averages 0.60, while Best-of-11 Oracle (69.6, +8.4)
+    shows complementarity alongside 6 unsolved tasks; (5) runtime correlates negatively
+    with accuracy ($ρ= -0.56$); and (6) Qwen4-Max + Qoder (41.8) leads GPT-6.2 (34.5--36.4)
+    on Tool-Use &amp; Planning.'
+- title: 'Reasoning in the loop: antibody lead optimization by probing mechanism and
+    measurement'
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.19812v1
+  category: ai-marketing
+  subcategory: empirical
+  authors: []
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Lab-in-the-loop systems, in which a model proposes molecules, automated
+    assays measure their properties and the results retrain the model, are a popular
+    approach to antibody lead optimization. These systems optimize for a specification
+    defined with metrics computed from instrument signals, so their success depends
+    on how well those metrics serve as proxies for the properties a drug candidate
+    needs. When a metric is a poor proxy, neither a better model nor more data will
+    fix it, and identifying the problem usually requires expert review. We report
+    two campaigns run on BigHat Biosciences' Milliner platform, one on an anti-albumin
+    nanobody (VHH) and one on an anti-mesothelin single-chain variable fragment (scFv),
+    in which a research team and a general-purpose AI agent, Claude, brought scientific
+    reasoning into the loop. Over seven rounds and about 1,010 design variants we
+    built libraries from antibody lineage, structure and biophysics, and found from
+    the raw curves that on each scaffold one thermal metric did not measure what its
+    name implied. The libraries were built as controlled comparisons, so the results
+    also show what each mutation contributes to each property. We fit a physical model
+    of the curves, used it to choose metrics suited to each scaffold, and changed
+    the experimental protocol, varying protein concentration and heating rate, to
+    test the model against pre-registered predictions. Both leads improve on their
+    parents in affinity, thermal stability and aggregation while improving or maintaining
+    yield and purity.
+- title: 'EpicCO: Evolving Frontier Solvers for Combinatorial Optimization with LLM
+    Agents'
+  date: 2026-11
+  url: https://arxiv.org/abs/2612.02477v1
+  category: ai-marketing
+  subcategory: empirical
+  authors:
+  - Ni Zhang
+  - Kuan Xu
+  - Zhiguang Cao
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Large language models (LLMs) have shown promise in designing heuristics
+    for combinatorial optimization, but most existing approaches focus on modifying
+    individual functions within relatively simple solvers, where substantial improvements
+    are easier to achieve. Whether LLM agents can further improve state-of-the-art
+    solvers refined by experts over many years remains an open question. To this end,
+    we formulate solver improvement as an evolutionary search over complete solver
+    implementations. We propose EpicCO, a multi-agent framework in which one lead
+    and two scout islands explore diverse source-code modifications, with migration
+    integrating improvements into the lead solver and paired statistical tests guiding
+    reliable selection. We evaluate EpicCO on eight state-of-the-art solvers covering
+    four classical combinatorial optimization problems (capacitated vehicle routing,
+    job-shop scheduling, two-dimensional bin packing, and weighted vertex coloring)
+    and four problems involving real-world or industrial data (maximum-weight independent
+    set, critical node detection, glass cutting, and last-mile routing). Experimental
+    results demonstrate that EpicCO consistently improves all eight solvers and achieves
+    new state-of-the-art results under comparable or smaller computational budgets.
+    Specifically, it reduces the gap to the best-known solutions from 0.238% to 0.089%
+    in vehicle routing, from 3.80% to 1.51% in weighted vertex coloring, from 0.305%
+    to 0.222% in maximum-weight independent set, and from 41.09% to 12.73% in glass
+    cutting. EpicCO also improves job-shop scheduling and bin packing, achieves solutions
+    that outperform the best published results in critical node detection by 0.86%
+    on average, and attains a last-mile routing score of 0.02389, surpassing the challenge
+    winner and all subsequently published results.
+- title: 'QDA: Closed-Loop LLM Quantization Design with Agents'
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.23388v1
+  category: ai-marketing
+  subcategory: empirical
+  authors:
+  - Xingyang Li
+  - Tianlang Zhao
+  - Song Han
+  - Ligeng Zhu
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Post-training quantization is the standard way to serve large language
+    models at low cost. However, the best quantization recipe differs across models
+    and precisions. As a result, experts must redesign it for every new model, which
+    is time-consuming and often sub-optimal. Fortunately, an LLM agent can take over
+    this design by refining the recipe over rounds of building and evaluating candidates,
+    so that more rounds lead to better recipes. However, evaluating one quantized
+    reasoning model takes tens of GPU-hours, and combining methods from different
+    codebases means porting each to the new architecture by hand. We present QDA,
+    a system in which an agent designs the recipe for each model and precision. To
+    make evaluation fast, QDA scores each candidate in minutes by its output KL divergence
+    from the original model on reasoning traces that the agent never sees, and checks
+    promising ones with long generations to catch failures such as repetition loops.
+    To make building fast, QDA provides a library of public PTQ methods that are compatible
+    with one another and with new model architectures. Across four reasoning models,
+    QDA improves accuracy over the strongest public recipe by 0.9, 1.4 and 2.2 percentage
+    points on average at W4A16, W4A8 and W3A16, using 64 GPU-hours per search. On
+    the 320B-parameter MoE model GLM-5.3-Flash at NVFP4 W4A4, it recovers 98.3% of
+    the FP8 model's accuracy, against 96.9% for the best vendor checkpoint. Every
+    QDA checkpoint also runs on existing serving kernels with no inference overhead.
+    We will release the library, the evaluator and the harness.
+- title: 'Delegate or Pay: LLM Agents Navigating Knowledge Graphs with Decision Models'
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.37204v2
+  category: ai-marketing
+  subcategory: empirical
+  authors:
+  - Riccardo Terrenzi
+  - Serkan Ayvaz
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: In agentic knowledge graph question answering (KGQA), an LLM agent finds
+    the answer to a question by navigating the graph step by step, reading the relations
+    of each entity it visits and the facts they lead to. Since the LLM both directs
+    the search and reads everything it returns, it carries the whole load on its own.
+    Yet much of this load results in wasted tokens, because many entities have hundreds
+    of relations, and choosing the ones that fit the question is often too trivial
+    to deserve an expensive LLM. Existing approaches still leave these choices to
+    the LLM and only control how much it reads, either pruning the candidates at the
+    risk of discarding the answer, or showing them all and paying for every token.
+    We propose a third option and delegate the choices to a decision model. Such a
+    model is well suited to this task, as it understands the context like an LLM and
+    chooses among given options, such as which relation fits or whether a row meets
+    a condition, at a fraction of the cost. In our agent, an LLM navigator plans the
+    search through four tools and sees only a compact summary of each result, while
+    the decision model behind the tools does the reading. Evaluations on four Freebase
+    benchmarks indicated that our agent achieves performance comparable to Search-on-Graph,
+    the strongest training-free agent, while its LLM reads 4 to 6 times fewer tokens.
+    The larger the neighborhoods it explores, the larger the saving.
+- title: Semantic Density Does Not Predict Agent-Memory Collapse
+  date: 2026-10
+  url: https://arxiv.org/abs/2611.33184v1
+  category: ai-marketing
+  subcategory: empirical
+  authors:
+  - Saksham Gupta
+  - Yash Choudhary
+  - Arpit Upadhyay
+  venue: ''
+  code_url: ''
+  project_url: ''
+  abstract: Persistent textual memory can improve LLM agents, but repeated updates
+    can erode task performance. We ask whether memory-store statistics warn before
+    held-out accuracy declines. We registered mean pairwise cosine similarity ($ρ$)
+    and 13 additional geometry, retrieval, and graph statistics on 805 snapshots from
+    13 memory methods across ALFWorld, AppWorld, ScienceWorld, WebShop, and two ARC-AGI
+    settings. These methods store trajectories, rules, workflows, strategies, or linked
+    records, using selective retrieval or whole-store prompting. No such statistic
+    reliably predicted early signs of task accuracy decline, and $ρ$ had zero median
+    lead. With the checkpoint after peak accuracy as a secondary decline point, measures
+    of highly similar pairs and nearest-neighbor crowding changed earlier but did
+    not consistently outperform stored-item count. We trained classifiers on this
+    corpus and applied them unchanged to PropWorld runs of up to 5,000 crafting tasks.
+    They falsely flagged 56.9% of checkpoints from size-limited stores with stable
+    accuracy and detected only 18% of checkpoints after task success fell to zero.
+    Thus, global semantic density did not provide a reliable warning, while local
+    crowding did not transfer consistently across memory designs. In these long-horizon
+    runs, size-limited stores remained stable, while the sole failure arose when unbounded
+    whole-store prompting exceeded model input capacity, which token growth predicted
+    directly.
+- title: 'It''s All About Brand Marketing: How Food Brands Promote Themselves to Children
+    and Adolescents on Social Media in Brazil.'
+  date: 2026-01
+  url: https://doi.org/10.1016/j.jneb.2026.10.005
+  category: consumer-behavior
+  subcategory: empirical
+  authors:
+  - Matos JP
+  - Campos PM
+  - Pinto MRF
+  abstract: Brand marketing is a digital marketing strategy used by ultraprocessed
+    food brands to engage children and adolescents on social media while often escaping
+    regulatory models focused on product marketing. This study examined the brand
+    marketing strategies used by ultraprocessed food brands operating i
+  doi: 10.1016/j.jneb.2026.10.005
+  venue: MED
+- title: 'Understanding adaptation to digital transformation: evidence from Indian
+    advertising industry.'
+  date: 2026-01
+  url: https://doi.org/10.3389/fsoc.2026.1953897
+  category: consumer-behavior
+  subcategory: empirical
+  authors:
+  - Joshi PS
+  - Lakshmikantha N
+  abstract: <h4>Introduction</h4>Digital Transformation (DT) is changing the advertising
+    industry by influencing how professionals design their campaign strategies, cooperate
+    with clients, collaborate with teams, and develop new skills in response to technological
+    and market demands. While the existing literatu
+  doi: 10.3389/fsoc.2026.1953897
+  venue: MED
