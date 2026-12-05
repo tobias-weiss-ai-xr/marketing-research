@@ -33,9 +33,48 @@ def clamp_future_date(yyyymm):
     if (y, m) > (now.year, now.month):
         return now.strftime("%Y-%m")
     return yyyymm
+
+DATE_RE = re.compile(r"^\d{4}-\d{2}$")
+
+
+def has_valid_date(date):
+    """True if date is a well-formed YYYY-MM string."""
+    return bool(date) and bool(DATE_RE.match(date))
+
+
+def is_usable_entry(entry):
+    """Quality gate: entries need a title, a URL and a valid YYYY-MM date.
+
+    Entries without a date would fail validate_papers.py and break CI,
+    so they are dropped at fetch time instead of polluting papers.yaml.
+    """
+    if not entry.get("title") or not entry.get("url"):
+        return False
+    return has_valid_date(entry.get("date", ""))
+
+
+def crossref_date(item):
+    """Extract a clamped YYYY-MM date from a Crossref work.
+
+    Crossref spreads dates across fields by work type: published-print /
+    published-online for journal articles, published for preprints, issued
+    (which may carry date-parts [[None]]), created as a last resort.
+    Walk the chain and return the first date with a usable year.
+    """
+    for key in ("published-print", "published-online", "published",
+                "issued", "created"):
+        d = item.get(key) or {}
+        for parts in d.get("date-parts") or []:
+            if not parts or not parts[0]:
+                continue
+            month = parts[1] if len(parts) > 1 and parts[1] else 1
+            return clamp_future_date(f"{parts[0]}-{month:02d}")
+    return ""
 from pathlib import Path
 
 import requests
+import os
+import tempfile
 import yaml
 
 BASE = Path(__file__).resolve().parent.parent.parent
@@ -74,8 +113,36 @@ SUBCATEGORY_RULES = [
 SUBCATEGORY_FALLBACK = "application"
 
 
-def classify_subcategory(title, abstract=""):
-    """Assign a subcategory using keyword rules against title + abstract."""
+def classify_subcategory(title, abstract="", cfg=None, category=None):
+    """Assign a subcategory.
+
+    With a taxonomy ``cfg`` (dict with ``taxonomy.subcategories`` and
+    optional ``subcategory_keywords``) only labels that are actually
+    configured are returned: keyword match first, then a
+    category-scoped fallback (first configured subcategory of the
+    given category, else the first configured one).  Template labels
+    like "application"/"method" are never emitted in cfg mode.
+
+    Without ``cfg`` the generic keyword rules below apply (portable
+    fallback for repos whose taxonomy uses template labels).
+    """
+    if cfg:
+        subs = (cfg.get("taxonomy") or {}).get("subcategories") or []
+        valid = [s.get("id") for s in subs if s.get("id")]
+        text = f"{title} {abstract}".lower()
+        for rule in (cfg.get("subcategory_keywords") or []):
+            rid = rule.get("id")
+            if rid not in valid:
+                continue
+            for kw in rule.get("keywords", []):
+                if kw and kw.lower() in text:
+                    return rid
+        if category:
+            for s in subs:
+                if s.get("category") == category and s.get("id"):
+                    return s["id"]
+        for sid in valid:
+            return sid
     t_lower = title.lower()
     text = f"{title} {abstract}".lower()
     for subcat, keywords, title_only in SUBCATEGORY_RULES:
@@ -191,7 +258,8 @@ def fetch_crossref(query, max_results=10):
             params={
                 "query": query, "rows": str(max_results),
                 "select": ("DOI,title,abstract,author,published-print,"
-                           "published-online,container-title,type,URL"),
+                           "published-online,published,issued,created,"
+                            "container-title,type,URL"),
             },
             timeout=30,
         )
@@ -211,17 +279,13 @@ def fetch_crossref(query, max_results=10):
                 for a in item.get("author", [])[:3]
             ]
             venue = (item.get("container-title") or [""])[0]
-            pp = (item.get("published-print")
-                  or item.get("published-online") or {})
-            dp = pp.get("date-parts", [[]])[0] if pp else []
-            year = str(dp[0]) if dp else ""
-            month = f"{dp[1]:02d}" if len(dp) > 1 else "01"
+            date = crossref_date(item)
             url = (item.get("URL", "")
                    or f"https://doi.org/{doi}" if doi else "")
             if title:
                 results.append({
                     "title": title,
-                    "date": clamp_future_date(f"{year}-{month}" if year.isdigit() else ""),
+                    "date": date,
                     "url": url, "authors": authors,
                     "abstract": abstract[:300], "venue": venue, "doi": doi,
                 })
@@ -449,14 +513,14 @@ def append_to_yaml(yaml_path, new_papers):
             entry["venue"] = e["venue"]
         papers.append(entry)
     data["papers"] = papers
-    # Atomic write: temp file + os.replace so a crash/timeout mid-write
-    # never truncates papers.yaml (plain open('w') once lost 14k lines).
-    import os
-    _tmp = str(yaml_path) + f".tmp.{os.getpid()}"
-    with open(_tmp, "w", encoding="utf-8") as f:
+    # Atomic write: pid-suffixed tmp + os.replace so a crash/timeout
+    # mid-write can never truncate papers.yaml (a plain open('w') once
+    # lost 14k lines in marketing-research).
+    tmp_path = str(yaml_path) + f".tmp.{os.getpid()}"
+    with open(tmp_path, "w", encoding="utf-8") as f:
         yaml.dump(data, f, default_flow_style=False,
                   allow_unicode=True, sort_keys=False)
-    os.replace(_tmp, yaml_path)
+    os.replace(tmp_path, yaml_path)
 
 
 # ── Main ─────────────────────────────────────────────────────────────────
@@ -520,8 +584,12 @@ def main():
         print(label, flush=True)
         entries = fetcher(query)
         new = 0
+        skipped = 0
         for e in entries:
-            if not e.get("title") or not e.get("url"):
+            if not is_usable_entry(e):
+                # no title/url, or no valid YYYY-MM date — dropping it keeps
+                # validate_papers.py (and CI) green
+                skipped += 1
                 continue
             if is_dup(e, by_id, titles_lower):
                 continue
@@ -535,7 +603,8 @@ def main():
             by_id[e["url"]] = e
             titles_lower.append(e["title"].lower().strip())
             new += 1
-        print(f"  → {new} new (from {len(entries)} results)", flush=True)
+        print(f"  → {new} new (from {len(entries)} results, "
+              f"{skipped} skipped: missing date/title/url)", flush=True)
         time.sleep(args.sleep)
 
     print(f"\nTotal new papers: {len(all_new)}", flush=True)
