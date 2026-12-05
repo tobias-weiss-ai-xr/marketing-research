@@ -1,7 +1,7 @@
 # Literature Review
 
-**Generated:** 2026-11-29  
-**Corpus:** 17,559 papers across 11 categories
+**Generated:** 2026-12-05  
+**Corpus:** 20,516 papers across 11 categories
 
 > Synthesis of the corpus. Category insights are grounded in title/abstract analysis of the papers themselves.
 
@@ -11,17 +11,17 @@
 
 | Rank | Category | Papers |
 |------|----------|--------|
-| 1 | AI & Marketing | 4029 |
-| 2 | Surveys, Trends & Meta-Studies | 2362 |
-| 3 | Social Media & Creator Marketing | 2008 |
-| 4 | Digital & Performance Marketing | 1960 |
-| 5 | Consumer Behavior & Psychology | 1915 |
-| 6 | Brand Strategy & Management | 1831 |
-| 7 | Customer Experience, Omnichannel & Retail | 1360 |
-| 8 | Analytics, Attribution & Measurement | 642 |
+| 1 | AI & Marketing | 4529 |
+| 2 | Social Media & Creator Marketing | 2698 |
+| 3 | Surveys, Trends & Meta-Studies | 2592 |
+| 4 | Digital & Performance Marketing | 2501 |
+| 5 | Consumer Behavior & Psychology | 2161 |
+| 6 | Brand Strategy & Management | 2068 |
+| 7 | Customer Experience, Omnichannel & Retail | 1490 |
+| 8 | Content & Storytelling | 891 |
 
 **Time span:** 1987–2026 (median year 2016)
-**Dominant aspects:** Empirical Studies (6990), Frameworks & Models (3208), Reviews & Surveys (2660)
+**Dominant aspects:** Empirical Studies (8408), Frameworks & Models (3719), Reviews & Surveys (3110)
 
 ---
 
@@ -29,17 +29,17 @@
 
 | Category | Total | Last 12m | Prior 12m | Growth | 12-m share | Papers/mo |
 |----------|------:|---------:|----------:|-------:|----------:|----------:|
-| Survey | 2362 | 1923 | 217 | +786% | 81% | 160.2 |
-| Brand | 1831 | 1388 | 231 | +501% | 76% | 115.7 |
-| Social Media | 2008 | 1482 | 249 | +495% | 74% | 123.5 |
-| Digital Marketing | 1960 | 1451 | 244 | +495% | 74% | 120.9 |
-| Consumer Behavior | 1915 | 1398 | 263 | +432% | 73% | 116.5 |
-| Cx Retail | 1360 | 964 | 241 | +300% | 71% | 80.3 |
-| Ai Marketing | 4029 | 2717 | 759 | +258% | 67% | 226.4 |
-| Analytics | 642 | 400 | 170 | +135% | 62% | 33.3 |
-| Content Marketing | 591 | 347 | 170 | +104% | 59% | 28.9 |
-| B2B | 370 | 194 | 102 | +90% | 52% | 16.2 |
-| Privacy Data | 491 | 248 | 160 | +55% | 50% | 20.7 |
+| Survey | 2592 | 2144 | 211 | +916% | 83% | 178.7 |
+| Brand | 2068 | 1610 | 231 | +597% | 78% | 134.2 |
+| Consumer Behavior | 2161 | 1628 | 255 | +538% | 75% | 135.7 |
+| Social Media | 2698 | 1886 | 388 | +386% | 70% | 157.2 |
+| Cx Retail | 1490 | 1080 | 234 | +362% | 72% | 90.0 |
+| Digital Marketing | 2501 | 1755 | 383 | +358% | 70% | 146.2 |
+| Ai Marketing | 4529 | 3048 | 836 | +265% | 67% | 254.0 |
+| Analytics | 672 | 420 | 174 | +141% | 62% | 35.0 |
+| B2B | 392 | 204 | 106 | +92% | 52% | 17.0 |
+| Privacy Data | 522 | 273 | 150 | +82% | 52% | 22.8 |
+| Content Marketing | 891 | 482 | 276 | +75% | 54% | 40.2 |
 
 ---
 
@@ -48,13 +48,13 @@
 | Cell | Papers |
 |------|--------:|
 | `b2b/measurement` | 8 |
-| `analytics/theory` | 41 |
-| `b2b/review` | 43 |
-| `b2b/theory` | 43 |
-| `b2b/case-study` | 53 |
-| `content-marketing/measurement` | 53 |
-| `analytics/case-study` | 55 |
-| `privacy-data/measurement` | 56 |
+| `analytics/theory` | 44 |
+| `b2b/review` | 44 |
+| `b2b/theory` | 44 |
+| `b2b/case-study` | 54 |
+| `analytics/case-study` | 56 |
+| `privacy-data/case-study` | 56 |
+| `privacy-data/measurement` | 58 |
 
 ---
 
@@ -70,12 +70,12 @@
 
 | Author | Papers (recent) |
 |--------|-----------------|
-| Loso Judijanto | 17 |
-| Tony Wijaya | 15 |
-| Worldly Knowledge Publishing Centre | 15 |
+| Ratih Hurriyati | 21 |
+| Worldly Knowledge Publishing Centre | 20 |
+| Loso Judijanto | 18 |
+| Tony Wijaya | 13 |
 | Alberto Regis | 12 |
-| Hassan Ali Al-Ababneh | 10 |
-| Rhian Indradewa | 10 |
+| Usep Suhud | 12 |
 
 ---
 
@@ -84,19 +84,31 @@
 
 ### AI & Marketing (`ai-marketing`)
 
-**Corpus size:** 4029 papers
+**Corpus size:** 4529 papers
 
 **Recent papers:**
 
-- [2026-11] A Study on the Research Description Development at Grand View Research — https://doi.org/10.55041/ijcope.v2i11.032
-- [2026-11] Adoption and Effectiveness of AI-Personalized Email Marketing: A Cross-Industry Study of Indian — https://doi.org/10.31237/osf.io/q8xc7_v1
-- [2026-11] AI and Technology in Marketing — https://doi.org/10.1093/9780197859063.003.0072
+- [2026-12] MarketingSynth: Grounding and Calibrating Synthetic Audiences for Marketing Research — https://arxiv.org/abs/2612.05544
+- [2026-12] Benchmarking Deep and Foundation Models for Agricultural Crop Price Forecasting and Market Inte — https://arxiv.org/abs/2612.05503
+- [2026-12] Visa Agentic Commerce Benchmark — https://arxiv.org/abs/2612.03215
+
+---
+
+### Social Media & Creator Marketing (`social-media`)
+
+**Corpus size:** 2698 papers
+
+**Recent papers:**
+
+- [2026-12] Impact of Social Media Influencer Marketing on Consumer Purchase Intention — https://doi.org/10.33774/coe-2026-9xsc1
+- [2026-12] Best Influencer Marketing Agencies for 2027: Top 10 Guide — https://doi.org/10.5281/zenodo.24764491
+- [2026-11] A quantitative study of social media marketing practices and perceived small business growth in — https://doi.org/10.1080/26437015.2026.2753692
 
 ---
 
 ### Surveys, Trends & Meta-Studies (`survey`)
 
-**Corpus size:** 2362 papers
+**Corpus size:** 2592 papers
 
 **Recent papers:**
 
@@ -106,33 +118,21 @@
 
 ---
 
-### Social Media & Creator Marketing (`social-media`)
-
-**Corpus size:** 2008 papers
-
-**Recent papers:**
-
-- [2026-11] A quantitative study of social media marketing practices and perceived small business growth in — https://doi.org/10.1080/26437015.2026.2753692
-- [2026-11] Abuse of Data-Driven Market Power and Monopsony of Personal Data by Social Commerce Platforms f — https://doi.org/10.62504/jsi1614
-- [2026-11] ANALYSIS OF SOCIAL MEDIA MARKETING, CUSTOMER REVIEWS AND CONTENT ATTRACTIVENESS ON PURCHASE DEC — https://radjapublika.com/index.php/IJEBAS/article/view/6658
-
----
-
 ### Digital & Performance Marketing (`digital-marketing`)
 
-**Corpus size:** 1960 papers
+**Corpus size:** 2501 papers
 
 **Recent papers:**
 
-- [2026-11] A Study on Brand Equity Dilution and Digital Marketing Adjustment Caused by Excessive Collabora — https://doi.org/10.54097/5xyq8m67
-- [2026-11] A Study on Digital Marketing Strategies for Lead Generation and Customer Acquisition in Profess — https://doi.org/10.55041/ijcope.v2i11.009
-- [2026-11] A Study on the Impact of Social Media and Digital Marketing on Consumer Buying Behaviour — https://doi.org/10.48175/ijarsct-40578
+- [2026-12] ТРАНСФОРМАЦІЯ СТРАТЕГІЙ УПРАВЛІННЯ БРЕНДОМ У ЦИФРОВОМУ МАРКЕТИНГОВОМУ СЕРЕДОВИЩІ — https://doi.org/10.32782/bses.102-24
+- [2026-12] An artist ranking system based on social media mining — https://arxiv.org/abs/2612.03582
+- [2026-12] What Crosses Borders on Netflix? Origins, Markets, and Genre Signatures — https://arxiv.org/abs/2612.04986
 
 ---
 
 ### Consumer Behavior & Psychology (`consumer-behavior`)
 
-**Corpus size:** 1915 papers
+**Corpus size:** 2161 papers
 
 **Recent papers:**
 
@@ -144,7 +144,7 @@
 
 ### Brand Strategy & Management (`brand`)
 
-**Corpus size:** 1831 papers
+**Corpus size:** 2068 papers
 
 **Recent papers:**
 
@@ -156,7 +156,7 @@
 
 ### Customer Experience, Omnichannel & Retail (`cx-retail`)
 
-**Corpus size:** 1360 papers
+**Corpus size:** 1490 papers
 
 **Recent papers:**
 
@@ -166,9 +166,21 @@
 
 ---
 
+### Content & Storytelling (`content-marketing`)
+
+**Corpus size:** 891 papers
+
+**Recent papers:**
+
+- [2026-12] Impact of Content Marketing Strategies on Brand Awareness and Consumer Engagement in Digital Me — https://doi.org/10.64388/ire1726054
+- [2026-11] Analisis Komparatif Strategi Content Marketing Instagram Pada Sedya Kopi dengan Estrologi — https://doi.org/10.47233/jkomdis.v6i3.5371
+- [2026-11] Content Marketing Through Living Expression · Luminous Morphic Marketing, Chapter Five — https://doi.org/10.5281/zenodo.23988104
+
+---
+
 ### Analytics, Attribution & Measurement (`analytics`)
 
-**Corpus size:** 642 papers
+**Corpus size:** 672 papers
 
 **Recent papers:**
 
@@ -178,21 +190,9 @@
 
 ---
 
-### Content & Storytelling (`content-marketing`)
-
-**Corpus size:** 591 papers
-
-**Recent papers:**
-
-- [2026-11] Analisis Komparatif Strategi Content Marketing Instagram Pada Sedya Kopi dengan Estrologi — https://doi.org/10.47233/jkomdis.v6i3.5371
-- [2026-11] Content Marketing Through Living Expression · Luminous Morphic Marketing, Chapter Five — https://doi.org/10.5281/zenodo.23988104
-- [2026-11] DETERMINAN KEPUTUSAN PEMBELIAN PRODUK OMG PADA GENERASI Z — https://online-journal.unja.ac.id/index/article/view/59312
-
----
-
 ### Data, Privacy & Cookieless Advertising (`privacy-data`)
 
-**Corpus size:** 491 papers
+**Corpus size:** 522 papers
 
 **Recent papers:**
 
@@ -204,7 +204,7 @@
 
 ### B2B & Account-Based Marketing (`b2b`)
 
-**Corpus size:** 370 papers
+**Corpus size:** 392 papers
 
 **Recent papers:**
 
