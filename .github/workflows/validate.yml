@@ -28,13 +28,13 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Set up Python 3.11
-        uses: actions/setup-python@v5
-        with:
-          python-version: "3.11"
 
       - name: Install dependencies
-        run: pip install pyyaml requests
+        run: |
+          python3 -m pip install --user --break-system-packages pyyaml requests >/dev/null 2>&1 \
+            || python3 -m pip install --user pyyaml requests >/dev/null 2>&1 \
+            || echo "pyyaml/requests already provided by the system"
+          python3 -c "import yaml, requests" || { echo "missing deps"; exit 1; }
 
       - name: Validate papers.yaml
         continue-on-error: false
@@ -60,13 +60,13 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Set up Python 3.11
-        uses: actions/setup-python@v5
-        with:
-          python-version: "3.11"
 
       - name: Install dependencies
-        run: pip install pyyaml requests
+        run: |
+          python3 -m pip install --user --break-system-packages pyyaml requests >/dev/null 2>&1 \
+            || python3 -m pip install --user pyyaml requests >/dev/null 2>&1 \
+            || echo "pyyaml/requests already provided by the system"
+          python3 -c "import yaml, requests" || { echo "missing deps"; exit 1; }
 
       - name: Refresh OpenAlex (recent papers)
         env:
@@ -102,13 +102,13 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Set up Python 3.11
-        uses: actions/setup-python@v5
-        with:
-          python-version: "3.11"
 
       - name: Install dependencies
-        run: pip install pyyaml requests
+        run: |
+          python3 -m pip install --user --break-system-packages pyyaml requests >/dev/null 2>&1 \
+            || python3 -m pip install --user pyyaml requests >/dev/null 2>&1 \
+            || echo "pyyaml/requests already provided by the system"
+          python3 -c "import yaml, requests" || { echo "missing deps"; exit 1; }
 
       - name: Generate papers.json + stats
         run: |
