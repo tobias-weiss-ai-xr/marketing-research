@@ -1,7 +1,7 @@
 # Literature Review
 
-**Generated:** 2026-12-12  
-**Corpus:** 21,205 papers across 11 categories
+**Generated:** 2026-12-13  
+**Corpus:** 21,261 papers across 11 categories
 
 > Synthesis of the corpus. Category insights are grounded in title/abstract analysis of the papers themselves.
 
@@ -11,17 +11,17 @@
 
 | Rank | Category | Papers |
 |------|----------|--------|
-| 1 | AI & Marketing | 4663 |
-| 2 | Social Media & Creator Marketing | 2817 |
+| 1 | AI & Marketing | 4688 |
+| 2 | Social Media & Creator Marketing | 2828 |
 | 3 | Surveys, Trends & Meta-Studies | 2671 |
-| 4 | Digital & Performance Marketing | 2585 |
+| 4 | Digital & Performance Marketing | 2599 |
 | 5 | Consumer Behavior & Psychology | 2247 |
 | 6 | Brand Strategy & Management | 2153 |
 | 7 | Customer Experience, Omnichannel & Retail | 1554 |
-| 8 | Content & Storytelling | 903 |
+| 8 | Content & Storytelling | 909 |
 
 **Time span:** 1987–2026 (median year 2016)
-**Dominant aspects:** Empirical Studies (8727), Frameworks & Models (3852), Reviews & Surveys (3233)
+**Dominant aspects:** Empirical Studies (8759), Frameworks & Models (3860), Reviews & Surveys (3240)
 
 ---
 
@@ -32,14 +32,14 @@
 | Survey | 2671 | 2223 | 211 | +954% | 83% | 185.2 |
 | Brand | 2153 | 1695 | 231 | +634% | 79% | 141.2 |
 | Consumer Behavior | 2247 | 1714 | 255 | +572% | 76% | 142.8 |
-| Social Media | 2817 | 2005 | 388 | +417% | 71% | 167.1 |
+| Social Media | 2828 | 2014 | 388 | +419% | 71% | 167.8 |
 | Cx Retail | 1554 | 1144 | 234 | +389% | 74% | 95.3 |
-| Digital Marketing | 2585 | 1839 | 383 | +380% | 71% | 153.2 |
-| Ai Marketing | 4663 | 3182 | 836 | +281% | 68% | 265.2 |
+| Digital Marketing | 2599 | 1847 | 387 | +377% | 71% | 153.9 |
+| Ai Marketing | 4688 | 3202 | 838 | +282% | 68% | 266.8 |
 | Analytics | 683 | 431 | 174 | +148% | 63% | 35.9 |
 | B2B | 399 | 211 | 106 | +99% | 53% | 17.6 |
 | Privacy Data | 530 | 281 | 150 | +87% | 53% | 23.4 |
-| Content Marketing | 903 | 494 | 276 | +79% | 55% | 41.2 |
+| Content Marketing | 909 | 498 | 277 | +80% | 55% | 41.5 |
 
 ---
 
@@ -84,7 +84,7 @@
 
 ### AI & Marketing (`ai-marketing`)
 
-**Corpus size:** 4663 papers
+**Corpus size:** 4688 papers
 
 **Recent papers:**
 
@@ -96,7 +96,7 @@
 
 ### Social Media & Creator Marketing (`social-media`)
 
-**Corpus size:** 2817 papers
+**Corpus size:** 2828 papers
 
 **Recent papers:**
 
@@ -120,7 +120,7 @@
 
 ### Digital & Performance Marketing (`digital-marketing`)
 
-**Corpus size:** 2585 papers
+**Corpus size:** 2599 papers
 
 **Recent papers:**
 
@@ -168,7 +168,7 @@
 
 ### Content & Storytelling (`content-marketing`)
 
-**Corpus size:** 903 papers
+**Corpus size:** 909 papers
 
 **Recent papers:**
 

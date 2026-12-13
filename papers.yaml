@@ -525072,3 +525072,1439 @@ papers:
     independence for the twenty-first century and beyond. Digital Object Identifier:
     10.5281/zenodo.24788491'
   venue: Zenodo (CERN European Organization for Nuclear Research)
+- title: Consumer acceptance of generative AI in marketing materials
+  date: 2026-01
+  url: https://www.theseus.fi/handle/11111/413214
+  category: ai-marketing
+  subcategory: framework
+  authors:
+  - Gerard Endersen
+  abstract: Generative AI’s rapid development has provided firms with an opportunity
+    to produce marketing materials faster and cheaper, but the successful implementation
+    of these materials depends on consumer acceptance of them. This raises the question
+    of whether these cost saving measures outweigh their risks, including the possible
+    decreased effectiveness of these materials and negative brand perception they
+    may cause. This research aims to help answer that question by examining consumer
+    acceptance of marketing materials created using Generative AI, and their relationship
+    to concepts from frameworks that explain consumer acceptance of technology. The
+    frameworks used to guide this research were TAM/UTAUT, algorithm aversion, source
+    credibility, and social presence. Consumer acceptance of marketing materials created
+    using Generative AI and selected concepts from these theories were measured using
+    a questionnaire. The questionnaire was distributed among a convenience sample
+    of 69 respondents from October to November 2026. Descriptive statistics, correlation,
+    and regression analyses were conducted to assess the relationships these concepts
+    have with consumer acceptance. The findings indicate that overall consumer acceptance
+    was slightly negative, and that all four frameworks were found to be significantly
+    correlated with acceptance. From strongest to weakest, TAM/UTAUT, algorithm aversion,
+    and source credibility were significant independent predictors of acceptance.
+    Social presence however was not found to be a significant independent predictor.
+    The selected concepts of the frameworks explained 79% of variance in consumer
+    acceptance. Because of the small convenience sample, these findings should not
+    be generalized. They can, however, provide firms with a basis for deciding how
+    and when to use Generative AI in the creation of marketing materials. It is important
+    to make sure that consumers will perceive these materials as useful, easy to understand,
+    and credible. Additionally, any firm’s target audience should be assessed for
+    possible AI aversion, as it may negatively impact acceptance.
+  venue: Theseus (Ammattikorkeakoulujen)
+- title: Generative AI for Multimodal Marketing Content Generation
+  date: 2026-01
+  url: https://nbn-resolving.org/urn:nbn:de:bvb:91-diss-20260924-1854600-0-4
+  category: ai-marketing
+  subcategory: empirical
+  authors:
+  - Benedikt Roder
+  - Jochen Hartmann
+  - Technische Universität München
+  abstract: ''
+  venue: ''
+- title: Optimizing marketing content in B2B creation with generative AI
+  date: 2026-01
+  url: https://www.theseus.fi/handle/11111/413295
+  category: ai-marketing
+  subcategory: measurement
+  authors:
+  - Anuji Senara Rathnayaka
+  abstract: This thesis discusses the impact of Generative Artificial Intelligence
+    (AI) on marketing content creation regarding its efficiency, quality, and workflow
+    in the Business-to-Business (B2B) environment. This research is concerned with
+    practical application of generative AI technologies for the creation of visual
+    and textual content paying special attention to brand integrity, accuracy of the
+    product depiction, localization, and human control. The research was carried out
+    with the help of qualitative research methodology including participant observation
+    in marketing internship at Lingua Beauty and semi-structured email interviews
+    with marketing specialists. The observation is associated with the usage of generative
+    AI technologies for creating marketing content for beauty brands. The findings
+    indicate that generative AI can accelerate initial content production, particularly
+    during idea generation, drafting and visual development. However, the time saved
+    during initial production is partly transferred to prompt engineering, content
+    creation and quality assurance. The study also identifies challenges related to
+    inaccurate product representations, incorrect text on packaging, variable brand
+    identity and generic marketing content. The thesis concludes that Generative AI
+    should support rather than replace human marketing professionals. Effective implementation
+    requires a structured human-in-the loop approach involving clear brand guidelines,
+    reusable prompt templates, appropriate AI tool selection and human verification
+    before publication.
+  venue: Theseus (Ammattikorkeakoulujen)
+- title: 'Generative AI and Employee Creativity: Experiences and Practices in Digital
+    Marketing'
+  date: 2026-01
+  url: https://www.theseus.fi/handle/11111/409453
+  category: ai-marketing
+  subcategory: review
+  authors:
+  - Parinaz Sheikh Hasani
+  abstract: 'This thesis explored two questions: how digital marketing employees use
+    generative AI in their creative work, and how they experience its influence on
+    their creativity. It focused on the difference between generating ideas and adapting
+    or implementing them. The study used West’s (2002) distinction between creativity
+    and implementation and Cummings et al.’s (2015) view of creativity as multiple
+    and interactive. It followed a qualitative approach. A short online survey gave
+    a general picture of AI use among digital marketing professionals, and 36 respondents
+    completed it. The main data came from 13 Iranian digital marketing professionals.
+    Ten of them answered a written questionnaire, and three were interviewed in Persian.
+    The interview notes were summarized and translated into English with an AI tool.
+    The data was analyzed with thematic analysis (Braun & Clarke, 2006). The results
+    describe this group and cannot be generalized, because the sample was small, it
+    was recruited through personal contacts and social media, and the interview data
+    was analyzed in translation. Participants mostly used AI to develop and adapt
+    their own ideas, and only a few used it mainly to generate new ones. The tools
+    and tasks depended on the role. All participants gave AI background information,
+    and most reviewed and edited its output. Participants felt positive about AI but
+    also cautious. They saw it as a support for creativity that could also lead to
+    similar ideas. They felt ownership of the work when they had guided and changed
+    the result. The study concluded that participants used generative AI as a support
+    for their own creativity and not as a replacement: they gave the context, checked
+    the result and made the final choices. Organizations could support this with guidance
+    on writing prompts and reviewing AI output.'
+  venue: Theseus (Ammattikorkeakoulujen)
+- title: 'Reka: Asisten AI Marketing Generatif Berbasis WhatsApp untuk UMKM Indonesia
+    Menggunakan Pendekatan Design Science Research'
+  date: 2026-08
+  url: https://doi.org/10.66053/dtcs.v3i3.1131
+  category: ai-marketing
+  subcategory: empirical
+  authors:
+  - Satrio Tegar Sadewo
+  - Reni Eka Septiani
+  - Aditya Kumala Dewi
+  abstract: Tujuan – Usaha Mikro, Kecil, dan Menengah (UMKM) di Indonesia menghadapi
+    kendala dalam memproduksi konten pemasaran digital secara konsisten akibat keterbatasan
+    sumber daya manusia dan literasi digital, sementara aplikasi AI generatif yang
+    tersedia saat ini masih menuntut keterampilan teknis tinggi dan perpindahan antar-platform,
+    sehingga belum menjangkau sebagian besar pelaku UMKM. Penelitian ini bertujuan
+    merancang, membangun, dan mengevaluasi "Reka," sebuah asisten AI marketing berbasis
+    WhatsApp yang mengintegrasikan AI generatif untuk teks dan gambar ke dalam satu
+    alur percakapan secara end-to-end. Metode – Penelitian menggunakan pendekatan
+    Design Science Research. Sistem dibangun di atas arsitektur n8n, WAHA, Google
+    Gemini, Supabase PostgreSQL, dan Google Drive, dengan rule-based NLU pipeline
+    untuk menangani input bahasa natural pada tujuh modul fungsional. Evaluasi melibatkan
+    27 responden yang menjalankan sebelas skenario penggunaan. Evaluasi melalui Black
+    Box Testing, System Usability Scale (SUS), dan Perceived Content Quality Evaluation
+    (PCQ). Temuan – Hasil evaluasi menunjukkan weighted success rate Black Box Testing
+    sebesar 85,4%, skor System Usability Scale 68,80 (Grade C, OK/Marginal Acceptable),
+    dan skor Perceived Content Quality 3,81 dari 5,00. Selama pengembangan ditemukan
+    sembilan kasus bug semantik yang dikategorikan ke dalam tiga pola. Implikasi Penelitian
+    – Hasil ini menunjukkan bahwa Reka layak digunakan sebagai asisten AI marketing
+    untuk UMKM dengan catatan perbaikan pada kualitas visual dan fitur revisi konten.
+    Namun demikian, temuan ini masih terbatas pada responden mahasiswa yang berperan
+    sebagai pemilik UMKM fiktif, sehingga validasi lanjutan dengan pelaku UMKM sesungguhnya
+    masih diperlukan. Orisinalitas – Penelitian ini mengintegrasikan AI generatif
+    untuk teks dan gambar ke dalam satu alur percakapan WhatsApp secara end-to-end
+    untuk menghasilkan konten pemasaran UMKM. Fitur mencakup modul onboarding, kalender
+    konten, image generation, broadcast, promo on-demand, revisi konten, dan tanya
+    jawab dalam satu sistem
+  venue: Journal of Digital Technology and Computer Science
+- title: 'The Effect of Generative AI on Marketing: A two-sided perspective of customers
+    and firms'
+  date: 2024-01
+  url: https://hdl.handle.net/20.500.12608/83140
+  category: ai-marketing
+  subcategory: empirical
+  authors:
+  - SEYEDSAJJAD MIRSAYYAR BARKOUSARAEI
+  abstract: reserved
+  venue: Padova Digital University Archive (Ateneo di Padova)
+- title: 'Generative ai as a disruptive force in marketing: opportunities and challenges
+    in deeptech entrepreneurship.'
+  date: 2026-01
+  url: https://repository.vu.lt/VU:ELABAETD277673055&prefLang=en_US
+  category: ai-marketing
+  subcategory: empirical
+  authors:
+  - Modestas Grazys
+  abstract: Generative artificial intelligence systems have rapidly become integral
+    to creative marketing infrastructure, yet their adoption is advancing more quickly
+    than the understanding of their strategic and ethical implications. This work
+    investigates the transformation of creative production process automation in marketing
+    communication through generative AI, highlighting key implications for DeepTech
+    entrepreneurs and marketing practitioners. The study utilizes a qualitative- dominant
+    mixed-methods design, combining semi-structured expert interviews (n=3) with marketing
+    practitioners and audience intercepts (n=30) in Stockholm, Sweden, which compared
+    AI-generated and human-created advertising. Expert interviews were analyzed using
+    thematic coding, while audience preferences were assessed through a pre-post disclosure
+    design. The findings indicate that entrepreneurs primarily adopt generative AI
+    in response to budget constraints and competitive pressures, implementing hybrid
+    workflows that maintain human oversight during both ideation and approval stages.
+    Experts report substantial efficiency gains and significant increases in variant
+    generation capacity, while cautioning that unchecked automation may result in
+    brand homogenization. Audience intercepts revealed 93.3% preference stability
+    after disclosure, suggesting that execution quality is more influential than production
+    method in low-involvement contexts. The research concludes that while AI offers
+    scalable production capabilities, sustainable implementation requires pragmatic
+    governance, context-sensitive disclosure, and continuous investment in human capability
+    development to preserve brand distinctiveness.
+  venue: Vilnius University Institutional Repository
+- title: Reconstructing Skills Assessment in Chinese Vocational Marketing Education
+    under Generative AI
+  date: 2026-09
+  url: https://doi.org/10.71052/grb2025/wsbx1096
+  category: ai-marketing
+  subcategory: empirical
+  authors:
+  - 韩峰
+  abstract: 'Chinese vocational colleges must teach students to work with generative
+    artificial intelligence (AI), but the instruments used to judge skill have not
+    kept pace. In marketing and practice-based programmes, skill is assessed through
+    a finished artefact, and generative tools have weakened the inference from artefact
+    to competence. Drawing on the redesign and judging of a marketing skills contest
+    at one vocational college, this paper identifies three difficulties that now affect
+    such assessment. The artefact no longer reflects the effort behind it, the scoring
+    criteria contain no element for how AI is used, and a team’s account of its process
+    cannot be verified. It sets out the grounds on which assessment can be reconstructed,
+    taking constructive alignment, the criteria dimension of authentic assessment,
+    and the levels of AI literacy as its reference points. It proposes four pathways:
+    pairing an open choice of task with hard formal constraints, asking for evidence
+    rather than declarations, bringing oral defence forward from the final round,
+    and writing the evaluation of AI output into course objectives. The argument is
+    that criteria written before these tools arrived cannot settle what good use of
+    them looks like. Part of the mark must be anchored in what a tool cannot produce.'
+  venue: Global Education Bulletin
+- title: Artificial Intelligence as a Catalyst for Sustainable Entrepreneurship and
+    Personalized Marketing
+  date: 2026-01
+  url: https://doi.org/10.66669/cineforum.v66is9.2556
+  category: ai-marketing
+  subcategory: measurement
+  authors:
+  - Rajanikanta Khuntia
+  - R. Varalakshmi
+  abstract: Artificial Intelligence (AI) is proving to be a game-changer in the way
+    business is conducted and marketed, offering fresh possibilities for sustainable
+    business growth and customer interaction. AI's role in entrepreneurship allows
+    companies to spot new market opportunities, maximize resources, enhance processes,
+    and create new ways to tackle environmental and social issues. At the same time,
+    AI-powered personalised marketing enables organisations to grasp individual customer
+    preferences, forecast buying behaviour and provide personalised products, services
+    and promotions experiences. The research paper is an investigation into the possibilities
+    of using AI to promote sustainable entrepreneurship and the concept of personalised
+    marketing in today's business world. It examines the role of AI technologies such
+    as machine learning, predictive analytics, natural language processing and intelligent
+    automation in developing sustainable business models, making data-driven business
+    decisions, customer relationship management and responsible consumption. The study
+    also shows the correlation between the technological innovations, environment
+    friendly along with the entrepreneurial competitiveness and customer satisfaction.
+    Opportunities and challenges are identified with the use of AI, including access
+    to data, algorithms, digital accessibility, investments in AI technologies, and
+    ethical challenges. The paper underscores the importance of continuing the development
+    of technology and the notions of sustainability and responsible marketing. However,
+    it also suggests that AI can be used strategically to enhance entrepreneurial
+    resilience, foster innovation, make marketing more effective, and facilitate the
+    shift towards sustainable and inclusive business ecosystems. In conclusion, the
+    study demonstrates the potential of AI in sustainable entrepreneurship and personalized
+    marketing as a means to develop future-ready businesses that can positively impact
+    the economy, the environment and society.
+  venue: ''
+- title: 'Personalization of Marketing for Today and the Future: The Role of Artificial
+    Intelligence'
+  date: 2024-01
+  url: https://avesis.medipol.edu.tr/publication/details/480ca39a-5437-4fc0-a499-168fffc562bf/oai
+  category: ai-marketing
+  subcategory: review
+  authors:
+  - Fatih Pınarbaşı
+  abstract: 'Advances in artificial intelligence significantly impact the marketing
+    industry as a whole, including customers, enterprises, and the market environment.
+    The intersection of artificial intelligence with particular marketing topics,
+    such as personalization, offers significant potential for both present and future
+    marketing. This study aims to examine the personalization concept within AI intersections
+    perspective; with that aim, a literature review methodology is used. Seven intersection
+    areas are presented in the study: advanced customer segmentation and targeting,
+    predictive analytics for personalized marketing, emotion recognition and sentiment
+    analysis, context-aware personalization, dynamic content generation and customization,
+    intelligent recommendation systems, and personalized customer service and chatbots.
+    Each intersection area contains one example business case. The study also includes
+    solutions and recommendations, and future research directions.'
+  venue: Istanbul Medipol University - AVESIS
+- title: The Role of Artificial Intelligence in Customer Analysis and Lead Generation
+    Processes in Consultative Marketing
+  date: 2025-01
+  url: https://hdl.handle.net/20.500.12608/112472
+  category: ai-marketing
+  subcategory: empirical
+  authors:
+  - GIULIA ANGIOLETTI
+  abstract: open
+  venue: Padova Digital University Archive (Ateneo di Padova)
+- title: Automated lead generation and email marketing system for business growth
+  date: 2026-05
+  url: https://doi.org/10.56726/irjmets99314
+  category: ai-marketing
+  subcategory: empirical
+  authors: []
+  abstract: In the modern digital business environment, companies require efficient
+    customer acquisition and communication systems to increase sales and business
+    growth. Traditional lead generation and manual email marketing consume significant
+    time, effort, and human resources. This research paper presents an Automated Lead
+    Generation and Email Marketing System designed to streamline customer acquisition,
+    lead management, and automated outreach processes. The proposed system collects
+    potential customer. Data from various online platforms, stores it in a centralized
+    database, and automatically sends personalized email campaigns using predefined
+    templates and scheduling mechanisms. The system integrates automation tools, data
+    filtering techniques, and customer segmentation methods to improve marketing efficiency
+    and conversion rates. Experimental analysis demonstrates that the proposed system
+    reduces manual workload, improves response consistency, and enhances lead engagement
+    compared to traditional marketing approaches. The research highlights the practical
+    importance of automation in modern business operations and demonstrates how intelligent
+    digital marketing systems can support scalable business growth. The proposed framework
+    can be further enhanced using Artificial Intelligence, predictive analytics, and
+    customer behavior analysis for more advanced automation capabilities.
+  venue: International Research Journal of Modernization in Engineering Technology
+    and Science
+- title: Dirbtinio intelekto instrumentų pritaikomumo galimybės verslo plėtros tobulinimui.
+  date: 2026-01
+  url: https://repository.vu.lt/VU:ELABAETD308156481&prefLang=en_US
+  category: ai-marketing
+  subcategory: empirical
+  authors:
+  - Vishwajeet Kumar
+  abstract: 'The master’s thesis examines the potential of Artificial Intelligence
+    (AI) tools to optimize business development, particularly focusing on an existing
+    research gap analyzing the exact AI tools linked to quantifiable advancements
+    in business, and the organizational and technological variables that drive their
+    successful integration. The first section of the study reviews the impact and
+    functions of AI in the frameworks of business development focusing on, how companies
+    carry out and understand their market and customer base, the functions of predictive
+    analysis and data mining, the processes of lead generation and scoring, the functions
+    of integrated automated marketing, sales and competitive analysis. A conceptual
+    model illustrates how the core business pains can be addressed through the application
+    of the categorized AI tools and business development activities, resulting in
+    the achievement of a sustainable competitive advantage. At the level of empirical
+    research, AI was found to reach measurable outcomes across all sectors, including
+    an increase in sales of up to 20%, a reduction in operating costs of 15-25%, and
+    an increase of customer acquisition and retention by 30%. The study proposes a
+    model characterized by five components: AI Tool Usability (AITU), Organizational
+    Readiness (OR), Technological Infrastructure (TI), Employee AI Literacy (EAL),
+    and Business Development Outcomes (BDO), as well as hypothesized relationships.
+    A quantitative survey was delivered to 184 professionals in Finance, IT, Consulting,
+    and Retail/E-Commerce in India and Europe (mostly Lithuania). The data were analyzed
+    using IBM SPSS Statistics 27.0. The four hypotheses received support. AI Tool
+    Usability was a stronger direct predictor of Business Development Outcomes (β
+    = .684, R² = .464, p < .001). Organizational Readiness was a significant positive
+    moderator of this relationship, with an interaction effect (β = .198, p = .001).
+    This affirmed that leadership and culturally AI-aligned advocacy significantly
+    increased the benefits from the use of AI tools. The positive influence of the
+    Technological Infrastructure on AI Tool Usability (β = .573) and Business Development
+    Outcomes (β = .421) was realized through two different effects. Employee AI Literacy
+    was a positive indirect effect of Organizational Readiness on AI Tool Usability,
+    measured at (indirect β = .327, 95% CI [.207, .447]), and was the key moderator
+    through which organizational strategy was operationalized as organizational tool-use
+    and competency building. The study established that successful AI adoption to
+    enhance business development outcomes is a function of the combined outcomes of
+    usability, readiness, infrastructure, and human literacy. Organizations that tool
+    up with user-centered technology, adopt leadership, and IT infrastructures, and
+    design AI training programs are most likely to obtain sustainable AI-enabled business
+    development outcomes.'
+  venue: Vilnius University Institutional Repository
+- title: The Agentic Sales Trap
+  date: 2026-01
+  url: https://doi.org/10.2139/ssrn.7751800
+  category: ai-marketing
+  subcategory: empirical
+  authors:
+  - Johannes Habel
+  - Michael Ahearne
+  - Rainer Hoffmann
+  abstract: ''
+  venue: SSRN Electronic Journal
+- title: Extended sales agent & distribution network
+  date: 2024-01
+  url: https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5036b02cf&appId=PPGMS
+  category: ai-marketing
+  subcategory: empirical
+  authors: []
+  abstract: ''
+  venue: CORDIS
+- title: Deploying an Intelligent Sales Agent for Autonomous Order Processing in Enterprise
+    Environments
+  date: 2025-01
+  url: https://hdl.handle.net/20.500.12608/115826
+  category: ai-marketing
+  subcategory: empirical
+  authors:
+  - MARCO AUGUSTO CARTURAN
+  abstract: reserved
+  venue: Padova Digital University Archive (Ateneo di Padova)
+- title: Evaluating Agentic AI Sales Assistants for Lead Qualification and Personalized
+    Itinerary Generation in Finnish Tourism SMEs
+  date: 2026-01
+  url: https://www.theseus.fi/handle/11111/409635
+  category: ai-marketing
+  subcategory: empirical
+  authors:
+  - Md Mohiuddin Islam
+  abstract: Tourism represents an essential economic sector in Finnish Lapland, yet
+    small and medium-sized enterprises (SMEs) face severe peak-season bottlenecks
+    when manually converting email inquiries into customized itinerary proposals.
+    Response delays of 24 to 48 hours frequently lead to lost bookings. The objective
+    of this thesis was to design, construct, and evaluate an Agentic AI sales assistant
+    capable of automating multi-constraint itinerary drafting while preserving strict
+    factual accuracy and human commercial oversight. Following a Design Science Research
+    methodology, a software artifact was developed combining a LangGraph state machine,
+    a Dual-RAG retrieval system, deterministic Model Context Protocol (FastMCP) validation
+    guardrails, and a Next.js three-panel Human-in-the-Loop operator dashboard. The
+    system was evaluated across a representative set of benchmark inquiry scenarios
+    using automated runtime telemetry, structured quality self-assessment, and an
+    in-depth domain expert evaluation with the project commissioner (Lapland UAS /
+    Multidimensional Tourism Institute). Empirical results demonstrate a substantial
+    reduction in lead turnaround time and in net operational cost per proposal, with
+    direct inference expenses remaining negligible. The deterministic validation layer
+    intercepted all synthetic safety and pricing violations in the evaluated scenarios.
+    Expert validation confirmed the operational viability of the system and endorsed
+    the Human-in-the-Loop architecture while identifying key commercial deployment
+    prerequisites for regional tourism SMEs.
+  venue: Theseus (Ammattikorkeakoulujen)
+- title: 'Marketing AI Agent: Marketing Automation Using Streaming Sales Data and
+    Customer Interaction Signals in e-Commerce Platforms'
+  date: 2026-01
+  url: https://www.theseus.fi/handle/11111/410380
+  category: ai-marketing
+  subcategory: measurement
+  authors:
+  - Rojina Safavi Sohi
+  abstract: This thesis presents the design, implementation, and evaluation of Pulse,
+    an AI-assisted marketing platform developed for e-commerce environments. The platform
+    integrates data from WooCommerce, Google Analytics 4, and Google Search Console
+    into a centralized Marketing Data Hub and uses a Gemini-based AI agent to support
+    data analysis, automated insight generation, customer segmentation, and email
+    campaign preparation. The study followed a Design Science Research approach and
+    evaluated the developed system through technical testing, user feedback, commissioner
+    evaluation, campaign observations, and workflow comparisons. The results indicate
+    that Pulse can support marketing professionals by centralizing fragmented data,
+    enabling natural-language interaction with marketing information, and simplifying
+    recurring analytical and campaign-related tasks. The evaluation also showed practical
+    limitations related to campaign analytics, model-dependent processing, and the
+    scope of automated decision-making. Human approval remained an intentional part
+    of the campaign process. Nevertheless, the findings suggest that Pulse has the
+    potential to accelerate routine marketing workflows by reducing manual data collection,
+    simplifying analysis and reporting, and supporting customer segmentation and email
+    campaign preparation. In the evaluation involving ten participants, the estimated
+    time required for recurring marketing tasks was approximately 60% lower when using
+    Pulse compared with conventional workflows. However, these results were based
+    on participant estimates rather than directly measured task completion times.
+  venue: Theseus (Ammattikorkeakoulujen)
+- title: 'The Agent That Is Not an Agent: AI Agents, the Civil Law of Mandate and
+    the Dependent Agent Permanent Establishment'
+  date: 2026-01
+  url: https://doi.org/10.2139/ssrn.7768458
+  category: ai-marketing
+  subcategory: empirical
+  authors:
+  - Alejandro Díaz Silva
+  abstract: ''
+  venue: SSRN Electronic Journal
+- title: AI-Driven Marketing and Sales Processes in Tourism
+  date: 2026-01
+  url: https://www.theseus.fi/handle/11111/413195
+  category: ai-marketing
+  subcategory: framework
+  authors:
+  - Md Mustafizur Rahman
+  abstract: 'The goal of the thesis was to create, develop and test an AI-powered
+    marketing automation application prototype for the tourism small and medium-sized
+    enterprises (SMEs) in Finnish Lapland. The system was built as a Business Copilot,
+    not a fully autonomous AI: It analysed the data, applied strict business rules
+    and wrote the promotion, after which a human reviewed and approved it before the
+    campaign could be sent. A multi-agent architecture was developed with Design Science
+    Research (DSR) methods, orchestrated by the state-machine design. A shared state
+    graph was used to integrate four specialised nodes, an analytics agent, a content
+    creator agent, a human approval gate and a campaign agent. Deterministic business
+    rules were programmed to enable capacity checks, premium product exclusions and
+    minimum price floors. To support selected principles of data protection regulation
+    and AI governance, automated data pseudonymisation and an append only audit log
+    were implemented. The study demonstrated it is possible to create a contextual
+    campaign using the prototype and maintain predetermined business parameters. The
+    tests of the data masking and the enforcement of constraints were conducted through
+    unit and integration testing and scenario-based checks, with positive results
+    for the tests under simulated conditions. As it used synthetic data, the reaction
+    of the customers and impact on commerce were not determined. It was decided that
+    AI-driven marketing automation systems can be used in conjunction with the business
+    acumen of a human decision-maker, but would need to be researched in more detail
+    for production usage. Keywords: AI-assisted marketing, business copilot, multi-agent
+    system, human-in-the-loop, tourism SME'
+  venue: Theseus (Ammattikorkeakoulujen)
+- title: 'AI Agent governati a supporto dei processi di Sales Performance Management:
+    valutazione di affidabilità ed efficienza nel caso Akeron – Euroansa'
+  date: 2026-11
+  url: https://etd.adm.unipi.it/theses/available/etd-11172026-164907/
+  category: ai-marketing
+  subcategory: empirical
+  authors:
+  - COSTANZA CERRI
+  abstract: This work stems from an internship at Akeron S.r.l. and analyses the integration
+    of governed AI Agents into Vulki, Akeron’s enterprise platform for Sales Performance
+    Management, through Akyba, the company’s Agent Center. The case study is the project
+    carried out for Euroansa, an Italian credit brokerage company, within the Akyba
+    Pioneer Program. The thesis describes the architecture of Akyba and what distinguishes
+    it from the direct use of language models (certified data, semantic model, project
+    configuration, governance), and compares it with Euroansa’s As-Is situation, based
+    on dashboards, reports and manual activities. The core of the work is the experimentation
+    of two agents, Analyst, for the analysis of sales performance, and Coach, which
+    guides users in the use of the platform, assessed in terms of reliability and
+    efficiency through a test plan that includes a scale of question difficulty, a
+    severity scale and a classification of issues. The results indicate an improvement
+    over the As-Is situation in the speed of access to information and the quality
+    of analyses, at a low usage cost, and show that reliability depends mainly on
+    the components that contextualise the model, such as the semantic model and the
+    Knowledge Base. The work closes with managerial implications, limitations and
+    future developments.
+  venue: Electronic Theses and Dissertations Repository (University of Pisa)
+- title: Emerging Trend of Online Shopping and Consumers’ Behaviour Toward the risks
+    associated with the Perception of Online Shopping with AI Chatbots in Digital
+    Marketing in Pakistan
+  date: 2026-12
+  url: https://doi.org/10.71317/jgst.2.12.2026.1223
+  category: ai-marketing
+  subcategory: review
+  authors:
+  - Fatima Khalid
+  - Shumaila Bashir
+  - Muhammad Ehtisham Akhtar
+  abstract: The rapid development of e-commerce and the increasing integration of
+    artificial intelligence (AI) chatbots into digital marketing have significantly
+    transformed online shopping experiences and consumer purchasing behaviour. This
+    study examined emerging online shopping trends, consumer perceptions of AI chatbots,
+    and perceived online shopping risks in relation to consumers’ online shopping
+    behaviour in Pakistan. A quantitative research approach with a cross-sectional
+    survey design was adopted, and a proposed sample of 337 online shopping consumers
+    in Pakistan was targeted through convenience sampling. Primary data were collected
+    through a self-administered, structured questionnaire distributed using Google
+    Forms. The questionnaire consisted of measurement items adopted or adapted from
+    previous studies, and the collected data were analyzed using SPSS through descriptive
+    statistics, reliability analysis, Pearson correlation, multiple linear regression,
+    independent-samples t-test, and one-way ANOVA. The previously prepared example
+    analysis indicated a positive association between online shopping trends and consumer
+    behaviour (r = .624). The multiple regression model explained 55.7% of the variance
+    in online shopping behaviour (R² = .557), with online shopping trends (β = .331)
+    and positive AI chatbot perceptions (β = .309) demonstrating positive predictive
+    relationships, while perceived online shopping risks showed a negative predictive
+    relationship (β = −.218). Furthermore, demographic analysis indicated differences
+    in consumer behaviour across age groups (F = 3.912), whereas the gender-based
+    comparison did not reveal a statistically significant difference. These findings
+    highlight the importance of understanding how technological developments, consumer
+    perceptions, and perceived risks collectively shape online purchasing decisions.
+    The study contributes to the growing literature on digital marketing and AI-supported
+    consumer behaviour by providing insights into the factors influencing online shopping
+    experiences in Pakistan. It also offers practical implications for e-commerce
+    businesses seeking to improve chatbot effectiveness, strengthen online security,
+    protect consumer information, and develop more transparent and trustworthy digital
+    marketing strategies. By addressing consumer concerns and improving AI-based customer
+    interactions, online retailers may enhance consumer confidence, encourage purchasing
+    decisions, and support the sustainable development of Pakistan's digital commerce
+    sector.
+  venue: Journal of Global Social Transformation
+- title: Do chatbots attract users? Exploring the drivers of consumer intention
+  date: 2026-05
+  url: https://doi.org/10.22059/jcss.2026.407333.1210
+  category: ai-marketing
+  subcategory: empirical
+  authors:
+  - Sameh Tebourbi
+  - Romdhane Khemakhem
+  abstract: 'Background: Chatbot become more popular, marketing research has paid
+    enormous attention to chatbot and its impact on customer’s intention. Aims: This
+    article aims to reveal the utilitarian motivations and communication style of
+    the chatbot by highlighting the role of social presence and its impacts on user
+    intent. Methodology: In this study, by applying social presence theory, adding
+    utilitarian motivation and communication style as explicative variables, a survey
+    data of 200 users of chatbot was used. The theoretical model was tested and confirmed
+    via structural equation modelling (SEM). Findings: The results indicated that
+    the utilitarian motivations, communication style and social presence of the chatbot
+    are the main determinants of the intention to use this electronic channel. Theoretical
+    and managerial implications as well as the limits and future directions of the
+    study are discussed. Conclusion: This study examines the impact of chatbots on
+    consumer intent, highlighting the role of social presence and communication style.
+    The results confirm that these factors positively influence user intentions.'
+  venue: Cyberspace Studies
+- title: The impact of artificial intelligence marketing tools on art gallery consumer
+    behavior.
+  date: 2026-01
+  url: https://repository.vu.lt/VU:ELABAETD277673749&prefLang=en_US
+  category: ai-marketing
+  subcategory: empirical
+  authors:
+  - Monika Smagurauskaitė
+  abstract: 'The rapid development of artificial intelligence has led to its increasing
+    application in marketing communication across various sectors, including cultural
+    institutions. Art galleries, which operate at the intersection of culture, creativity,
+    and experience, are gradually adopting artificial intelligence tools in their
+    marketing activities. However, the impact of marketing artificial intelligence
+    tools on art gallery consumer behaviour remains insufficiently explored, particularly
+    in the context of visitor experience, engagement, and decision-making. Therefore,
+    this thesis addresses the problem of how marketing artificial intelligence tools
+    influence consumer behaviour in art galleries. The object of the thesis is the
+    impact of marketing artificial intelligence tools on art gallery consumer behaviour.
+    The aim of the thesis is to examine the impact of marketing artificial intelligence
+    tools on art gallery consumer behaviour. The tasks of the thesis are: 1. To analyse
+    the concepts and characteristics of marketing artificial intelligence tools, art
+    galleries, and consumer behaviour. 2. To identify marketing artificial intelligence
+    tools applied in marketing based on scientific literature. 3. To develop a research
+    model of the impact of marketing artificial intelligence tools on consumer behaviour
+    based on theoretical and empirical research results. 4. To investigate the marketing
+    artificial intelligence tools applied in art galleries and the ways they are used.
+    5. To reveal the impact of marketing artificial intelligence tools on consumer
+    behaviour in art galleries. Methods: The theoretical part of the thesis is based
+    on the comparative analysis, synthesis, systematisation, induction, and deduction
+    of scientific literature, allowing for a comprehensive overview of marketing artificial
+    intelligence tools, art gallery marketing, and consumer behaviour concepts. The
+    empirical research applies a mixed-method research design. Qualitative data were
+    collected through content analysis of publicly available digital communication
+    of Lithuanian art galleries in order to identify applied artificial intelligence
+    tools and their usage practices. Quantitative data were collected through a questionnaire
+    survey aimed at assessing the perceived impact of marketing artificial intelligence
+    tools on art gallery consumer behaviour. The results of the empirical research
+    indicate that the analysed art galleries in Lithuania apply artificial intelligence
+    tools in their marketing very rarely or not at all. Qualitative analysis revealed
+    no consistent or purposeful use of AI solutions. The findings further show that
+    the strongest impact on consumer engagement, experience quality, and trust is
+    associated with AI tools that consumers encounter directly, such as AI-based textual
+    and visual content creation, recommendation systems, and chatbots. However, these
+    tools are used only to a limited extent, making their influence largely hypothetical
+    or based on experiences from other sectors. Less visible tools, including sentiment
+    analysis and dynamic pricing, demonstrate unconfirmed effect on consumer behaviour.
+    Nevertheless, consumers express a positive attitude and openness toward new technologies,
+    suggesting that future implementation of AI tools may significantly influence
+    consumer behaviour and support long-term relationships between art galleries and
+    their audiences.'
+  venue: Vilnius University Institutional Repository
+- title: Impact of Ethical Artificial Intelligence on Consumer Trust and Brand Loyalty
+    in Digital Marketing
+  date: 2026-01
+  url: https://doi.org/10.65219/sipb.tbsif.26.010
+  category: ai-marketing
+  subcategory: measurement
+  authors:
+  - R. Mehala
+  - Shreya Sampath
+  abstract: Artificial Intelligence (AI) is one of the major tools used by marketers
+    on e-commerce platforms to enhance digital marketing activities. (Davenport et
+    al., 2020;Chui et al., 2018). AI application tools such as machine learning techniques,
+    product recommendation systems, price comparison tools, predictive analytics,
+    programmatic advertising and Chatbots (Chui et al., 2018;Huang & Rust, 2021) are
+    mostly used to comprehend the consumer behaviour habits and facilitate customized
+    purchasing experience. These AI application tools help businesses in quick decision-making
+    advantage and resolve real-world business disputes faster and effective (Chui
+    et al., 2018). The of AI-driven technologies has also resulted in ethical issues
+    such as data privacy, consumer manipulation, lack of transparency and fairness
+    (Petrescu et al., 2022;Zhao, 2025). This study aims to identify ethical and responsible
+    practices through the application of AI tools to strengthen consumers trust and
+    brand loyalty. Moreover, the study intends to analyse and interpret recommendations
+    for e-commerce platforms and marketers to obtain impactful shopping experiences
+    for consumers. Statistical findings are used to examine the relationship between
+    ethical AI practices, consumer trust, brand loyalty, data privacy, and digital
+    marketing effectiveness.
+  venue: ''
+- title: Digital Marketing Strategy completed
+  date: 2024-11
+  url: https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5145811fa&appId=PPGMS
+  category: digital-marketing
+  subcategory: empirical
+  authors: []
+  abstract: ''
+  venue: CORDIS
+- title: Digital Marketing Strategies in Sports Businesses
+  date: 2024-07
+  url: https://doi.org/10.1016/b978-0-443-13701-3.00440-0
+  category: digital-marketing
+  subcategory: empirical
+  authors:
+  - Halil Erdem Akoğlu
+  - Kadir Yıldız
+  - Övünç Erdeveciler
+  abstract: ''
+  venue: Elsevier eBooks
+- title: Digital marketing strategies for corporate pharmaceutical brands
+  date: 2026-02
+  url: https://doi.org/10.31617/1.2026(165)10
+  category: digital-marketing
+  subcategory: empirical
+  authors:
+  - Tetiana M. Iankovets
+  abstract: 'The article examines the features and development of the pharmaceutical
+    market in Ukraine. The hypothesis is formulated that the choice of digital marketing
+    strategies and tools, digital platforms, and services for the development of corporate
+    brands of pharmaceutical companies should be based on brand positioning, considering
+    the specifics of the activity, market segment, and stage of the consumer journey
+    in this segment. To test the hypothesis, a complex of general scientific and special
+    research methods was applied, during which the subjects of the pharmaceutical
+    market were distributed according to the stages of the economic process "production-distribution-exchange-consumption"
+    and market segments B2B and B2C. Key external environmental factors for pharmaceutical
+    companies have been identified: political, economic, demographic, and technological.
+    Three strategic groups of corporate brands of industrial pharmaceutical companies
+    are identified according to the criteria of "tradition – innovation" and "specialization
+    – scale": large-scale universal brands, specialized innovative brands, and large-scale
+    traditional brands. The balance between these strategic groups of industrial brands
+    creates competitive conditions for the sustainable technological development of
+    the industry. Key tools for implementing image, conversion, and reputation strategies
+    in digital marketing for pharmaceutical companies have been identified: website
+    improvement, web analytics, search marketing, digital advertising, marketing automation,
+    content marketing, social media marketing, and mobile marketing. Digital platforms
+    and services for B2B and B2C markets have been systematized for use by industrial
+    pharmaceutical companies to develop corporate brands, using the See, Think, Do,
+    Care digital consumer journey model. Strategic digital marketing measures have
+    been proposed for selected strategic groups of corporate brands of pharmaceutical
+    companies, using the digital marketing tools, digital platforms, and services
+    systematized in the article. A differentiated approach to brand development in
+    the digital environment has been applied, ensuring transparency, evidence-based
+    communication, and personalization, and, as a result, strengthening trust in corporate
+    brands'
+  venue: SCIENTIA FRUCTUOSA
+- title: Fostering Collaboration through Digital Marketing Strategies
+  date: 2025-01
+  url: https://doi.org/10.4458/7851-10
+  category: digital-marketing
+  subcategory: empirical
+  authors:
+  - Ikbale Tepelena
+  abstract: The cooperation between Italy and Albania in digital marketing and the
+    utilization of brand am-bassadors has become an important point for enhancing
+    cross-border business relationships and cultural exchanges. This study examines
+    the dynamics of this collaboration, focusing on digital marketing strategies and
+    the role of brand ambassadors in promoting Italian and Albanian prod-ucts and
+    services. Utilizing a comparative analysis of recent case studies and digital
+    marketing campaigns, the research highlights the mutual benefits and challenges
+    encountered in these bilat-eral marketing efforts. The findings reveal that digital
+    marketing initiatives, supported by brand ambassadors, have sig-nificantly boosted
+    the visibility and market presence of businesses from both countries. Italian
+    companies have leveraged Albania’s growing digital landscape and influencer culture
+    to reach new audiences, while Albanian businesses have benefited from the sophisticated
+    marketing techniques and established networks of Italian counterparts. This collaboration
+    not only facilitates economic growth but also strengthens cultural ties between
+    the two nations. By examining recent cam-paigns and case studies, the research
+    reveals that Italian firms have increasingly partnered with Al-banian influencers
+    to capitalize on their local credibility and social media influence, while Albanian
+    companies have turned to Italian brand ambassadors to enhance their brand appeal
+    in the Euro-pean market. This bilateral collaboration has proven to be a potent
+    strategy for expanding market reach and fostering cultural connections. The study
+    highlights key success factors, including the strategic alignment of brand values,
+    the selection of suitable influencers, and the creation of culturally relevant
+    content. Additionally, it addresses challenges such as varying market dynamics
+    and regulatory differences that can affect the success of these marketing strategies.
+    The findings offer valuable insights for businesses seeking to optimize their
+    digital marketing approaches and influencer partnerships across international
+    borders.
+  venue: Nuova Cultura eBooks
+- title: Study of the effectiveness of advertising investments in a telecommunications
+    company
+  date: 2026-01
+  url: https://www.theseus.fi/handle/11111/76452
+  category: digital-marketing
+  subcategory: empirical
+  authors:
+  - Jua Sangale Hervás
+  abstract: The purpose of this thesis is to evaluate the effectiveness of advertising
+    investments in a telecommunications company through the application of Marketing
+    Mix Modeling (MMM). The study examines how different media channels are related
+    to sales performance and how econometric analysis can support advertising spend
+    allocation decisions. The theoretical part explains advertising as a strategic
+    investment rather than an operating expense, and reviews advertising effectiveness,
+    multichannel advertising and the main challenges of measuring marketing performance.
+    It also discusses the growing relevance of marketing accountability and the role
+    of quantitative methods in evaluating advertising results. The empirical analysis
+    uses historical data from an anonymous company, covering 209 weeks. The study
+    follows a quantitative approach and applies multiple regression analysis in Microsoft
+    Excel, incorporating adjustments for seasonality, trend effects and differences
+    in variable scales. The results show that advertising investment has a measurable
+    and statistically significant relationship with the weekly sales, although the
+    impact varies across channels and periods of the year. The final model explains
+    approximately 75% of the weekly variation in sales (Adjusted R2=0,7443). Television
+    emerges as the most effective channel, while Meta and Outdoor show smaller but
+    still significant contributions. SEM_Google does not present significant relationship
+    in the final specification, likely due to reverse causality. Promotional periods
+    such as Black Friday and Back to School produce strong positive effects on sales,
+    whereas the spring period is associated with a structural slowdown. Overall, the
+    study confirms that MMM can be implemented in accessible analytical tools such
+    as Microsoft Excel to support the advertising budget allocation.
+  venue: Theseus (Ammattikorkeakoulujen)
+- title: The impact of digital content and advertising on sales performance.
+  date: 2025-05
+  url: https://hdl.handle.net/20.500.12311/2855
+  category: digital-marketing
+  subcategory: review
+  authors:
+  - Patricia Kyarikunda
+  abstract: This study examines the impact of digital content and advertising on sales
+    performance at Jumia Uganda, am e-commerce platform operating in a rapidly evolving
+    digital market. With the increasing adoption of digital technologies in Sub- Saharan
+    Africa, understanding how online content and advertising strategies influence
+    consumer behavior has become essential for business growth. This study also identified
+    challenges such as limited internet access and intense market competition that
+    affect the effectiveness of digital marketing efforts in Uganda. This study contributes
+    to both academic literature and practical strategies for digital marketing in
+    emerging markets. It underscores the importance of integrating effective digital
+    content, targeted advertising and customer engagement strategies to enhance sales
+    performance in the Ugandan e-commerce sector.
+  venue: Uganda Christian University Scholar
+- title: Precision Advertising Delivery Optimization Based on Data Mining and Artificial
+    Intelligence for Digital Marketing Scenarios
+  date: 2026-05
+  url: https://doi.org/10.1145/3829641.3829773
+  category: digital-marketing
+  subcategory: review
+  authors:
+  - Yilun Wu
+  - Zouxiaowei Ma
+  - Manqing Wang
+  abstract: Addressing the challenges of low ad reach efficiency, insufficient audience
+    identification granularity, and weak synergy in ad delivery strategies within
+    digital marketing scenarios, this paper proposes a precise ad delivery optimization
+    method based on a fusion modeling approach combining data mining and artificial
+    intelligence. Considering the diverse, complex, and implicitly correlated sources
+    of user behavior information, ad content information, and contextual information
+    in advertising, this paper first constructs a unified state representation mechanism
+    to achieve the fusion expression of multi-source heterogeneous features. Then,
+    a user intent estimation module is introduced to characterize potential commercial
+    interests, enhancing the ability to identify high-value response signals. Building
+    upon this, ad matching modeling and click-response prediction mechanisms are further
+    combined to improve the relevance between user needs and ad content. Simultaneously,
+    considering the resource consumption and revenue balance issues in ad delivery,
+    a budget-aware utility evaluation and strategy allocation method is designed to
+    achieve coordinated optimization between response prediction and delivery effectiveness.
+    Related research on publicly available advertising datasets demonstrates that
+    the proposed method exhibits superior overall performance, effectively improving
+    ad response modeling capabilities and the quality of ad delivery decisions. This
+    study provides a systematic and practical solution for optimizing precise advertising
+    in digital marketing scenarios, and also offers a new reference for the application
+    of data intelligence methods in advertising decision-making tasks.
+  venue: International Conference on Software Engineering and Computer Applications
+- title: Improving Sales and Marketing Performance on Amazon for Sland Oy
+  date: 2026-01
+  url: https://www.theseus.fi/handle/11111/409762
+  category: digital-marketing
+  subcategory: framework
+  authors:
+  - Andrei Kruglov
+  abstract: 'This thesis focuses on identifying ways to improve sales and marketing
+    efficiency for the company Sland Oy on the Amazon platform. The study examines
+    aspects such as product visibility, the optimization of product listings, consumer
+    decision-making processes, and the effectiveness of advertising campaigns. A qualitative
+    case study methodology was employed, incorporating three interviews: one with
+    a company representative and two with marketing experts. The data collected provided
+    insights into the company’s current operations and needs, as well as expert perspectives
+    on marketing and the respondents'' personal experiences with online shopping.
+    The interview material was analyzed using thematic analysis. The theoretical framework
+    of the study is based on a literature review covering digital marketing, online
+    consumer behavior, and marketing on e-commerce marketplaces. Key success factors
+    identified include clear product descriptions, informative imagery, the use of
+    relevant keywords, the cultivation of customer trust, and competitive shipping
+    terms. The interview with the company representative also highlighted challenges
+    such as price competition, limited resources, and complexities related to product
+    documentation. Based on the analysis conducted, this work proposes measures to
+    improve product listing content and implement advertising targeted at specific
+    consumer search queries. It also suggests evaluating performance using metrics
+    such as sales volume, conversion rate, and advertising costs. These steps are
+    intended to support the company’s broader objectives: generating profit and fostering
+    the long-term development of the brand. This study can be used for improving Sland
+    Oy’s marketing strategy on the Amazon platform. Keywords: Digital marketing, Amazon,
+    e-commerce, consumer behavior, marketplace marketing'
+  venue: Theseus (Ammattikorkeakoulujen)
+- title: 'Misleading-but-Technically-True Advertising and Marketing Claims: A Bibliometric
+    Analysis and Systematic Literature Review'
+  date: 2026-12
+  url: https://doi.org/10.55041/ijcope.ngtdac.001
+  category: digital-marketing
+  subcategory: empirical
+  authors:
+  - N. M. Anirudh
+  - Sudarshan S. Savanoor
+  - Shivaji K Bachchhavpatil
+  abstract: 'Purpose. Advertising claims that are literally true yet create false
+    impressions fall between deception law, consumer psychology and health communication,
+    and no review has mapped this literature as a whole. This study maps its intellectual
+    structure and synthesises evidence on how such claims mislead, how effective disclosures
+    and regulation are, and where research is thin. Design. A systematic search of
+    Scopus (no date limit) was conducted and reported following PRISMA 2020 and the
+    SPAR-4-SLR protocol. Of 381 records retrieved, 165 English-language journal articles
+    (1975–2026) were retained. Performance analysis used bibliometrix/Biblioshiny.
+    Science mapping (keyword co-occurrence, bibliographic coupling and co-citation)
+    is specified for VOSviewer. Findings were synthesised thematically against three
+    research questions. Findings. The corpus is mature but sparsely populated: 129
+    sources, 462 authors, 31.65 citations per document, and international co-authorship
+    of 12.73%. Impact is concentrated, with the ten most-cited papers holding about
+    40% of all citations. Three streams emerge: US pharmaceutical-advertising experiments,
+    nutrition-claim research, and a highly cited but lexically peripheral illusory-truth
+    stream. Five mechanisms explain how true claims mislead: implication and generalisation,
+    repetition and fluency, visual halo, format and source ambiguity, and selective
+    benefit–risk presentation. Disclosure effects are partial and conditional. Evidence
+    on regulatory effectiveness, influencer and AI-generated content, and non-US contexts
+    is scarce. Originality. This is the first PRISMA-reported, science-mapped review
+    of the “misleading-but-technically-true” construct. It offers a mechanism typology,
+    an audit of an integrative framework, and a prioritised research agenda. Keywords:
+    deceptive advertising; implied claims; net impression; disclosure; illusory truth;
+    bibliometric analysis; systematic literature review; PRISMA; VOSviewer'
+  venue: International Journal of Creative and Open Research in Engineering and Management
+- title: 'Evaluating the effectiveness of digital marketing strategies on consumer
+    behavior: a case study of SMEs in Mukono Municipality'
+  date: 2025-06
+  url: https://hdl.handle.net/20.500.12311/2996
+  category: digital-marketing
+  subcategory: case-study
+  authors:
+  - Joel Nyakabasa Mugisho
+  abstract: This study explored how digital marketing strategies influence consumer
+    behavior among small and medium-sized enterprises (SMEs) in Mukono Municipality,
+    a vibrant economic hub in Uganda. Through a descriptive survey of 52 respondents,
+    including SME owners, consumers, marketing professionals, and local business associations,
+    the research examines the adoption, challenges, and effectiveness of digital marketing
+    tools. Findings reveal that 64.3% of SMEs actively use social media and email
+    marketing to engage customers, fostering brand loyalty and driving sales. However,
+    only 42.9% are confident in search engine optimization (SEO), reflecting knowledge
+    gaps, while 57.1% value content marketing and online advertising for reaching
+    target audiences. Key challenges include limited digital skills (65.7%), lack
+    of access to technology (68.6%), high costs (64.3%), and resistance to moving
+    away from traditional marketing (50%). To overcome these, SMEs prioritize staff
+    training (78.6%), collaborating with marketing agencies (64.3%), and leveraging
+    data analytics (71.4%) to create engaging content and targeted campaigns. By adopting
+    these strategies, SMEs can enhance consumer engagement and improve financial performance
+    in Mukono’s competitive, digital-first market. The study recommends affordable
+    training programs, partnerships with experts, and the use of free analytics tools
+    to help SMEs thrive online.
+  venue: Uganda Christian University Scholar
+- title: AI-Enhanced Experimental Evaluation of Cross-Channel Attribution Strategies
+    for Digital Advertising Optimization
+  date: 2026-05
+  url: https://doi.org/10.1145/3837873.3837940
+  category: digital-marketing
+  subcategory: empirical
+  authors:
+  - Xi Chen
+  abstract: 'Attributing conversions across multiple advertising channels remains
+    a central challenge in digital marketing measurement. This paper presents a comparative
+    evaluation of four attribution strategies -Shapley value-based cooperative attribution,
+    Markov chain probabilistic attribution, attention-based deep learning attribution,
+    and traditional heuristic baselines -using a semi-synthetic dataset constructed
+    from real programmatic advertising platform logs. An experimental framework incorporating
+    stratified randomization and time-series segmentation assesses each method on
+    three metric tiers: conversion prediction quality (log-loss as primary indicator),
+    budget allocation efficiency (ROAS improvement), and channel ranking consistency
+    (Kendall 𝜏 b correlation against incrementality holdout benchmarks). Results show
+    that AI-enhanced methods reduce log-loss by 22.8% to 30.9% compared to heuristic
+    baselines under omnichannel conditions, with Shapley value attribution exhibiting
+    the lowest cross-scenario variance. The paper also quantifies trade-offs between
+    evaluation sample size and model training volume, offering a practical decision
+    matrix for resource-constrained advertising teams.'
+  venue: Guangdong-Hong Kong-Macao Greater Bay Area International Conference on Digital
+    Economy and Artificial Intelligence (DEAI)
+- title: BLOCKCHAIN-BASED FRAMEWORK FOR ENHANCING TRANSPARENCY AND REDUCING AD FRAUD
+    IN DIGITAL ADVERTISING
+  date: 2026-12
+  url: https://doi.org/10.36094/sc.v92.2026.blockchain_based_framework_for_enhancing.sarkar.817
+  category: digital-marketing
+  subcategory: framework
+  authors:
+  - ARGHADEEP SARKAR
+  - TRISHITA ROY CHOUDHURY
+  - RUPAM DHANI
+  abstract: While programmatic and real-time bidding platforms have seen digital advertising
+    skyrocket, so too have the problems of digital ad fraud and transparency. By 2023,
+    it's estimated that ad fraud will consume about 22% of digital ad spend, hurting
+    ROI and trust. The authors of this paper suggest a conceptual blockchain-AI framework
+    to improve transparency and prevent ad fraud in digital advertising. This method
+    uses an AI system to detect fraud and a decentralised blockchain system to validate
+    only valid user actions and ensure that they are permanently recorded. The development
+    of the framework is conducted through a conceptual research methodology, which
+    includes literature analysis and comparison of the system. The outcomes present
+    the effectiveness of the integrated system compared with the conventional centralised
+    system based on hypothetical metrics and assumed tests, in terms of transparency,
+    data integrity and fraud detection rates. Interpretation for advertisers (such
+    as boosted ROI and trust), limitations (such as potential scalability and AI accuracy),
+    and future research in the real world are discussed.
+  venue: Science and Culture
+- title: 'Online advertising: challenges and good practices to prevent the use of
+    online advertisement for IP infringement activities'
+  date: 2026-01
+  url: https://doi.org/10.2814/6617147
+  category: digital-marketing
+  subcategory: measurement
+  authors:
+  - European Union Intellectual Property Office
+  abstract: Advertising is vital to modern economies, enabling businesses to promote
+    products and services across traditional and digital channels. Digital advertising,
+    whose revenues are projected to exceed USD 1.1 trillion by 2025, has evolved from
+    print and outdoor billboards to radio and TV, and now to sophisticated, data-driven,
+    automated programmatic systems. These developments have benefited businesses of
+    all sizes by allowing precise audience targeting, real-time campaign measurement
+    and monetisation opportunities for online content creators. The online advertising
+    ecosystem is complex, comprising advertisers, publishers, ad-tech intermediaries,
+    and users. Roles frequently overlap, with some actors operating both as publishers
+    and intermediaries. Advertisers depend on ad-tech intermediaries for targeting
+    and campaign management, while publishers monetise their content through the sale
+    of ad space. While the evolution of advertising has brought considerable advantages
+    for businesses and consumers, it has also created opportunities for misuse that
+    not only infringe IP rights but also expose consumers to broader risks, such as
+    financial fraud, privacy breaches and exposure to substandard or harmful products.
+  venue: ''
+- title: Интернет-реклама как инструмент современной рекламной кампании
+  date: 2025-01
+  url: https://cyberleninka.ru/article/n/internet-reklama-kak-instrument-sovremennoy-reklamnoy-kampanii
+  category: digital-marketing
+  subcategory: theory
+  authors:
+  - Плужникова Александра Олеговна
+  abstract: 'The article examines internet advertising as a multi-level system of
+    marketing tools, encompassing contextual, targeted, display, and programmatic
+    advertising. The study investigates modern formats and artificial intelligence-based
+    targeting mechanisms, as well as a system of metrics for assessing campaign effectiveness
+    (CTR, CPC, CPA, CR, ROI, ER). Current trends in the development of internet advertising
+    in 2024-2025 are identified: the dominance of video content, the intensification
+    of influencer marketing with micro-bloggers, the application of omnichannel strategies,
+    and the automation of campaign management through artificial intelligence.'
+  venue: Экономика и парадигма нового времени
+- title: Social Media Influencers in Marketing
+  date: 2024-10
+  url: https://doi.org/10.1016/b978-0-443-13701-3.00468-0
+  category: social-media
+  subcategory: empirical
+  authors:
+  - Devanshu Monga
+  - Sanjeev Gupta
+  abstract: ''
+  venue: Elsevier eBooks
+- title: Role of Social Media Marketing in Influencing Consumer Purchase Choices
+  date: 2026-04
+  url: https://doi.org/10.55041/ijcope.v2i4.513
+  category: social-media
+  subcategory: framework
+  authors:
+  - Shyam Dubey
+  - Shikha Mishra
+  abstract: In the contemporary marketing landscape, the emergence of social media
+    has not merely added a new channel for communication; it has fundamentally reshaped
+    the architecture of consumer choice. For scholars and marketing professionals
+    alike, the pivot from traditional "push" marketing to the interactive, peer-influenced
+    world of social media represents a paradigm shift. This research investigates
+    the dynamic relationship between digital marketing strategies and the internal
+    psychological mechanisms that drive a consumer to hit the "buy" button.
+  venue: International Journal of Creative and Open Research in Engineering and Management
+- title: The Influence of Social Media Marketing on Consumer Buying Decisions in Nepal
+  date: 2026-01
+  url: https://www.theseus.fi/handle/11111/127338
+  category: social-media
+  subcategory: empirical
+  authors:
+  - Arjun Dharel
+  - Subin Pokharel
+  abstract: This study aims to investigate the influence of social media on the buying
+    decisions of consumers in Nepal, with a particular focus on the various digital
+    marketing tools that are employed in this process. As social media platforms are
+    increasingly becoming a part of the buying decisions of consumers around the world,
+    it is essential to understand which factors influence the buying decisions of
+    these consumers in the specific context of Nepal. The data for this research study
+    was collected from 100 respondents who completed a questionnaire that utilized
+    a five-point Likert scale to measure various aspects of the influence of social
+    media on the buying decisions of consumers in Nepal. The results reveal that the
+    majority of the respondents were individuals between the ages of 25 and 34, as
+    this age group is known to be the most active on social media platforms. The questionnaire
+    collected information regarding the attitudes of consumers towards social media
+    and how it influences their purchasing behavior. The findings of social media
+    as the most influential factor in purchasing decisions by consumers were primarily
+    driven by user-generated content sharing and comments, while most consumers lacked
+    trust in the authenticity of the content shared on social media platforms. Furthermore,
+    data security was the most concerning issue for consumers in Nepal. However, overall,
+    social media has a strong influence on purchasing decisions in the context of
+    Nepal. To reduce the concerns regarding social media and purchasing decisions,
+    it is strongly recommended that social media platforms and online businesses increase
+    the trustworthiness of the information shared online and improve data security
+    to better protect the information of the consumers of Nepal.
+  venue: Theseus (Ammattikorkeakoulujen)
+- title: 'Affiliate Marketing And The Muslim Creator Economy: A Conttemporary Fiqh
+    Muamalah Perspective'
+  date: 2026-12
+  url: https://doi.org/10.56184/jeijournal.v4i2.819
+  category: social-media
+  subcategory: framework
+  authors:
+  - Nawwal Fariha
+  - Muhamad Zen
+  abstract: The growth of the digital economy has given rise to various social media-based
+    business models, one of which is affiliate marketing, which opens up income opportunities
+    for Muslim creators while also presenting the need to comply with Sharia principles.
+    This study aims to analyze affiliate marketing practices from the perspective
+    of contemporary fiqh muamalah, particularly regarding the validity of contracts,
+    commission transparency, and digital promotion ethics. This study employs a qualitative
+    approach using library research. Data were collected from relevant journal articles,
+    books, fatwas, and official documents, and then analyzed using content analysis
+    techniques. The results indicate that the collaborative relationship between merchants
+    and Muslim creators can be analyzed through the contracts of wakālah bil ujrah,
+    samsarah, ju‘ālah, or ijārah depending on the characteristics of the collaboration
+    and the mechanism for compensation. Affiliate marketing practices are permissible
+    as long as the transaction object is halal, the contract and commissions are clear,
+    and the practices avoid elements of riba, gharar, maysir, and tadlīs. This study
+    also identifies six ethical principles of digital promotion, namely, ṣidq, amānah,
+    tablīgh, faṭānah, ‘adl, and iḥsān and formulates seven conceptual dimensions for
+    evaluating affiliate practices, including the contract, the object of the transaction,
+    the commission mechanism, transparency, communication ethics, consumer protection,
+    and the public interest. This framework can serve as a reference for developing
+    halal, transparent, and responsible affiliate marketing practices.
+  venue: JEI Jurnal Ekonomi Islam
+- title: 'Tax Justice in Indonesia''s Creator Economy: Income Tax Compliance among
+    Social Media Influencers and Digital Content Creators'
+  date: 2026-05
+  url: https://doi.org/10.65815/kqhya619
+  category: social-media
+  subcategory: framework
+  authors:
+  - Adie Sulistyo
+  - Ahmad Subkhi Mohd Idris
+  abstract: The rapid expansion of Indonesia's creator economy has generated new forms
+    of income derived from advertising, sponsorships, affiliate marketing, subscriptions,
+    and digital platforms. These income streams challenge conventional assumptions
+    regarding employment, business activity, and tax reporting. This article examines
+    the tax justice implications of income taxation for Indonesian social media influencers
+    and digital content creators. Using normative juridical and policy analysis, the
+    study evaluates income classification, reporting obligations, withholding mechanisms,
+    and administrative compliance. The article argues that tax neutrality requires
+    comparable income to be taxed consistently regardless of whether it is generated
+    through conventional employment or digital content production. However, compliance
+    requirements should also reflect the diverse economic scale and administrative
+    capacity of creators. The study proposes a differentiated tax administration framework
+    based on income thresholds, platform-assisted reporting, simplified record-keeping,
+    and targeted taxpayer education. Particular attention is given to the risk that
+    unclear tax rules may create unequal treatment between creators with professional
+    accounting support and smaller creators operating informally. The article concludes
+    that effective taxation of the creator economy requires clarity, proportionality,
+    technological integration, and accessible administrative guidance.
+  venue: Indonesian Tax Justice Review
+- title: To What Extent Does Influencer Marketing Affect Brand Loyalty Among Gen Z
+    Consumers?
+  date: 2026-12
+  url: https://doi.org/10.47191/jefms/v9-i12-15
+  category: social-media
+  subcategory: empirical
+  authors:
+  - Anantya Anand
+  abstract: This paper explores how far influencer marketing has gone in impacting
+    brand loyalty for Generation Z (Gen Z) consumers, which are people born between
+    1997 and 2012. The paper is based on secondary survey data from Morning Consult,
+    Statista, Rival Technologies/Reach3 Insights, Kofluence, Zebracat and peer-reviewed
+    marketing research. The research reveals that influencer marketing has an impact
+    on brand awareness, discovery, and immediate purchase intent among Gen Z, with
+    87% saying they would purchase when an influencer recommends it, and 61% stating
+    they trust influencers as a category (Morning Consult, 2023; Clutch.co, 2026).
+    But the paper says that that's not a symmetrical effect; that customers are more
+    likely to buy into a product out of an influencer's reach, as purchasing a trial
+    is more likely to lead to brand loyalty than the other way around, and Gen Z's
+    brand loyalty hinges on other factors, value alignment, responsiveness and authenticity,
+    that influencer content can only partially provide. Loyalty schemes are a key
+    driver of repeat purchase for just 18% of Gen Z and 58% have unfollowed a brand
+    due to perceived inauthentic content (Zebracat, 2026). The paper summarizes that
+    influencer marketing works mainly as a loyalty booster on top of solid and trusted
+    brand building efforts. It is not a loyalty driver by itself, but is best when
+    facilitated by geographic relevance of the content, the authenticity of the platform
+    and the trust of micro-influencers, and the consistency of the brand after the
+    purchase process behavior. The paper concludes with policy recommendations for
+    brands, platforms, and regulators, including recommendations for FTC consistent
+    disclosure enforcement, long-term creator partnerships and consumer protection
+    in the creator economy.
+  venue: Journal of Economics Finance and Management Studies
+- title: The Impact of Influencer Trustworthiness on Consumer Purchase Intention in
+    Social Commerce Platforms
+  date: 2026-01
+  url: https://www.theseus.fi/handle/11111/328093
+  category: social-media
+  subcategory: empirical
+  authors:
+  - Anshul Arora
+  - Navneet Singh
+  abstract: Digital commerce and social media have changed the way consumers are interacting
+    with purchasing criteria and brands. Social commerce platforms are now employing
+    influencer marketing strategies to attract consumers and drive online purchases.
+    As a result, influencer trustworthiness has attracted much attention from consumer
+    trust and purchase intention. The literature is fragmented with different definitions
+    of trustworthiness, different theoretical approaches, and different empirical
+    findings across platforms and cultures. In this paper, we systematically review
+    and synthesize the literature in terms of the influence of trustworthiness on
+    consumer purchase intention in social commerce platforms. The qualitative systematic
+    literature review (SLR) method was applied to the PRISMA model. Peer-reviewed
+    academic articles published between 2018 and 2025 were reviewed from SAGE Open,
+    Google Scholar, Emerald Insight, Frontiers in Psychology, and PLOS One. The selected
+    Fifteen relevant studies were analyzed using thematic analysis and identified
+    based on predefined inclusion and exclusion criteria. The reviews find that influencer
+    trustworthiness plays a substantial role in influencing consumer buying intention
+    both directly and indirectly through trust formation, attitude development, and
+    perceived credibility. The findings further elaborate that expertise, product
+    influencer congruence, social presence, and social influence power the impact
+    of influencers in social commerce environments. The research also suggests that
+    trust behaves as a mediating mechanism between influencer characteristics and
+    consumer behavioral intention. The research also devotes to digital marketing
+    literature by integrating fragmented findings into a coherent conceptual understanding
+    of trustworthiness within social commerce environments. The reviews give practical
+    implications for organizations seeking to design trustworthy influencer marketing
+    strategies and make stronger consumer relationships in online marketplaces.
+  venue: Theseus (Ammattikorkeakoulujen)
+- title: Contenido generado por el usuario, engagement y percepción de marca en consumidores
+    de la generación Z en Quito
+  date: 2026-12
+  url: https://doi.org/10.63688/gf8jz187
+  category: social-media
+  subcategory: empirical
+  authors:
+  - Emili Abigail López Núñez
+  - Cynthia Shakira Enríquez Fierro
+  abstract: Se describieron la exposición al contenido generado por el usuario (CGU),
+    la participación en redes sociales y las valoraciones de marca de 401 consumidores
+    de 18 a 26 años encuestados por conveniencia en Quito. Se analizaron las frecuencias
+    de un cuestionario transversal y las síntesis de tres entrevistas profesionales.
+    El 95,0 % recordó al menos una publicación de otro consumidor en los 30 días anteriores.
+    El 37,4 % consultaba estos contenidos frecuentemente o siempre, el 31,2 % buscaba
+    información adicional con esa frecuencia y el 24,2 % seguía la cuenta oficial.
+    El 25,7 % consideró muy o extremadamente probable que la información fuera verdadera
+    y el 43,4 % declaró confianza alta o muy alta en la marca. Ante la ausencia de
+    respuestas individuales, se calcularon los límites de asociación compatibles con
+    los totales. Estos admiten asociaciones de ambos signos entre consulta, interacción
+    y confianza. Los profesionales destacaron la utilidad del testimonio, la afinidad
+    y la independencia percibida de quien publica. Los hallazgos describen prácticas
+    y valoraciones distintas sin establecer un efecto causal del CGU.
+  venue: Sage Sphere International Journal
+- title: The benefits of user-generated content for small businesses
+  date: 2024-01
+  url: https://www.theseus.fi/handle/11111/228306
+  category: social-media
+  subcategory: review
+  authors:
+  - Noa Mustonen
+  abstract: This thesis explores the potential role of User-Generated Content (UGC)
+    in small business marketing. With the rapid growth of digital platforms, small
+    businesses increasingly engage with UGC to enhance brand awareness, create customer
+    engagement, and build trust. The research aims to examine the impact of UGC on
+    small businesses and provides practical insights into how small business owners
+    can utilize this content in their marketing strategies. The primary objective
+    of the thesis was to understand how UGC influences customer perceptions, brand
+    visibility, and purchasing decisions. The methodology employed was a thematic
+    analysis of existing literature on UGC's role in small business marketing. The
+    research process involved gathering relevant secondary data, reviewing case studies,
+    and identifying key patterns related to consumer trust, peer influence, and community
+    involvement. The findings highlight the significant potential of UGC to shape
+    consumer behavior, strengthen brand recognition, and create authentic brand experiences.
+    A general guide and practical tips were developed to assist small business owners
+    in incorporating UGC effectively into their marketing strategies. Recommendations
+    include methods for sourcing UGC, supporting customer engagement, and leveraging
+    content to positively influence brand perception. In conclusion, the thesis reflects
+    on the key outcomes of the research, offering insights into how small businesses
+    can benefit from UGC. While the research indicates that UGC offers valuable marketing
+    opportunities, future research could explore the challenges businesses face when
+    implementing UGC strategies across different industries. The thesis provides a
+    foundation for further study into the practical applications of UGC and its long-term
+    effects on small business marketing.
+  venue: Theseus (Ammattikorkeakoulujen)
+- title: 'User-Generated Content, Brand Attachment, and Visit Intention in Luxury
+    Hospitality: A Self-Expansion Theory Perspective'
+  date: 2026-10
+  url: https://doi.org/10.1177/21582440261514000
+  category: social-media
+  subcategory: review
+  authors:
+  - Duong Bao Trung
+  - Vuong Bach Vo
+  - Nguyen Thi Thanh Tra
+  abstract: This study examines the associations between user-generated content (UGC),
+    conceptualized as consumer co-creation, and brand image, brand attachment, and
+    visit intention in the luxury hospitality context. Using Self-Expansion Theory
+    as an interpretive lens and drawing on the broader UGC literature, the study investigates
+    how perceived authenticity, credibility, and connectedness of UGC relate to consumers’
+    cognitive and emotional evaluations of luxury hotel brands. Data were collected
+    from 300 social media users in Vietnam and analyzed using Partial Least Squares
+    Structural Equation Modeling (PLS-SEM) and Artificial Neural Networks (ANN). The
+    findings indicate that perceived authenticity and credibility are positively associated
+    with both brand image and brand attachment, while perceived connectedness is positively
+    associated with brand image but not directly with brand attachment. Brand image
+    and brand attachment are also positively associated with visit intention. ANN
+    results further highlight the predictive roles of brand image and attachment.
+    The study contributes to the luxury hospitality branding literature by showing
+    distinct associations between UGC characteristics and cognitive and affective
+    brand evaluations in digital environments.
+  venue: SAGE Open
+- title: Pengaruh Store Atmosphere dan Brand Image terhadap User Generated Content
+    di Rota Kopi Mataram
+  date: 2026-12
+  url: https://doi.org/10.59896/gara.v20i4.883
+  category: social-media
+  subcategory: empirical
+  authors:
+  - Fitria Ika Agustina
+  - Amiruddin Kalbuadi
+  - Rian Indranopa
+  abstract: The development of social media has encouraged Generation Z consumers
+    to act not only as information recipients but also as creators of brand-related
+    content, while competition among coffee shops in Mataram continues to intensify.
+    This study aims to examine the effect of store atmosphere and brand image on user
+    generated content (UGC) among Generation Z consumers at Rota Kopi Mataram. This
+    associative quantitative study used purposive sampling with 220 respondents who
+    completed an online questionnaire measured on a Likert scale. The data were analyzed
+    using multiple linear regression in IBM SPSS Statistics after validity, reliability,
+    and classical assumption tests. The results show that store atmosphere has no
+    significant partial effect on UGC (t-count = 1.454 < t-table = 1.972; sig. = 0.147),
+    whereas brand image has a positive and significant effect (t-count = 8.012 > t-table
+    = 1.972; sig. = 0.000). Simultaneously, both variables significantly affect UGC
+    (F-count = 113.102 > F-table = 3.04; sig. = 0.000) with a coefficient of determination
+    of 51%. Coffee shop managers are advised to prioritize strengthening brand image
+    to encourage UGC
+  venue: GANEC SWARA
+- title: THE ROLE OF DIGITAL CONTENT MARKETING IN STRENGTHENING CUSTOMER ENGAGEMENT
+    AND BRAND RELATIONSHIPS
+  date: 2026-01
+  url: https://doi.org/10.65219/sjcm.20260204023
+  category: content-marketing
+  subcategory: framework
+  authors:
+  - Alfina A
+  - Arokiamary Geetha Rufus
+  abstract: 'Digital content marketing is a crucial strategy for brands aiming to
+    connect with customers, to foster meaningful interactions, and build lasting relationship.
+    This study explores the role of digital content marketing in enhancing customer
+    engagement and strengthening brand relationship. The objectives of this research
+    are: (i) to understand the effectiveness of digital content marketing in influencing
+    customers. (ii) to examine the influence of digital content marketing on customer
+    engagement. (iii) to analyse the contribution of customer engagement to strengthening
+    brand relationships. The study combines both secondary and primary data sources.
+    Secondary data is gathered from research articles, journals, books, and blogs,
+    while primary data is collected using a structured questionnaire. Descriptive
+    statistics are used to evaluate how digital content marketing influences customer
+    engagement and brand relationships. The findings are anticipated to reveal how
+    digital content interacts with customers and contributes to building trust, loyalty,
+    and emotional connections between brands and their audience. Additionally, the
+    study presents a conceptual framework that explains how digital content marketing
+    supports customer engagement and fosters positive brand-customer relationships.'
+  venue: Scholar Journal of Commerce and Management
+- title: 'Driving Brand Evangelism Through Digital Content Marketing: The Mediating
+    Mechanism of Brand Trust in Egyptian Context'
+  date: 2026-10
+  url: https://doi.org/10.21608/rijcs.2026.548556.1717
+  category: content-marketing
+  subcategory: theory
+  authors:
+  - أ.م.د/ محمد فوزي البردان
+  - الشيماء محمد هاني فريد
+  abstract: The study examined the influence of digital content marketing (DCM) on
+    brand evangelism (BE), with particular emphasis on the mediating role of brand
+    trust (BT) in the Egyptian e-commerce context. Building on the growing importance
+    of digital content as a strategic tool for delivering customer value and strengthening
+    customer–brand relationships, the study investigates how digital content marketing
+    extends beyond influencing purchase decisions to encouraging brand recommendation
+    and advocacy behaviors. A quantitative research approach was adopted, using an
+    online questionnaire to collect data from 384 customers from Egyptian electronic
+    stores customers. Confirmatory factor analysis (CFA), and structural equation
+    modeling (SEM) are used to test hypotheses. The findings reveal that DCM has a
+    positive and significant impact on BT (β = 0.463, p < 0.001), while BT positively
+    influences BE (β = 0.371, p < 0.001). DCM has a significant direct impact on BE
+    (β = 0.242, p < 0.001). Also results reveal a significant indirect effect through
+    BT (β = 0.172), indicating partial mediation and showing that approximately 41.5%
+    of the total effect is transmitted through this mechanism. The study contributes
+    to explain how the value delivered through DCM translates into customer brand-supporting
+    behaviors, including purchase intentions, positive referrals, and oppositional
+    referrals. Practically, the findings highlight the importance of developing digital
+    content that integrates informative, functional, emotional, and social value to
+    strengthen customer trust and encourage BE in e-commerce markets.
+  venue: Mağallaẗ Rāyaẗ Al-Dawliyyaẗ Lil ʿulūm Al-Tiğāriyyaẗ
+- title: Digital Content Marketing
+  date: 2024-10
+  url: https://doi.org/10.1016/b978-0-443-13701-3.00155-9
+  category: content-marketing
+  subcategory: empirical
+  authors:
+  - Lakshmi Raj
+  - Mallika Sankar M.
+  abstract: ''
+  venue: Elsevier eBooks
+- title: 'Shaping Brand Narratives: the Influence of Digital Storytelling in Social
+    Media Marketing'
+  date: 2025-01
+  url: https://hdl.handle.net/20.500.12608/113194
+  category: content-marketing
+  subcategory: empirical
+  authors:
+  - GIULIA BENETAZZO
+  abstract: open
+  venue: Padova Digital University Archive (Ateneo di Padova)
+- title: 'THE INFLUENCE OF AUTHENTIC BRAND STORIES ON CONSUMER BEHAVIOUR: STORYTELLING
+    AS A STRATEGIC MARKETING TOOL'
+  date: 2026-01
+  url: https://www.croris.hr/crosbi/publikacija/resolve/croris/951421
+  category: content-marketing
+  subcategory: empirical
+  authors:
+  - Katja Rakušić Cvrtak
+  - Marko Radeljak
+  - Ivana Brko
+  abstract: 'Storytelling has emerged as a crucial strategic instrument in modern
+    marketing communication, particularly in the realms of brand differentiation and
+    consumer relationship building. It is characterized by the strategic deployment
+    of narratives, characters, emotions, and authentic content to communicate a brand’s
+    value and identity. In contrast to traditional advertising methods, which predominantly
+    focus on product features and functional attributes, storytelling emphasizes the
+    experiences, emotions, and meanings that brands cultivate in consumers’ lives.
+    Through this approach, brands endeavor to establish deeper emotional connections,
+    enhance memorability, and foster enduring trust and loyalty among consumers. The
+    theoretical framework of this study explores the communicative efficacy of stories,
+    their role in shaping brand identity and consumer perceptions, and their contribution
+    to the formation of trust and loyalty. Particular attention is devoted to differentiating
+    traditional advertising discourse from narrative-based communication, as well
+    as to delineating fundamental storytelling typologies employed in marketing practice.
+    The analysis underscores a pivotal insight of contemporary marketing theory: modern
+    consumers increasingly seek not only product information, but also meaningful
+    narratives, experiential value, and emotional frameworks articulated by brands
+    through storytelling. The empirical component of the study examines consumer attitudes
+    toward authenticity, emotional engagement, and trust in relation to brand storytelling.
+    This research is underpinned by a structured questionnaire that assesses perceptions
+    of honesty, credibility, emotional connection, and purchase intentions associated
+    with brands that communicate through authentic stories. The findings reveal that
+    brands with authentic and emotionally resonant narratives are more readily remembered
+    and perceived as more trustworthy than brands lacking a clear story. This study
+    corroborates that storytelling is a potent strategic element of contemporary marketing
+    communication and an effective mechanism for cultivating sustainable brand value
+    in competitive markets.'
+  venue: CROSBI - Croatian Scientific Bibliography (CroRIS)
+- title: STORYTELLING OF SUCCESSFUL CROATIAN FOOD BRANDS
+  date: 2026-01
+  url: https://www.croris.hr/crosbi/publikacija/resolve/croris/941071
+  category: content-marketing
+  subcategory: case-study
+  authors:
+  - Marija Faullend Heferer
+  - Zdravka Biočina
+  abstract: 'This paper analyses the role and effectiveness of storytelling in the
+    marketing of successful Croatian food brands within the context of a saturated
+    market and evolving consumer expectations. To address this objective, the study
+    examines the extent to which storytelling contributes to capturing consumer attention,
+    eliciting emotions, building trust, and influencing purchase intention and loyalty,
+    as well as the degree to which established theoretical models, narrative processing
+    and the Consumer-Based Brand Performance Model, are supported in the Croatian
+    food market. The research employs a mixed-methods approach. The qualitative component
+    consists of in-depth interviews with three stakeholders closely associated with
+    the food industry: a successful Croatian food company (Podravka), a restaurant
+    (Dvor), and a food influencer (Marija Mazalin). For the quantitative part of the
+    research, a survey (N=174) examining consumers’ self-perceived responses to storytelling
+    in food branding was conducted. The findings indicate that storytelling is more
+    effective in capturing attention than purely informational advertising. Moreover,
+    a combination of emotional and rational approaches yields the most favorable outcomes,
+    a result that extends prior research in the field. These findings contribute to
+    the discourse on emotional marketing by suggesting a possible saturation effect,
+    whereby consumers increasingly seek factual support alongside emotional narratives.
+    Accordingly, effective storytelling strategies should integrate authentic emotional
+    content with transparent and informative elements. Nostalgia emerges as the central
+    emotion in the storytelling of Croatian food brands; however, quantitative results
+    reveal variability in emotional responses and a preference for information in
+    the early stages of the purchase decision process. Authenticity is confirmed as
+    a prerequisite for trust. Overall, storytelling positively influences purchase
+    intention and loyalty, provided that the product or service fulfills the promise
+    conveyed by the brand narrative'
+  venue: CROSBI - Croatian Scientific Bibliography (CroRIS)
