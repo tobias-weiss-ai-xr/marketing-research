@@ -335,6 +335,9 @@ def main(argv: list[str] | None = None) -> int:
         return 0
 
     # ---- write corpus ----
+    # NOTE: dump params must match distributed_fetch/fetchers.py::_atomic_yaml_dump
+    # (default_flow_style=False, allow_unicode=True, sort_keys=False, width=80)
+    # so fleet fetches and auto-fixes don't reformat each other's papers.yaml.
     import yaml as _yaml
 
     class Dumper(_yaml.SafeDumper):
@@ -344,7 +347,7 @@ def main(argv: list[str] | None = None) -> int:
     data[inp["list_key"]] = papers
     with open(data_path, "w", encoding="utf-8") as fh:
         fh.write(_yaml.dump(data, Dumper=Dumper, allow_unicode=True,
-                            sort_keys=False, width=100))
+                            sort_keys=False, default_flow_style=False))
 
     ok, detail = run_pipeline(repo)
     if not ok:

@@ -1,13 +1,24 @@
 name: Verify Sources
 
 # Repo-agnostic link-liveness audit for the paper corpus (papers.yaml).
-# Two-stage verifier (scripts/verify_sources.py): HTTP check + optional
-# Playwright recheck of uncertain URLs. Catches definitively-dead links
-# (404/410/5xx/connection errors); 403/Cloudflare bot-blocks are warnings.
 #
-# Fails the run on definitively-dead links (404/410/400, 5xx-after-retry
-# except 503, DNS failures). Anti-bot armor (401/403/405/406/418), rate-limits
-# (429/503) and connection drops are warnings, not failures.
+# Three stages:
+#   1. verify: staleness-aware check (scripts/verify_sources.py). URLs verified
+#      OK are NOT re-requested until they are 3 years stale (staleness cache in
+#      verify-sources-cache.json, committed to git). Bot-blocked URLs are
+#      retried after 90 days. Definitively-dead links are always re-checked.
+#   2. auto-fix: when dead links are found, scripts/fix_broken_sources.py
+#      recovers papers via title-matched bibliographic APIs (Crossref/arXiv/
+#      OpenAlex; replacement must be live) or drops entries that cannot be
+#      recovered, regenerates pipeline outputs, and pushes a commit marked
+#      [auto-fix]. A mass-outage safety valve (max-drop-ratio) keeps entries
+#      and fails the run instead, for human review.
+#   3. final gate: re-run the verifier with --fail. Only definitively-dead
+#      links (400/404/410/DNS) fail the build; anti-bot pages (401/403),
+#      rate-limits (429/503) and transient 5xx are warnings.
+#
+# The loop guard: a commit whose message contains [auto-fix] skips stage 2,
+# so the push made by stage 2 cannot trigger an endless fix loop.
 
 on:
   schedule:
@@ -18,8 +29,13 @@ on:
       - 'papers.yaml'
       - 'repos.yaml'
       - 'scripts/verify_sources.py'
+      - 'scripts/fix_broken_sources.py'
       - 'verify-sources.yaml'
+      - 'verify-sources-cache.json'
       - '.github/workflows/verify-sources.yml'
+
+permissions:
+  contents: write                 # auto-fix + cache commits need push access
 
 concurrency:
   group: ${{ github.workflow }}-${{ github.ref }}
@@ -28,6 +44,7 @@ concurrency:
 jobs:
   verify:
     runs-on: ubuntu-latest
+    timeout-minutes: 300          # cold-cache audits of large corpora are slow
     steps:
       - uses: actions/checkout@v4
 
@@ -39,12 +56,34 @@ jobs:
       - name: Install dependencies
         run: pip install pyyaml requests
 
-      - name: Verify paper links (fail on definitively-dead links)
-        run: python scripts/verify_sources.py verify-sources.yaml --fail --no-fail-early
+      - name: Verify paper links (staleness-aware)
+        id: verify
+        run: |
+          python scripts/verify_sources.py verify-sources.yaml --no-fail --no-fail-early
+          BROKEN=$(python -c "import json;print(sum(1 for x in json.load(open('verify-sources-report.json')).get('results',[]) if x.get('verdict')=='broken'))")
+          echo "broken=$BROKEN" >> "$GITHUB_OUTPUT"
+
+      - name: Auto-fix definitively-dead links
+        if: steps.verify.outputs.broken != '0' && !contains(github.event.head_commit.message, '[auto-fix]')
+        run: python scripts/fix_broken_sources.py verify-sources.yaml --report verify-sources-report.json --push
+
+      - name: Final gate (fail on definitively-dead links)
+        if: always() && steps.verify.outcome != 'skipped'
+        run: python scripts/verify_sources.py verify-sources.yaml --fail --no-fail-early --report verify-sources-report-final.json
 
       - name: Upload report
         if: always()
         uses: actions/upload-artifact@v4
         with:
           name: verify-sources-report
-          path: verify-sources-report.json
+          path: verify-sources-report*.json
+
+      - name: Commit refreshed cache
+        run: |
+          if [ -s verify-sources-cache.json ] && [ -n "$(git status --porcelain -- verify-sources-cache.json)" ]; then
+            git config user.name "research-bot"
+            git config user.email "research-bot@users.noreply.github.com"
+            git add verify-sources-cache.json
+            git commit -m "ci: refresh link-verification cache"
+            git push
+          fi
