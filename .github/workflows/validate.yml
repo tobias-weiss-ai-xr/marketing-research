@@ -40,7 +40,6 @@ jobs:
         continue-on-error: false
         run: python3 scripts/validate_papers.py
 
-      - name: Check README is up-to-date
         continue-on-error: false
         run: grep -q '## 📊 Corpus Statistics' README.md || exit 1
 
