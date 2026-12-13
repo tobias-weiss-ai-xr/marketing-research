@@ -40,9 +40,6 @@ jobs:
         continue-on-error: false
         run: python3 scripts/validate_papers.py
 
-        continue-on-error: false
-        run: grep -q '## 📊 Corpus Statistics' README.md || exit 1
-
   discover:
     # Incremental refresh: pull the last ~2 months of matches for every configured
     # OpenAlex query, de-duplicate, auto-classify, and commit. The marketing corpus
