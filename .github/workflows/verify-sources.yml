@@ -43,7 +43,7 @@ concurrency:
 
 jobs:
   verify:
-    runs-on: ubuntu-latest
+    runs-on: fleet-runner
     timeout-minutes: 300          # cold-cache audits of large corpora are slow
     steps:
       - uses: actions/checkout@v4

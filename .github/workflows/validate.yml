@@ -24,7 +24,7 @@ concurrency:
 
 jobs:
   validate:
-    runs-on: ubuntu-latest
+    runs-on: fleet-runner
     steps:
       - uses: actions/checkout@v4
 
@@ -54,7 +54,7 @@ jobs:
     concurrency:
       group: discover-${{ github.ref }}
       cancel-in-progress: false
-    runs-on: ubuntu-latest
+    runs-on: fleet-runner
     permissions:
       contents: write
     steps:
@@ -90,7 +90,7 @@ jobs:
           git push origin main
 
   pages:
-    runs-on: ubuntu-latest
+    runs-on: fleet-runner
     needs: validate
     if: github.ref == 'refs/heads/main'
     permissions:
