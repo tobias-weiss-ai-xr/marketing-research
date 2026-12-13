@@ -56,7 +56,9 @@ def _fake_get(url, **kw):
     if "rate.example" in url:
         return _FakeResp(429)
     if "down.example" in url:
-        raise requests.exceptions.ConnectionError("x")
+        exc = requests.exceptions.ConnectionError("name resolution failed")
+        exc.__cause__ = __import__("socket").gaierror(-2, "Name or service not known")
+        raise exc
     if "nodns.example" in url:
         raise requests.exceptions.ConnectionError("x") from socket.gaierror("nodename")
     if "slow.example" in url:
