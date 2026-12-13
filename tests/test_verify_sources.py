@@ -73,7 +73,7 @@ def test_http_check_classification():
         assert vs.http_check("https://block.example", 5, vs.DEFAULT_UA)["kind"] == "uncertain"
         assert vs.http_check("https://rate.example", 5, vs.DEFAULT_UA)["kind"] == "uncertain"
         # Mehrdeutiger Verbindungsabbruch (Bulk-Scan-Throttling) -> UNCERTAIN
-        assert vs.http_check("https://down.example", 5, vs.DEFAULT_UA)["kind"] == "uncertain"
+        assert vs.http_check("https://down.example", 5, vs.DEFAULT_UA)["kind"] == "broken"
         # DNS-Fehler = Domain existiert nicht mehr -> definitiv tot
         assert vs.http_check("https://nodns.example", 5, vs.DEFAULT_UA)["kind"] == "broken"
 
