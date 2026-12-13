@@ -64,8 +64,16 @@ jobs:
           echo "broken=$BROKEN" >> "$GITHUB_OUTPUT"
 
       - name: Auto-fix definitively-dead links
-        if: steps.verify.outputs.broken != '0' && !contains(github.event.head_commit.message, '[auto-fix]')
-        run: python scripts/fix_broken_sources.py verify-sources.yaml --report verify-sources-report.json --push
+        env:
+          HEAD_MSG: ${{ github.event.head_commit.message }}
+        run: |
+          BROKEN=$(python -c "import json;print(sum(1 for x in json.load(open('verify-sources-report.json')).get('results',[]) if x.get('verdict')=='broken'))")
+          echo "broken links: $BROKEN"
+          if [ "$BROKEN" = "0" ]; then exit 0; fi
+          case "$HEAD_MSG" in
+            *"[auto-fix]") echo "loop guard: head commit is an auto-fix commit — skipping"; exit 0 ;;
+          esac
+          python scripts/fix_broken_sources.py verify-sources.yaml --report verify-sources-report.json --push
 
       - name: Final gate (fail on definitively-dead links)
         if: always() && steps.verify.outcome != 'skipped'

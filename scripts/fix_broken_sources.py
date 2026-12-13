@@ -308,6 +308,8 @@ def main(argv: list[str] | None = None) -> int:
                               "s": 200}
             cache.pop(url, None)
         else:
+            drop_ids = {id(m) for m in matches}
+            papers[:] = [p for p in papers if id(p) not in drop_ids]
             dropped.append((str(title), url))
             cache.pop(url, None)
 
