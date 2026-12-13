@@ -49,3 +49,5 @@ ai-lead-marketing-papers.yaml
 # pipeline outputs must be tracked (freshness gate compares them)
 !statistics.json
 !docs/papers.json
+!papers.json
+!assets/graph_analysis.json
