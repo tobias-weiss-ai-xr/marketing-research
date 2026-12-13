@@ -199,10 +199,29 @@ def push_with_retry(repo: str, attempts: int = 3) -> bool:
 
 
 # ----------------------------------------------------------------- pipeline
+def validate_error_count(repo: str) -> int:
+    """Count validate_papers.py error lines (schema violations).
+
+    Used as a BASELINE: some repos carry pre-existing schema debt (e.g.
+    entries missing 'subcategory' that predate the link fix). The auto-fix
+    must not be blocked by debt it didn't cause — only by NEW errors.
+    """
+    p = os.path.join(repo, "scripts", "validate_papers.py")
+    if not os.path.exists(p):
+        return 0
+    proc = subprocess.run([sys.executable, p], cwd=repo,
+                          capture_output=True, text=True)
+    return len(re.findall(r"^\s*-\s*\[#", proc.stdout + proc.stderr, re.M))
+
+
 def run_pipeline(repo: str) -> tuple[bool, str]:
-    """Regenerate README/stats/reports. Returns (ok, description)."""
+    """Regenerate README/stats/reports. Returns (ok, description).
+
+    validate_papers.py is NOT a hard gate here (see validate_error_count);
+    the generators are: a failing generator means the fix produced output
+    the pipeline cannot render, so the working tree gets reverted.
+    """
     scripts = [
-        ("scripts/validate_papers.py", "validate"),
         ("scripts/generate_readme.py", "readme"),
         ("scripts/standard_stats.py", "stats"),
         ("scripts/analysis/generate_reports.py", "reports"),
@@ -336,6 +355,8 @@ def main(argv: list[str] | None = None) -> int:
         print("dry run — no changes written")
         return 0
 
+    baseline_errors = validate_error_count(repo)
+
     # ---- write corpus ----
     # NOTE: dump params must match distributed_fetch/fetchers.py::_atomic_yaml_dump
     # (default_flow_style=False, allow_unicode=True, sort_keys=False, width=80)
@@ -356,6 +377,15 @@ def main(argv: list[str] | None = None) -> int:
         git(repo, "checkout", "--", ".")
         print(f"pipeline failed — reverted working tree:\n{detail}")
         return 1
+    post_errors = validate_error_count(repo)
+    if post_errors > baseline_errors:
+        git(repo, "checkout", "--", ".")
+        print(f"fix introduced {post_errors - baseline_errors} new validate "
+              "errors — reverted working tree")
+        return 1
+    if post_errors:
+        print(f"note: {post_errors} pre-existing validate error(s) remain "
+              "(baseline debt, not caused by this fix)")
     print(f"pipeline regenerated: {detail}")
 
     vs.write_cache(cache_file, cache)
