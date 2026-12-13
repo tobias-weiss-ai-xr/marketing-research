@@ -5,7 +5,7 @@
       "term": "AI & Marketing",
       "kind": "taxonomy",
       "seed": true,
-      "df": 4029,
+      "df": 4669,
       "match": {
         "type": "field",
         "field": "category",
@@ -17,20 +17,20 @@
         "ai-marketing/measurement",
         "ai-marketing/review"
       ],
-      "papers": 4029
+      "papers": 4669
     },
     {
       "term": "framework",
       "kind": "curated",
       "seed": true,
-      "df": 3567,
+      "df": 4509,
       "match": {
         "type": "text",
         "forms": [
           "framework"
         ]
       },
-      "papers": 3567,
+      "papers": 4509,
       "top_cells": [
         "ai-marketing/empirical",
         "survey/empirical",
@@ -39,10 +39,28 @@
       ]
     },
     {
+      "term": "Social Media & Creator Marketing",
+      "kind": "taxonomy",
+      "seed": true,
+      "df": 2813,
+      "match": {
+        "type": "field",
+        "field": "category",
+        "value": "social-media"
+      },
+      "top_cells": [
+        "social-media/empirical",
+        "social-media/review",
+        "social-media/framework",
+        "social-media/theory"
+      ],
+      "papers": 2813
+    },
+    {
       "term": "Surveys, Trends & Meta-Studies",
       "kind": "taxonomy",
       "seed": true,
-      "df": 2362,
+      "df": 2659,
       "match": {
         "type": "field",
         "field": "category",
@@ -54,31 +72,13 @@
         "survey/framework",
         "survey/case-study"
       ],
-      "papers": 2362
-    },
-    {
-      "term": "Social Media & Creator Marketing",
-      "kind": "taxonomy",
-      "seed": true,
-      "df": 2008,
-      "match": {
-        "type": "field",
-        "field": "category",
-        "value": "social-media"
-      },
-      "top_cells": [
-        "social-media/empirical",
-        "social-media/framework",
-        "social-media/review",
-        "social-media/measurement"
-      ],
-      "papers": 2008
+      "papers": 2659
     },
     {
       "term": "Digital & Performance Marketing",
       "kind": "taxonomy",
       "seed": true,
-      "df": 1960,
+      "df": 2586,
       "match": {
         "type": "field",
         "field": "category",
@@ -90,13 +90,32 @@
         "digital-marketing/case-study",
         "digital-marketing/review"
       ],
-      "papers": 1960
+      "papers": 2586
+    },
+    {
+      "term": "quantitative",
+      "kind": "curated",
+      "seed": true,
+      "df": 2495,
+      "match": {
+        "type": "text",
+        "forms": [
+          "quantitative"
+        ]
+      },
+      "papers": 2495,
+      "top_cells": [
+        "survey/empirical",
+        "social-media/empirical",
+        "ai-marketing/empirical",
+        "digital-marketing/empirical"
+      ]
     },
     {
       "term": "Consumer Behavior & Psychology",
       "kind": "taxonomy",
       "seed": true,
-      "df": 1915,
+      "df": 2243,
       "match": {
         "type": "field",
         "field": "category",
@@ -108,32 +127,13 @@
         "consumer-behavior/review",
         "consumer-behavior/case-study"
       ],
-      "papers": 1915
-    },
-    {
-      "term": "quantitative",
-      "kind": "curated",
-      "seed": true,
-      "df": 1860,
-      "match": {
-        "type": "text",
-        "forms": [
-          "quantitative"
-        ]
-      },
-      "papers": 1860,
-      "top_cells": [
-        "survey/empirical",
-        "social-media/empirical",
-        "ai-marketing/empirical",
-        "digital-marketing/empirical"
-      ]
+      "papers": 2243
     },
     {
       "term": "Brand Strategy & Management",
       "kind": "taxonomy",
       "seed": true,
-      "df": 1831,
+      "df": 2147,
       "match": {
         "type": "field",
         "field": "category",
@@ -145,51 +145,51 @@
         "brand/review",
         "brand/case-study"
       ],
-      "papers": 1831
+      "papers": 2147
     },
     {
       "term": "survey",
       "kind": "curated",
       "seed": true,
-      "df": 1542,
+      "df": 2034,
       "match": {
         "type": "text",
         "forms": [
           "survey"
         ]
       },
-      "papers": 1542,
+      "papers": 2034,
       "top_cells": [
         "survey/empirical",
         "ai-marketing/empirical",
         "social-media/empirical",
-        "consumer-behavior/empirical"
+        "digital-marketing/empirical"
       ]
     },
     {
       "term": "qualitative",
       "kind": "curated",
       "seed": true,
-      "df": 1375,
+      "df": 1901,
       "match": {
         "type": "text",
         "forms": [
           "qualitative"
         ]
       },
-      "papers": 1375,
+      "papers": 1901,
       "top_cells": [
         "survey/empirical",
+        "digital-marketing/empirical",
         "ai-marketing/empirical",
-        "digital-marketing/case-study",
-        "digital-marketing/empirical"
+        "digital-marketing/case-study"
       ]
     },
     {
       "term": "Customer Experience, Omnichannel & Retail",
       "kind": "taxonomy",
       "seed": true,
-      "df": 1360,
+      "df": 1543,
       "match": {
         "type": "field",
         "field": "category",
@@ -201,20 +201,20 @@
         "cx-retail/review",
         "cx-retail/theory"
       ],
-      "papers": 1360
+      "papers": 1543
     },
     {
       "term": "case study",
       "kind": "curated",
       "seed": true,
-      "df": 1259,
+      "df": 1531,
       "match": {
         "type": "text",
         "forms": [
           "case study"
         ]
       },
-      "papers": 1259,
+      "papers": 1531,
       "top_cells": [
         "brand/case-study",
         "digital-marketing/case-study",
@@ -226,14 +226,14 @@
       "term": "literature review",
       "kind": "curated",
       "seed": true,
-      "df": 1137,
+      "df": 1408,
       "match": {
         "type": "text",
         "forms": [
           "literature review"
         ]
       },
-      "papers": 1137,
+      "papers": 1408,
       "top_cells": [
         "survey/review",
         "survey/empirical",
@@ -242,10 +242,28 @@
       ]
     },
     {
+      "term": "Content & Storytelling",
+      "kind": "taxonomy",
+      "seed": true,
+      "df": 903,
+      "match": {
+        "type": "field",
+        "field": "category",
+        "value": "content-marketing"
+      },
+      "top_cells": [
+        "content-marketing/empirical",
+        "content-marketing/review",
+        "content-marketing/theory",
+        "content-marketing/case-study"
+      ],
+      "papers": 903
+    },
+    {
       "term": "Analytics, Attribution & Measurement",
       "kind": "taxonomy",
       "seed": true,
-      "df": 642,
+      "df": 677,
       "match": {
         "type": "field",
         "field": "category",
@@ -257,31 +275,13 @@
         "analytics/framework",
         "analytics/review"
       ],
-      "papers": 642
-    },
-    {
-      "term": "Content & Storytelling",
-      "kind": "taxonomy",
-      "seed": true,
-      "df": 591,
-      "match": {
-        "type": "field",
-        "field": "category",
-        "value": "content-marketing"
-      },
-      "top_cells": [
-        "content-marketing/review",
-        "content-marketing/theory",
-        "content-marketing/case-study",
-        "content-marketing/empirical"
-      ],
-      "papers": 591
+      "papers": 677
     },
     {
       "term": "Data, Privacy & Cookieless Advertising",
       "kind": "taxonomy",
       "seed": true,
-      "df": 491,
+      "df": 529,
       "match": {
         "type": "field",
         "field": "category",
@@ -293,24 +293,24 @@
         "privacy-data/review",
         "privacy-data/theory"
       ],
-      "papers": 491
+      "papers": 529
     },
     {
       "term": "dataset",
       "kind": "curated",
       "seed": true,
-      "df": 395,
+      "df": 510,
       "match": {
         "type": "text",
         "forms": [
           "dataset"
         ]
       },
-      "papers": 395,
+      "papers": 510,
       "top_cells": [
         "ai-marketing/empirical",
-        "social-media/empirical",
         "digital-marketing/empirical",
+        "social-media/empirical",
         "ai-marketing/measurement"
       ]
     },
@@ -318,26 +318,26 @@
       "term": "systematic review",
       "kind": "curated",
       "seed": true,
-      "df": 388,
+      "df": 458,
       "match": {
         "type": "text",
         "forms": [
           "systematic review"
         ]
       },
-      "papers": 388,
+      "papers": 458,
       "top_cells": [
         "survey/empirical",
         "ai-marketing/empirical",
-        "survey/framework",
-        "ai-marketing/review"
+        "ai-marketing/review",
+        "survey/framework"
       ]
     },
     {
       "term": "B2B & Account-Based Marketing",
       "kind": "taxonomy",
       "seed": true,
-      "df": 370,
+      "df": 397,
       "match": {
         "type": "field",
         "field": "category",
@@ -349,20 +349,20 @@
         "b2b/case-study",
         "b2b/review"
       ],
-      "papers": 370
+      "papers": 397
     },
     {
       "term": "benchmark",
       "kind": "curated",
       "seed": true,
-      "df": 240,
+      "df": 287,
       "match": {
         "type": "text",
         "forms": [
           "benchmark"
         ]
       },
-      "papers": 240,
+      "papers": 287,
       "top_cells": [
         "ai-marketing/empirical",
         "ai-marketing/measurement",
@@ -374,71 +374,90 @@
       "term": "experiment",
       "kind": "curated",
       "seed": true,
-      "df": 145,
+      "df": 187,
       "match": {
         "type": "text",
         "forms": [
           "experiment"
         ]
       },
-      "papers": 145,
+      "papers": 187,
       "top_cells": [
         "ai-marketing/empirical",
         "consumer-behavior/empirical",
-        "digital-marketing/empirical",
-        "social-media/empirical"
+        "social-media/empirical",
+        "digital-marketing/empirical"
       ]
     },
     {
       "term": "triangulation",
       "kind": "curated",
       "seed": true,
-      "df": 113,
+      "df": 153,
       "match": {
         "type": "text",
         "forms": [
           "triangulation"
         ]
       },
-      "papers": 113,
+      "papers": 153,
       "top_cells": [
         "digital-marketing/case-study",
-        "digital-marketing/review",
         "brand/framework",
-        "brand/case-study"
+        "digital-marketing/review",
+        "digital-marketing/empirical"
       ]
     },
     {
       "term": "interview",
       "kind": "curated",
       "seed": true,
-      "df": 102,
+      "df": 139,
       "match": {
         "type": "text",
         "forms": [
           "interview"
         ]
       },
-      "papers": 102,
+      "papers": 139,
       "top_cells": [
         "cx-retail/empirical",
+        "digital-marketing/empirical",
         "ai-marketing/empirical",
+        "survey/empirical"
+      ]
+    },
+    {
+      "term": "research gap",
+      "kind": "curated",
+      "seed": true,
+      "df": 70,
+      "match": {
+        "type": "text",
+        "forms": [
+          "research gap"
+        ]
+      },
+      "papers": 70,
+      "top_cells": [
         "survey/empirical",
-        "brand/empirical"
+        "ai-marketing/empirical",
+        "brand/empirical",
+        "ai-marketing/framework"
       ]
     },
     {
       "term": "taxonomy",
       "kind": "curated",
       "seed": true,
-      "df": 56,
+      "df": 66,
       "match": {
         "type": "text",
         "forms": [
           "taxonomy"
         ]
       },
-      "papers": 56,
+      "papers": 66,
       "top_cells": [
         "ai-marketing/empirical",
         "digital-marketing/empirical",
@@ -447,117 +466,98 @@
       ]
     },
     {
-      "term": "research gap",
-      "kind": "curated",
-      "seed": true,
-      "df": 49,
-      "match": {
-        "type": "text",
-        "forms": [
-          "research gap"
-        ]
-      },
-      "papers": 49,
-      "top_cells": [
-        "survey/empirical",
-        "brand/empirical",
-        "survey/framework",
-        "ai-marketing/framework"
-      ]
-    },
-    {
       "term": "reproducibility",
       "kind": "curated",
       "seed": true,
-      "df": 45,
+      "df": 58,
       "match": {
         "type": "text",
         "forms": [
           "reproducibility"
         ]
       },
-      "papers": 45,
+      "papers": 58,
       "top_cells": [
         "ai-marketing/empirical",
         "ai-marketing/measurement",
-        "digital-marketing/empirical",
-        "survey/empirical"
-      ]
-    },
-    {
-      "term": "peer review",
-      "kind": "curated",
-      "seed": true,
-      "df": 41,
-      "match": {
-        "type": "text",
-        "forms": [
-          "peer review"
-        ]
-      },
-      "papers": 41,
-      "top_cells": [
-        "survey/empirical",
-        "ai-marketing/empirical",
-        "cx-retail/empirical",
-        "consumer-behavior/review"
+        "consumer-behavior/empirical",
+        "digital-marketing/empirical"
       ]
     },
     {
       "term": "mixed methods",
       "kind": "curated",
       "seed": true,
-      "df": 39,
+      "df": 52,
       "match": {
         "type": "text",
         "forms": [
           "mixed methods"
         ]
       },
-      "papers": 39,
+      "papers": 52,
       "top_cells": [
         "survey/empirical",
-        "digital-marketing/empirical",
         "social-media/empirical",
+        "digital-marketing/empirical",
         "ai-marketing/empirical"
+      ]
+    },
+    {
+      "term": "peer review",
+      "kind": "curated",
+      "seed": true,
+      "df": 51,
+      "match": {
+        "type": "text",
+        "forms": [
+          "peer review"
+        ]
+      },
+      "papers": 51,
+      "top_cells": [
+        "ai-marketing/empirical",
+        "survey/empirical",
+        "consumer-behavior/review",
+        "cx-retail/empirical"
       ]
     },
     {
       "term": "grounded theory",
       "kind": "curated",
       "seed": true,
-      "df": 34,
+      "df": 41,
       "match": {
         "type": "text",
         "forms": [
           "grounded theory"
         ]
       },
-      "papers": 34,
+      "papers": 41,
       "top_cells": [
         "survey/empirical",
         "ai-marketing/empirical",
         "cx-retail/theory",
-        "digital-marketing/empirical"
+        "ai-marketing/framework"
       ]
     },
     {
       "term": "open access",
       "kind": "curated",
       "seed": true,
-      "df": 8,
+      "df": 11,
       "match": {
         "type": "text",
         "forms": [
           "open access"
         ]
       },
-      "papers": 8,
+      "papers": 11,
       "top_cells": [
         "privacy-data/framework",
+        "ai-marketing/framework",
         "analytics/review",
-        "survey/framework",
-        "cx-retail/review"
+        "survey/framework"
       ]
     },
     {

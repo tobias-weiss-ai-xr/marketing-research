@@ -1,21 +1,21 @@
 # Concept Graph Analysis
 
-**Generated:** 31 nodes, 275 edges, 1 components, 1 communities (modularity -3366.92). Edges = co-occurrence.
+**Generated:** 31 nodes, 286 edges, 1 components, 1 communities (modularity -5252.813). Edges = co-occurrence.
 
 ## Top hubs (by PageRank)
 
-- **framework** — PR 0.1529, degree 29, df 3567
-- **quantitative** — PR 0.0871, degree 28, df 1860
-- **qualitative** — PR 0.0778, degree 29, df 1375
-- **survey** — PR 0.0766, degree 27, df 1542
-- **AI & Marketing** — PR 0.0652, degree 19, df 4029
-- **Surveys, Trends & Meta-Studies** — PR 0.0647, degree 18, df 2362
-- **case study** — PR 0.0604, degree 27, df 1259
-- **literature review** — PR 0.0546, degree 29, df 1137
-- **Digital & Performance Marketing** — PR 0.0432, degree 18, df 1960
-- **Brand Strategy & Management** — PR 0.0402, degree 18, df 1831
-- **Consumer Behavior & Psychology** — PR 0.0360, degree 17, df 1915
-- **Social Media & Creator Marketing** — PR 0.0358, degree 18, df 2008
+- **framework** — PR 0.1517, degree 29, df 4509
+- **quantitative** — PR 0.0896, degree 28, df 2495
+- **qualitative** — PR 0.0819, degree 29, df 1901
+- **survey** — PR 0.0774, degree 27, df 2034
+- **AI & Marketing** — PR 0.0618, degree 19, df 4669
+- **Surveys, Trends & Meta-Studies** — PR 0.0594, degree 18, df 2659
+- **case study** — PR 0.0580, degree 27, df 1531
+- **literature review** — PR 0.0525, degree 29, df 1408
+- **Digital & Performance Marketing** — PR 0.0440, degree 18, df 2586
+- **Social Media & Creator Marketing** — PR 0.0412, degree 18, df 2813
+- **Brand Strategy & Management** — PR 0.0393, degree 18, df 2147
+- **Consumer Behavior & Psychology** — PR 0.0358, degree 17, df 2243
 
 ## Bridge nodes (high betweenness — connect clusters)
 
@@ -25,23 +25,23 @@
 - quantitative
 - survey
 - case study
-- systematic review
 - benchmark
+- systematic review
 - AI & Marketing
 - dataset
 
 ## Bridge edges (high edge-betweenness)
 
-- framework ↔ open access (weight 3, EB 6.8167)
-- literature review ↔ open access (weight 4, EB 6.8167)
-- qualitative ↔ open access (weight 2, EB 6.8167)
-- benchmark ↔ open access (weight 2, EB 4.4)
-- literature review ↔ Content & Storytelling (weight 26, EB 4.1762)
-- framework ↔ Content & Storytelling (weight 45, EB 4.1762)
-- qualitative ↔ Content & Storytelling (weight 42, EB 4.1762)
-- AI & Marketing ↔ open access (weight 2, EB 4.15)
-- literature review ↔ B2B & Account-Based Marketing (weight 11, EB 4.0929)
-- framework ↔ B2B & Account-Based Marketing (weight 40, EB 4.0929)
+- framework ↔ open access (weight 5, EB 6.1)
+- qualitative ↔ open access (weight 2, EB 6.1)
+- literature review ↔ open access (weight 4, EB 6.1)
+- benchmark ↔ open access (weight 2, EB 4.65)
+- AI & Marketing ↔ open access (weight 4, EB 3.9333)
+- survey ↔ Data, Privacy & Cookieless Advertising (weight 14, EB 3.0937)
+- framework ↔ Content & Storytelling (weight 80, EB 3.0753)
+- literature review ↔ Content & Storytelling (weight 37, EB 3.0753)
+- qualitative ↔ Content & Storytelling (weight 94, EB 3.0753)
+- quantitative ↔ Data, Privacy & Cookieless Advertising (weight 9, EB 3.0312)
 
 ## Communities (clusters of related concepts)
 

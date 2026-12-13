@@ -1,319 +1,319 @@
 # Concept Map — Knowledge Graph of the Corpus
 
-**Generated:** 31 concepts, 275 relationships from 17559 papers. Edges = co-occurrence (shared papers).
+**Generated:** 31 concepts, 286 relationships from 21166 papers. Edges = co-occurrence (shared papers).
 
 ## Top concepts
 
 | Concept | Kind | Papers |
 |----------|------|--------|
-| AI & Marketing | taxonomy | 4029 |
-| framework | curated | 3567 |
-| Surveys, Trends & Meta-Studies | taxonomy | 2362 |
-| Social Media & Creator Marketing | taxonomy | 2008 |
-| Digital & Performance Marketing | taxonomy | 1960 |
-| Consumer Behavior & Psychology | taxonomy | 1915 |
-| quantitative | curated | 1860 |
-| Brand Strategy & Management | taxonomy | 1831 |
-| survey | curated | 1542 |
-| qualitative | curated | 1375 |
-| Customer Experience, Omnichannel & Retail | taxonomy | 1360 |
-| case study | curated | 1259 |
-| literature review | curated | 1137 |
-| Analytics, Attribution & Measurement | taxonomy | 642 |
-| Content & Storytelling | taxonomy | 591 |
-| Data, Privacy & Cookieless Advertising | taxonomy | 491 |
-| dataset | curated | 395 |
-| systematic review | curated | 388 |
-| B2B & Account-Based Marketing | taxonomy | 370 |
-| benchmark | curated | 240 |
-| experiment | curated | 145 |
-| triangulation | curated | 113 |
-| interview | curated | 102 |
-| taxonomy | curated | 56 |
-| research gap | curated | 49 |
-| reproducibility | curated | 45 |
-| peer review | curated | 41 |
-| mixed methods | curated | 39 |
-| grounded theory | curated | 34 |
-| open access | curated | 8 |
+| AI & Marketing | taxonomy | 4669 |
+| framework | curated | 4509 |
+| Social Media & Creator Marketing | taxonomy | 2813 |
+| Surveys, Trends & Meta-Studies | taxonomy | 2659 |
+| Digital & Performance Marketing | taxonomy | 2586 |
+| quantitative | curated | 2495 |
+| Consumer Behavior & Psychology | taxonomy | 2243 |
+| Brand Strategy & Management | taxonomy | 2147 |
+| survey | curated | 2034 |
+| qualitative | curated | 1901 |
+| Customer Experience, Omnichannel & Retail | taxonomy | 1543 |
+| case study | curated | 1531 |
+| literature review | curated | 1408 |
+| Content & Storytelling | taxonomy | 903 |
+| Analytics, Attribution & Measurement | taxonomy | 677 |
+| Data, Privacy & Cookieless Advertising | taxonomy | 529 |
+| dataset | curated | 510 |
+| systematic review | curated | 458 |
+| B2B & Account-Based Marketing | taxonomy | 397 |
+| benchmark | curated | 287 |
+| experiment | curated | 187 |
+| triangulation | curated | 153 |
+| interview | curated | 139 |
+| research gap | curated | 70 |
+| taxonomy | curated | 66 |
+| reproducibility | curated | 58 |
+| mixed methods | curated | 52 |
+| peer review | curated | 51 |
+| grounded theory | curated | 41 |
+| open access | curated | 11 |
 | meta analysis | curated | 0 |
 
 ## Relationships (top concepts → related concepts)
 
 ### AI & Marketing
 
-- framework — 834 shared paper(s)
-- quantitative — 249 shared paper(s)
-- qualitative — 247 shared paper(s)
-- survey — 206 shared paper(s)
-- literature review — 203 shared paper(s)
-- benchmark — 173 shared paper(s)
-- dataset — 136 shared paper(s)
-- case study — 122 shared paper(s)
+- framework — 1004 shared paper(s)
+- qualitative — 306 shared paper(s)
+- quantitative — 304 shared paper(s)
+- survey — 263 shared paper(s)
+- literature review — 230 shared paper(s)
+- benchmark — 194 shared paper(s)
+- dataset — 167 shared paper(s)
+- case study — 152 shared paper(s)
 
 ### framework
 
-- AI & Marketing — 834 shared paper(s)
-- Surveys, Trends & Meta-Studies — 741 shared paper(s)
-- quantitative — 445 shared paper(s)
-- qualitative — 432 shared paper(s)
-- Brand Strategy & Management — 427 shared paper(s)
-- survey — 419 shared paper(s)
-- Consumer Behavior & Psychology — 404 shared paper(s)
-- literature review — 353 shared paper(s)
-
-### Surveys, Trends & Meta-Studies
-
-- framework — 741 shared paper(s)
-- survey — 512 shared paper(s)
-- literature review — 368 shared paper(s)
-- quantitative — 345 shared paper(s)
-- qualitative — 207 shared paper(s)
-- case study — 177 shared paper(s)
-- systematic review — 102 shared paper(s)
-- dataset — 48 shared paper(s)
+- AI & Marketing — 1004 shared paper(s)
+- Surveys, Trends & Meta-Studies — 873 shared paper(s)
+- qualitative — 598 shared paper(s)
+- quantitative — 579 shared paper(s)
+- Brand Strategy & Management — 556 shared paper(s)
+- survey — 551 shared paper(s)
+- Consumer Behavior & Psychology — 519 shared paper(s)
+- Social Media & Creator Marketing — 505 shared paper(s)
 
 ### Social Media & Creator Marketing
 
-- quantitative — 389 shared paper(s)
-- framework — 350 shared paper(s)
-- survey — 228 shared paper(s)
-- qualitative — 109 shared paper(s)
-- literature review — 89 shared paper(s)
-- dataset — 57 shared paper(s)
-- case study — 46 shared paper(s)
-- systematic review — 36 shared paper(s)
+- quantitative — 597 shared paper(s)
+- framework — 505 shared paper(s)
+- survey — 345 shared paper(s)
+- qualitative — 207 shared paper(s)
+- literature review — 134 shared paper(s)
+- case study — 75 shared paper(s)
+- dataset — 69 shared paper(s)
+- systematic review — 49 shared paper(s)
+
+### Surveys, Trends & Meta-Studies
+
+- framework — 873 shared paper(s)
+- survey — 610 shared paper(s)
+- literature review — 428 shared paper(s)
+- quantitative — 422 shared paper(s)
+- qualitative — 252 shared paper(s)
+- case study — 197 shared paper(s)
+- systematic review — 112 shared paper(s)
+- dataset — 61 shared paper(s)
 
 ### Digital & Performance Marketing
 
-- qualitative — 315 shared paper(s)
-- framework — 308 shared paper(s)
-- case study — 302 shared paper(s)
-- quantitative — 276 shared paper(s)
-- survey — 168 shared paper(s)
-- literature review — 78 shared paper(s)
-- dataset — 51 shared paper(s)
-- triangulation — 47 shared paper(s)
-
-### Consumer Behavior & Psychology
-
-- framework — 404 shared paper(s)
-- quantitative — 236 shared paper(s)
-- survey — 174 shared paper(s)
-- literature review — 121 shared paper(s)
-- qualitative — 113 shared paper(s)
-- case study — 111 shared paper(s)
-- systematic review — 54 shared paper(s)
-- dataset — 35 shared paper(s)
+- qualitative — 428 shared paper(s)
+- framework — 413 shared paper(s)
+- case study — 372 shared paper(s)
+- quantitative — 363 shared paper(s)
+- survey — 230 shared paper(s)
+- literature review — 103 shared paper(s)
+- dataset — 68 shared paper(s)
+- triangulation — 55 shared paper(s)
 
 ### quantitative
 
-- survey — 650 shared paper(s)
-- framework — 445 shared paper(s)
-- Social Media & Creator Marketing — 389 shared paper(s)
-- Surveys, Trends & Meta-Studies — 345 shared paper(s)
-- Digital & Performance Marketing — 276 shared paper(s)
-- AI & Marketing — 249 shared paper(s)
-- qualitative — 241 shared paper(s)
-- Consumer Behavior & Psychology — 236 shared paper(s)
+- survey — 872 shared paper(s)
+- Social Media & Creator Marketing — 597 shared paper(s)
+- framework — 579 shared paper(s)
+- Surveys, Trends & Meta-Studies — 422 shared paper(s)
+- Digital & Performance Marketing — 363 shared paper(s)
+- qualitative — 335 shared paper(s)
+- AI & Marketing — 304 shared paper(s)
+- Consumer Behavior & Psychology — 286 shared paper(s)
+
+### Consumer Behavior & Psychology
+
+- framework — 519 shared paper(s)
+- quantitative — 286 shared paper(s)
+- survey — 231 shared paper(s)
+- literature review — 161 shared paper(s)
+- qualitative — 157 shared paper(s)
+- case study — 133 shared paper(s)
+- systematic review — 66 shared paper(s)
+- dataset — 50 shared paper(s)
 
 ### Brand Strategy & Management
 
-- framework — 427 shared paper(s)
-- case study — 350 shared paper(s)
-- qualitative — 236 shared paper(s)
-- quantitative — 171 shared paper(s)
-- literature review — 115 shared paper(s)
-- survey — 108 shared paper(s)
-- systematic review — 36 shared paper(s)
-- dataset — 21 shared paper(s)
+- framework — 556 shared paper(s)
+- case study — 411 shared paper(s)
+- qualitative — 306 shared paper(s)
+- quantitative — 212 shared paper(s)
+- survey — 143 shared paper(s)
+- literature review — 143 shared paper(s)
+- systematic review — 41 shared paper(s)
+- dataset — 31 shared paper(s)
 
 ### survey
 
-- quantitative — 650 shared paper(s)
-- Surveys, Trends & Meta-Studies — 512 shared paper(s)
-- framework — 419 shared paper(s)
-- Social Media & Creator Marketing — 228 shared paper(s)
-- AI & Marketing — 206 shared paper(s)
-- Consumer Behavior & Psychology — 174 shared paper(s)
-- Digital & Performance Marketing — 168 shared paper(s)
-- case study — 128 shared paper(s)
+- quantitative — 872 shared paper(s)
+- Surveys, Trends & Meta-Studies — 610 shared paper(s)
+- framework — 551 shared paper(s)
+- Social Media & Creator Marketing — 345 shared paper(s)
+- AI & Marketing — 263 shared paper(s)
+- Consumer Behavior & Psychology — 231 shared paper(s)
+- Digital & Performance Marketing — 230 shared paper(s)
+- qualitative — 159 shared paper(s)
 
 ### qualitative
 
-- framework — 432 shared paper(s)
-- case study — 385 shared paper(s)
-- Digital & Performance Marketing — 315 shared paper(s)
-- AI & Marketing — 247 shared paper(s)
-- quantitative — 241 shared paper(s)
-- Brand Strategy & Management — 236 shared paper(s)
-- Surveys, Trends & Meta-Studies — 207 shared paper(s)
-- literature review — 192 shared paper(s)
+- framework — 598 shared paper(s)
+- case study — 504 shared paper(s)
+- Digital & Performance Marketing — 428 shared paper(s)
+- quantitative — 335 shared paper(s)
+- AI & Marketing — 306 shared paper(s)
+- Brand Strategy & Management — 306 shared paper(s)
+- literature review — 274 shared paper(s)
+- Surveys, Trends & Meta-Studies — 252 shared paper(s)
 
 ### Customer Experience, Omnichannel & Retail
 
-- framework — 234 shared paper(s)
-- quantitative — 104 shared paper(s)
-- survey — 102 shared paper(s)
-- literature review — 95 shared paper(s)
-- qualitative — 69 shared paper(s)
-- systematic review — 36 shared paper(s)
-- case study — 34 shared paper(s)
-- dataset — 25 shared paper(s)
+- framework — 289 shared paper(s)
+- survey — 130 shared paper(s)
+- quantitative — 127 shared paper(s)
+- literature review — 125 shared paper(s)
+- qualitative — 103 shared paper(s)
+- systematic review — 40 shared paper(s)
+- case study — 37 shared paper(s)
+- dataset — 35 shared paper(s)
 
 ### case study
 
-- qualitative — 385 shared paper(s)
-- Brand Strategy & Management — 350 shared paper(s)
-- Digital & Performance Marketing — 302 shared paper(s)
-- framework — 252 shared paper(s)
-- Surveys, Trends & Meta-Studies — 177 shared paper(s)
-- quantitative — 141 shared paper(s)
-- survey — 128 shared paper(s)
-- AI & Marketing — 122 shared paper(s)
+- qualitative — 504 shared paper(s)
+- Brand Strategy & Management — 411 shared paper(s)
+- Digital & Performance Marketing — 372 shared paper(s)
+- framework — 314 shared paper(s)
+- Surveys, Trends & Meta-Studies — 197 shared paper(s)
+- quantitative — 173 shared paper(s)
+- AI & Marketing — 152 shared paper(s)
+- survey — 149 shared paper(s)
 
 ### literature review
 
-- Surveys, Trends & Meta-Studies — 368 shared paper(s)
-- framework — 353 shared paper(s)
-- AI & Marketing — 203 shared paper(s)
-- qualitative — 192 shared paper(s)
-- Consumer Behavior & Psychology — 121 shared paper(s)
-- Brand Strategy & Management — 115 shared paper(s)
-- systematic review — 98 shared paper(s)
-- Customer Experience, Omnichannel & Retail — 95 shared paper(s)
-
-### Analytics, Attribution & Measurement
-
-- framework — 114 shared paper(s)
-- case study — 25 shared paper(s)
-- dataset — 15 shared paper(s)
-- quantitative — 15 shared paper(s)
-- qualitative — 15 shared paper(s)
-- literature review — 14 shared paper(s)
-- survey — 9 shared paper(s)
-- systematic review — 7 shared paper(s)
+- framework — 454 shared paper(s)
+- Surveys, Trends & Meta-Studies — 428 shared paper(s)
+- qualitative — 274 shared paper(s)
+- AI & Marketing — 230 shared paper(s)
+- Consumer Behavior & Psychology — 161 shared paper(s)
+- Brand Strategy & Management — 143 shared paper(s)
+- Social Media & Creator Marketing — 134 shared paper(s)
+- Customer Experience, Omnichannel & Retail — 125 shared paper(s)
 
 ### Content & Storytelling
 
-- case study — 70 shared paper(s)
-- quantitative — 60 shared paper(s)
-- framework — 45 shared paper(s)
-- qualitative — 42 shared paper(s)
-- literature review — 26 shared paper(s)
-- survey — 15 shared paper(s)
-- systematic review — 7 shared paper(s)
-- triangulation — 3 shared paper(s)
+- quantitative — 145 shared paper(s)
+- case study — 97 shared paper(s)
+- qualitative — 94 shared paper(s)
+- framework — 80 shared paper(s)
+- survey — 47 shared paper(s)
+- literature review — 37 shared paper(s)
+- systematic review — 11 shared paper(s)
+- triangulation — 6 shared paper(s)
+
+### Analytics, Attribution & Measurement
+
+- framework — 130 shared paper(s)
+- case study — 26 shared paper(s)
+- quantitative — 20 shared paper(s)
+- dataset — 19 shared paper(s)
+- qualitative — 18 shared paper(s)
+- literature review — 17 shared paper(s)
+- survey — 10 shared paper(s)
+- systematic review — 8 shared paper(s)
 
 ### Data, Privacy & Cookieless Advertising
 
-- framework — 70 shared paper(s)
-- literature review — 17 shared paper(s)
-- survey — 13 shared paper(s)
-- qualitative — 10 shared paper(s)
-- systematic review — 9 shared paper(s)
-- quantitative — 7 shared paper(s)
-- experiment — 4 shared paper(s)
-- benchmark — 3 shared paper(s)
+- framework — 92 shared paper(s)
+- literature review — 19 shared paper(s)
+- survey — 14 shared paper(s)
+- qualitative — 12 shared paper(s)
+- systematic review — 10 shared paper(s)
+- quantitative — 9 shared paper(s)
+- case study — 6 shared paper(s)
+- benchmark — 4 shared paper(s)
 
 ### dataset
 
-- AI & Marketing — 136 shared paper(s)
-- framework — 123 shared paper(s)
-- survey — 68 shared paper(s)
-- Social Media & Creator Marketing — 57 shared paper(s)
-- Digital & Performance Marketing — 51 shared paper(s)
-- Surveys, Trends & Meta-Studies — 48 shared paper(s)
-- Consumer Behavior & Psychology — 35 shared paper(s)
-- quantitative — 34 shared paper(s)
+- AI & Marketing — 167 shared paper(s)
+- framework — 164 shared paper(s)
+- survey — 90 shared paper(s)
+- Social Media & Creator Marketing — 69 shared paper(s)
+- Digital & Performance Marketing — 68 shared paper(s)
+- Surveys, Trends & Meta-Studies — 61 shared paper(s)
+- Consumer Behavior & Psychology — 50 shared paper(s)
+- quantitative — 44 shared paper(s)
 
 ### systematic review
 
-- framework — 116 shared paper(s)
-- Surveys, Trends & Meta-Studies — 102 shared paper(s)
-- literature review — 98 shared paper(s)
-- AI & Marketing — 79 shared paper(s)
-- Consumer Behavior & Psychology — 54 shared paper(s)
-- Brand Strategy & Management — 36 shared paper(s)
-- Social Media & Creator Marketing — 36 shared paper(s)
-- Customer Experience, Omnichannel & Retail — 36 shared paper(s)
+- framework — 146 shared paper(s)
+- literature review — 120 shared paper(s)
+- Surveys, Trends & Meta-Studies — 112 shared paper(s)
+- AI & Marketing — 94 shared paper(s)
+- Consumer Behavior & Psychology — 66 shared paper(s)
+- Social Media & Creator Marketing — 49 shared paper(s)
+- Brand Strategy & Management — 41 shared paper(s)
+- Customer Experience, Omnichannel & Retail — 40 shared paper(s)
 
 ### B2B & Account-Based Marketing
 
-- framework — 40 shared paper(s)
-- case study — 19 shared paper(s)
-- qualitative — 12 shared paper(s)
+- framework — 48 shared paper(s)
+- case study — 25 shared paper(s)
+- qualitative — 18 shared paper(s)
 - literature review — 11 shared paper(s)
-- quantitative — 8 shared paper(s)
-- survey — 7 shared paper(s)
+- survey — 11 shared paper(s)
+- quantitative — 10 shared paper(s)
 - systematic review — 6 shared paper(s)
-- dataset — 3 shared paper(s)
+- dataset — 5 shared paper(s)
 
 ### benchmark
 
-- AI & Marketing — 173 shared paper(s)
-- framework — 72 shared paper(s)
-- dataset — 26 shared paper(s)
-- Digital & Performance Marketing — 21 shared paper(s)
-- quantitative — 13 shared paper(s)
-- Consumer Behavior & Psychology — 13 shared paper(s)
+- AI & Marketing — 194 shared paper(s)
+- framework — 89 shared paper(s)
+- dataset — 31 shared paper(s)
+- Digital & Performance Marketing — 24 shared paper(s)
+- quantitative — 21 shared paper(s)
+- Consumer Behavior & Psychology — 18 shared paper(s)
 - survey — 12 shared paper(s)
-- case study — 9 shared paper(s)
+- case study — 11 shared paper(s)
 
 ### experiment
 
-- AI & Marketing — 57 shared paper(s)
-- framework — 38 shared paper(s)
-- Consumer Behavior & Psychology — 34 shared paper(s)
-- survey — 24 shared paper(s)
-- Digital & Performance Marketing — 15 shared paper(s)
-- Social Media & Creator Marketing — 11 shared paper(s)
-- dataset — 10 shared paper(s)
-- Surveys, Trends & Meta-Studies — 9 shared paper(s)
+- AI & Marketing — 70 shared paper(s)
+- framework — 50 shared paper(s)
+- Consumer Behavior & Psychology — 39 shared paper(s)
+- survey — 32 shared paper(s)
+- Social Media & Creator Marketing — 18 shared paper(s)
+- Digital & Performance Marketing — 17 shared paper(s)
+- Surveys, Trends & Meta-Studies — 14 shared paper(s)
+- dataset — 12 shared paper(s)
 
 ### triangulation
 
-- qualitative — 100 shared paper(s)
-- case study — 69 shared paper(s)
-- Digital & Performance Marketing — 47 shared paper(s)
-- framework — 27 shared paper(s)
-- Brand Strategy & Management — 20 shared paper(s)
-- literature review — 12 shared paper(s)
-- Consumer Behavior & Psychology — 12 shared paper(s)
-- Social Media & Creator Marketing — 10 shared paper(s)
+- qualitative — 128 shared paper(s)
+- case study — 84 shared paper(s)
+- Digital & Performance Marketing — 55 shared paper(s)
+- framework — 37 shared paper(s)
+- Brand Strategy & Management — 27 shared paper(s)
+- Social Media & Creator Marketing — 19 shared paper(s)
+- literature review — 15 shared paper(s)
+- Consumer Behavior & Psychology — 14 shared paper(s)
 
 ### interview
 
-- framework — 53 shared paper(s)
-- qualitative — 48 shared paper(s)
-- survey — 38 shared paper(s)
-- AI & Marketing — 21 shared paper(s)
+- qualitative — 71 shared paper(s)
+- framework — 66 shared paper(s)
+- survey — 45 shared paper(s)
+- case study — 30 shared paper(s)
+- AI & Marketing — 28 shared paper(s)
+- Digital & Performance Marketing — 26 shared paper(s)
+- Surveys, Trends & Meta-Studies — 19 shared paper(s)
 - Customer Experience, Omnichannel & Retail — 19 shared paper(s)
-- case study — 18 shared paper(s)
-- Surveys, Trends & Meta-Studies — 18 shared paper(s)
-- Brand Strategy & Management — 15 shared paper(s)
-
-### taxonomy
-
-- AI & Marketing — 30 shared paper(s)
-- framework — 20 shared paper(s)
-- Digital & Performance Marketing — 13 shared paper(s)
-- literature review — 9 shared paper(s)
-- dataset — 8 shared paper(s)
-- survey — 7 shared paper(s)
-- qualitative — 5 shared paper(s)
-- systematic review — 5 shared paper(s)
 
 ### research gap
 
-- framework — 26 shared paper(s)
-- literature review — 13 shared paper(s)
-- Surveys, Trends & Meta-Studies — 13 shared paper(s)
-- quantitative — 10 shared paper(s)
-- qualitative — 9 shared paper(s)
-- survey — 9 shared paper(s)
-- AI & Marketing — 8 shared paper(s)
-- Brand Strategy & Management — 7 shared paper(s)
+- framework — 33 shared paper(s)
+- Surveys, Trends & Meta-Studies — 16 shared paper(s)
+- literature review — 15 shared paper(s)
+- quantitative — 14 shared paper(s)
+- survey — 14 shared paper(s)
+- AI & Marketing — 12 shared paper(s)
+- qualitative — 12 shared paper(s)
+- Social Media & Creator Marketing — 9 shared paper(s)
+
+### taxonomy
+
+- AI & Marketing — 34 shared paper(s)
+- framework — 24 shared paper(s)
+- Digital & Performance Marketing — 15 shared paper(s)
+- literature review — 10 shared paper(s)
+- dataset — 8 shared paper(s)
+- survey — 7 shared paper(s)
+- qualitative — 6 shared paper(s)
+- quantitative — 6 shared paper(s)
 
 
 Generated by `tools/relate_concepts.py` — do not edit by hand.

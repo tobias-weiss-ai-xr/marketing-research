@@ -1,371 +1,371 @@
 {
   "stats": {
     "nodes": 31,
-    "edges": 275,
+    "edges": 286,
     "components": 1,
     "communities": 1,
-    "modularity": -3366.9204
+    "modularity": -5252.8129
   },
   "nodes": [
     {
       "id": 1,
       "term": "framework",
       "kind": "curated",
-      "df": 3567,
+      "df": 4509,
       "degree": 29,
-      "weighted_degree": 6011,
+      "weighted_degree": 7702,
       "degree_centrality": 0.9667,
-      "pagerank": 0.15292,
-      "betweenness": 19.4833,
-      "clustering": 0.6059
+      "pagerank": 0.151671,
+      "betweenness": 16.1822,
+      "clustering": 0.633
     },
     {
-      "id": 6,
+      "id": 5,
       "term": "quantitative",
       "kind": "curated",
-      "df": 1860,
+      "df": 2495,
       "degree": 28,
-      "weighted_degree": 3551,
+      "weighted_degree": 4739,
       "degree_centrality": 0.9333,
-      "pagerank": 0.087127,
-      "betweenness": 13.6666,
-      "clustering": 0.6402
+      "pagerank": 0.089637,
+      "betweenness": 11.0822,
+      "clustering": 0.6667
     },
     {
       "id": 9,
       "term": "qualitative",
       "kind": "curated",
-      "df": 1375,
+      "df": 1901,
       "degree": 29,
-      "weighted_degree": 3011,
+      "weighted_degree": 4132,
       "degree_centrality": 0.9667,
-      "pagerank": 0.077839,
-      "betweenness": 19.4833,
-      "clustering": 0.6059
+      "pagerank": 0.08191,
+      "betweenness": 16.1822,
+      "clustering": 0.633
     },
     {
       "id": 8,
       "term": "survey",
       "kind": "curated",
-      "df": 1542,
+      "df": 2034,
       "degree": 27,
-      "weighted_degree": 3102,
+      "weighted_degree": 4066,
       "degree_centrality": 0.9,
-      "pagerank": 0.07656,
-      "betweenness": 12.313,
-      "clustering": 0.6496
+      "pagerank": 0.07739,
+      "betweenness": 9.9464,
+      "clustering": 0.6752
     },
     {
       "id": 0,
       "term": "AI & Marketing",
       "kind": "taxonomy",
-      "df": 4029,
+      "df": 4669,
       "degree": 19,
-      "weighted_degree": 2415,
+      "weighted_degree": 2927,
       "degree_centrality": 0.6333,
-      "pagerank": 0.065169,
-      "betweenness": 6.4565,
-      "clustering": 0.6608
+      "pagerank": 0.061792,
+      "betweenness": 5.9204,
+      "clustering": 0.6725
     },
     {
-      "id": 2,
+      "id": 3,
       "term": "Surveys, Trends & Meta-Studies",
       "kind": "taxonomy",
-      "df": 2362,
+      "df": 2659,
       "degree": 18,
-      "weighted_degree": 2598,
+      "weighted_degree": 3071,
       "degree_centrality": 0.6,
-      "pagerank": 0.064734,
-      "betweenness": 3.3065,
-      "clustering": 0.7124
+      "pagerank": 0.05936,
+      "betweenness": 3.0704,
+      "clustering": 0.7255
     },
     {
       "id": 11,
       "term": "case study",
       "kind": "curated",
-      "df": 1259,
+      "df": 1531,
       "degree": 27,
-      "weighted_degree": 2342,
+      "weighted_degree": 2905,
       "degree_centrality": 0.9,
-      "pagerank": 0.060396,
-      "betweenness": 12.066,
-      "clustering": 0.6524
+      "pagerank": 0.057999,
+      "betweenness": 9.711,
+      "clustering": 0.6781
     },
     {
       "id": 12,
       "term": "literature review",
       "kind": "curated",
-      "df": 1137,
+      "df": 1408,
       "degree": 29,
-      "weighted_degree": 2017,
+      "weighted_degree": 2536,
       "degree_centrality": 0.9667,
-      "pagerank": 0.054589,
-      "betweenness": 19.4833,
-      "clustering": 0.6059
+      "pagerank": 0.052539,
+      "betweenness": 16.1822,
+      "clustering": 0.633
     },
     {
       "id": 4,
       "term": "Digital & Performance Marketing",
       "kind": "taxonomy",
-      "df": 1960,
+      "df": 2586,
       "degree": 18,
-      "weighted_degree": 1643,
+      "weighted_degree": 2168,
       "degree_centrality": 0.6,
-      "pagerank": 0.043182,
-      "betweenness": 3.3065,
-      "clustering": 0.7124
+      "pagerank": 0.044,
+      "betweenness": 3.0704,
+      "clustering": 0.7255
+    },
+    {
+      "id": 2,
+      "term": "Social Media & Creator Marketing",
+      "kind": "taxonomy",
+      "df": 2813,
+      "degree": 18,
+      "weighted_degree": 2071,
+      "degree_centrality": 0.6,
+      "pagerank": 0.041159,
+      "betweenness": 3.0704,
+      "clustering": 0.7255
     },
     {
       "id": 7,
       "term": "Brand Strategy & Management",
       "kind": "taxonomy",
-      "df": 1831,
+      "df": 2147,
       "degree": 18,
-      "weighted_degree": 1536,
+      "weighted_degree": 1939,
       "degree_centrality": 0.6,
-      "pagerank": 0.040218,
-      "betweenness": 3.3065,
-      "clustering": 0.7124
+      "pagerank": 0.039304,
+      "betweenness": 3.0704,
+      "clustering": 0.7255
     },
     {
-      "id": 5,
+      "id": 6,
       "term": "Consumer Behavior & Psychology",
       "kind": "taxonomy",
-      "df": 1915,
+      "df": 2243,
       "degree": 17,
-      "weighted_degree": 1334,
+      "weighted_degree": 1711,
       "degree_centrality": 0.5667,
-      "pagerank": 0.036025,
-      "betweenness": 2.7942,
-      "clustering": 0.7206
-    },
-    {
-      "id": 3,
-      "term": "Social Media & Creator Marketing",
-      "kind": "taxonomy",
-      "df": 2008,
-      "degree": 18,
-      "weighted_degree": 1361,
-      "degree_centrality": 0.6,
-      "pagerank": 0.035847,
-      "betweenness": 3.3065,
-      "clustering": 0.7124
+      "pagerank": 0.035762,
+      "betweenness": 2.5581,
+      "clustering": 0.7353
     },
     {
       "id": 16,
       "term": "dataset",
       "kind": "curated",
-      "df": 395,
+      "df": 510,
       "degree": 23,
-      "weighted_degree": 725,
+      "weighted_degree": 954,
       "degree_centrality": 0.7667,
-      "pagerank": 0.022793,
-      "betweenness": 6.3093,
-      "clustering": 0.7194
+      "pagerank": 0.023223,
+      "betweenness": 5.3022,
+      "clustering": 0.7352
     },
     {
       "id": 10,
       "term": "Customer Experience, Omnichannel & Retail",
       "kind": "taxonomy",
-      "df": 1360,
+      "df": 1543,
       "degree": 16,
-      "weighted_degree": 752,
+      "weighted_degree": 950,
       "degree_centrality": 0.5333,
-      "pagerank": 0.022755,
-      "betweenness": 2.165,
-      "clustering": 0.75
+      "pagerank": 0.022271,
+      "betweenness": 1.9511,
+      "clustering": 0.7667
     },
     {
       "id": 17,
       "term": "systematic review",
       "kind": "curated",
-      "df": 388,
-      "degree": 22,
-      "weighted_degree": 690,
-      "degree_centrality": 0.7333,
-      "pagerank": 0.021776,
-      "betweenness": 8.341,
-      "clustering": 0.6364
+      "df": 458,
+      "degree": 23,
+      "weighted_degree": 847,
+      "degree_centrality": 0.7667,
+      "pagerank": 0.020896,
+      "betweenness": 7.3778,
+      "clustering": 0.664
     },
     {
       "id": 19,
       "term": "benchmark",
       "kind": "curated",
-      "df": 240,
-      "degree": 20,
-      "weighted_degree": 397,
-      "degree_centrality": 0.6667,
-      "pagerank": 0.015221,
-      "betweenness": 6.4918,
-      "clustering": 0.7053
+      "df": 287,
+      "degree": 23,
+      "weighted_degree": 484,
+      "degree_centrality": 0.7667,
+      "pagerank": 0.014595,
+      "betweenness": 9.2003,
+      "clustering": 0.664
+    },
+    {
+      "id": 13,
+      "term": "Content & Storytelling",
+      "kind": "taxonomy",
+      "df": 903,
+      "degree": 11,
+      "weighted_degree": 526,
+      "degree_centrality": 0.3667,
+      "pagerank": 0.013932,
+      "betweenness": 0.3508,
+      "clustering": 0.8909
     },
     {
       "id": 21,
       "term": "triangulation",
       "kind": "curated",
-      "df": 113,
-      "degree": 17,
-      "weighted_degree": 344,
-      "degree_centrality": 0.5667,
-      "pagerank": 0.012862,
-      "betweenness": 2.7199,
-      "clustering": 0.75
+      "df": 153,
+      "degree": 19,
+      "weighted_degree": 454,
+      "degree_centrality": 0.6333,
+      "pagerank": 0.013101,
+      "betweenness": 3.553,
+      "clustering": 0.731
     },
     {
       "id": 22,
       "term": "interview",
       "kind": "curated",
-      "df": 102,
-      "degree": 19,
-      "weighted_degree": 302,
-      "degree_centrality": 0.6333,
-      "pagerank": 0.012163,
-      "betweenness": 2.2422,
-      "clustering": 0.8012
+      "df": 139,
+      "degree": 21,
+      "weighted_degree": 406,
+      "degree_centrality": 0.7,
+      "pagerank": 0.012448,
+      "betweenness": 4.3083,
+      "clustering": 0.7381
     },
     {
       "id": 20,
       "term": "experiment",
       "kind": "curated",
-      "df": 145,
-      "degree": 20,
-      "weighted_degree": 249,
-      "degree_centrality": 0.6667,
-      "pagerank": 0.011007,
-      "betweenness": 3.4619,
-      "clustering": 0.7632
+      "df": 187,
+      "degree": 21,
+      "weighted_degree": 323,
+      "degree_centrality": 0.7,
+      "pagerank": 0.010981,
+      "betweenness": 4.5554,
+      "clustering": 0.7286
     },
     {
       "id": 14,
-      "term": "Content & Storytelling",
-      "kind": "taxonomy",
-      "df": 591,
-      "degree": 8,
-      "weighted_degree": 268,
-      "degree_centrality": 0.2667,
-      "pagerank": 0.010878,
-      "betweenness": 0.0625,
-      "clustering": 0.9643
-    },
-    {
-      "id": 13,
       "term": "Analytics, Attribution & Measurement",
       "kind": "taxonomy",
-      "df": 642,
+      "df": 677,
       "degree": 12,
-      "weighted_degree": 224,
+      "weighted_degree": 261,
       "degree_centrality": 0.4,
-      "pagerank": 0.010196,
-      "betweenness": 0.4611,
-      "clustering": 0.8939
+      "pagerank": 0.009703,
+      "betweenness": 0.3876,
+      "clustering": 0.9091
     },
     {
       "id": 15,
       "term": "Data, Privacy & Cookieless Advertising",
       "kind": "taxonomy",
-      "df": 491,
-      "degree": 10,
-      "weighted_degree": 139,
-      "degree_centrality": 0.3333,
-      "pagerank": 0.008179,
-      "betweenness": 0.1176,
-      "clustering": 0.9556
+      "df": 529,
+      "degree": 12,
+      "weighted_degree": 178,
+      "degree_centrality": 0.4,
+      "pagerank": 0.008649,
+      "betweenness": 1.5301,
+      "clustering": 0.8182
     },
     {
       "id": 23,
-      "term": "taxonomy",
+      "term": "research gap",
       "kind": "curated",
-      "df": 56,
-      "degree": 16,
-      "weighted_degree": 123,
-      "degree_centrality": 0.5333,
-      "pagerank": 0.00794,
-      "betweenness": 0.7357,
-      "clustering": 0.8917
+      "df": 70,
+      "degree": 15,
+      "weighted_degree": 166,
+      "degree_centrality": 0.5,
+      "pagerank": 0.007864,
+      "betweenness": 1.808,
+      "clustering": 0.7333
+    },
+    {
+      "id": 26,
+      "term": "mixed methods",
+      "kind": "curated",
+      "df": 52,
+      "degree": 15,
+      "weighted_degree": 155,
+      "degree_centrality": 0.5,
+      "pagerank": 0.007703,
+      "betweenness": 1.4085,
+      "clustering": 0.7905
     },
     {
       "id": 24,
-      "term": "research gap",
+      "term": "taxonomy",
       "kind": "curated",
-      "df": 49,
-      "degree": 15,
-      "weighted_degree": 122,
-      "degree_centrality": 0.5,
-      "pagerank": 0.007729,
-      "betweenness": 1.808,
-      "clustering": 0.7333
+      "df": 66,
+      "degree": 16,
+      "weighted_degree": 141,
+      "degree_centrality": 0.5333,
+      "pagerank": 0.007596,
+      "betweenness": 0.667,
+      "clustering": 0.9
     },
     {
       "id": 25,
       "term": "reproducibility",
       "kind": "curated",
-      "df": 45,
+      "df": 58,
       "degree": 19,
-      "weighted_degree": 105,
+      "weighted_degree": 135,
       "degree_centrality": 0.6333,
-      "pagerank": 0.007595,
-      "betweenness": 2.3258,
+      "pagerank": 0.007581,
+      "betweenness": 2.3188,
       "clustering": 0.8012
-    },
-    {
-      "id": 27,
-      "term": "mixed methods",
-      "kind": "curated",
-      "df": 39,
-      "degree": 14,
-      "weighted_degree": 113,
-      "degree_centrality": 0.4667,
-      "pagerank": 0.00751,
-      "betweenness": 0.9163,
-      "clustering": 0.8242
     },
     {
       "id": 18,
       "term": "B2B & Account-Based Marketing",
       "kind": "taxonomy",
-      "df": 370,
-      "degree": 8,
-      "weighted_degree": 106,
-      "degree_centrality": 0.2667,
-      "pagerank": 0.007353,
-      "betweenness": 0.0,
-      "clustering": 1.0
+      "df": 397,
+      "degree": 12,
+      "weighted_degree": 143,
+      "degree_centrality": 0.4,
+      "pagerank": 0.007556,
+      "betweenness": 0.4452,
+      "clustering": 0.8939
     },
     {
-      "id": 26,
+      "id": 27,
       "term": "peer review",
       "kind": "curated",
-      "df": 41,
-      "degree": 15,
-      "weighted_degree": 89,
-      "degree_centrality": 0.5,
-      "pagerank": 0.007141,
-      "betweenness": 1.507,
-      "clustering": 0.7619
+      "df": 51,
+      "degree": 16,
+      "weighted_degree": 114,
+      "degree_centrality": 0.5333,
+      "pagerank": 0.007146,
+      "betweenness": 2.3475,
+      "clustering": 0.725
     },
     {
       "id": 28,
       "term": "grounded theory",
       "kind": "curated",
-      "df": 34,
-      "degree": 14,
-      "weighted_degree": 84,
-      "degree_centrality": 0.4667,
-      "pagerank": 0.006985,
-      "betweenness": 1.3628,
-      "clustering": 0.7473
+      "df": 41,
+      "degree": 15,
+      "weighted_degree": 101,
+      "degree_centrality": 0.5,
+      "pagerank": 0.00684,
+      "betweenness": 1.3586,
+      "clustering": 0.781
     },
     {
       "id": 29,
       "term": "open access",
       "kind": "curated",
-      "df": 8,
-      "degree": 5,
-      "weighted_degree": 13,
-      "degree_centrality": 0.1667,
-      "pagerank": 0.005312,
-      "betweenness": 0.0,
-      "clustering": 1.0
+      "df": 11,
+      "degree": 6,
+      "weighted_degree": 19,
+      "degree_centrality": 0.2,
+      "pagerank": 0.005393,
+      "betweenness": 0.0833,
+      "clustering": 0.9333
     },
     {
       "id": 30,
@@ -427,7 +427,7 @@
     "case study",
     "literature review",
     "Digital & Performance Marketing",
-    "Brand Strategy & Management"
+    "Social Media & Creator Marketing"
   ],
   "bridge_nodes": [
     "framework",
@@ -436,8 +436,8 @@
     "quantitative",
     "survey",
     "case study",
-    "systematic review",
     "benchmark",
+    "systematic review",
     "AI & Marketing",
     "dataset"
   ],
@@ -445,92 +445,92 @@
     {
       "source": "framework",
       "target": "open access",
-      "weight": 3,
-      "edge_betweenness": 6.8167
+      "weight": 5,
+      "edge_betweenness": 6.1
+    },
+    {
+      "source": "qualitative",
+      "target": "open access",
+      "weight": 2,
+      "edge_betweenness": 6.1
     },
     {
       "source": "literature review",
       "target": "open access",
       "weight": 4,
-      "edge_betweenness": 6.8167
-    },
-    {
-      "source": "qualitative",
-      "target": "open access",
-      "weight": 2,
-      "edge_betweenness": 6.8167
+      "edge_betweenness": 6.1
     },
     {
       "source": "benchmark",
       "target": "open access",
       "weight": 2,
-      "edge_betweenness": 4.4
-    },
-    {
-      "source": "literature review",
-      "target": "Content & Storytelling",
-      "weight": 26,
-      "edge_betweenness": 4.1762
-    },
-    {
-      "source": "framework",
-      "target": "Content & Storytelling",
-      "weight": 45,
-      "edge_betweenness": 4.1762
-    },
-    {
-      "source": "qualitative",
-      "target": "Content & Storytelling",
-      "weight": 42,
-      "edge_betweenness": 4.1762
+      "edge_betweenness": 4.65
     },
     {
       "source": "AI & Marketing",
       "target": "open access",
-      "weight": 2,
-      "edge_betweenness": 4.15
+      "weight": 4,
+      "edge_betweenness": 3.9333
+    },
+    {
+      "source": "survey",
+      "target": "Data, Privacy & Cookieless Advertising",
+      "weight": 14,
+      "edge_betweenness": 3.0937
+    },
+    {
+      "source": "framework",
+      "target": "Content & Storytelling",
+      "weight": 80,
+      "edge_betweenness": 3.0753
+    },
+    {
+      "source": "literature review",
+      "target": "Content & Storytelling",
+      "weight": 37,
+      "edge_betweenness": 3.0753
+    },
+    {
+      "source": "qualitative",
+      "target": "Content & Storytelling",
+      "weight": 94,
+      "edge_betweenness": 3.0753
+    },
+    {
+      "source": "quantitative",
+      "target": "Data, Privacy & Cookieless Advertising",
+      "weight": 9,
+      "edge_betweenness": 3.0312
+    },
+    {
+      "source": "framework",
+      "target": "Analytics, Attribution & Measurement",
+      "weight": 130,
+      "edge_betweenness": 3.01
+    },
+    {
+      "source": "literature review",
+      "target": "Analytics, Attribution & Measurement",
+      "weight": 17,
+      "edge_betweenness": 3.01
+    },
+    {
+      "source": "qualitative",
+      "target": "Analytics, Attribution & Measurement",
+      "weight": 18,
+      "edge_betweenness": 3.01
+    },
+    {
+      "source": "framework",
+      "target": "B2B & Account-Based Marketing",
+      "weight": 48,
+      "edge_betweenness": 2.925
     },
     {
       "source": "literature review",
       "target": "B2B & Account-Based Marketing",
       "weight": 11,
-      "edge_betweenness": 4.0929
-    },
-    {
-      "source": "framework",
-      "target": "B2B & Account-Based Marketing",
-      "weight": 40,
-      "edge_betweenness": 4.0929
-    },
-    {
-      "source": "qualitative",
-      "target": "B2B & Account-Based Marketing",
-      "weight": 12,
-      "edge_betweenness": 4.0929
-    },
-    {
-      "source": "quantitative",
-      "target": "Content & Storytelling",
-      "weight": 60,
-      "edge_betweenness": 3.8429
-    },
-    {
-      "source": "quantitative",
-      "target": "B2B & Account-Based Marketing",
-      "weight": 8,
-      "edge_betweenness": 3.7595
-    },
-    {
-      "source": "survey",
-      "target": "Content & Storytelling",
-      "weight": 15,
-      "edge_betweenness": 3.7
-    },
-    {
-      "source": "case study",
-      "target": "Content & Storytelling",
-      "weight": 70,
-      "edge_betweenness": 3.6429
+      "edge_betweenness": 2.925
     }
   ]
 }
