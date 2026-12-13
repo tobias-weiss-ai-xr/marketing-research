@@ -1,0 +1,888 @@
+{
+  "metadata": {
+    "total_papers": 21166,
+    "generated_date": "2026-12-13",
+    "last_paper_date": "2026-12",
+    "first_paper_date": "1987-01",
+    "taxonomy": {
+      "categories": 11,
+      "subcategories": 6,
+      "total_cells": 66,
+      "filled_cells": 66,
+      "saturation": 100.0,
+      "empty_cells": 0
+    },
+    "analysis_window": {
+      "last_12m_start": "2025-12"
+    },
+    "recent_12m": 15191,
+    "prior_12m": 3235
+  },
+  "by_category": {
+    "ai-marketing": 4669,
+    "analytics": 677,
+    "b2b": 397,
+    "brand": 2147,
+    "consumer-behavior": 2243,
+    "content-marketing": 903,
+    "cx-retail": 1543,
+    "digital-marketing": 2586,
+    "privacy-data": 529,
+    "social-media": 2813,
+    "survey": 2659
+  },
+  "by_subcategory": {
+    "case-study": 2032,
+    "empirical": 8726,
+    "framework": 3833,
+    "measurement": 1844,
+    "review": 3227,
+    "theory": 1504
+  },
+  "by_year": {
+    "1987": 1,
+    "1988": 1,
+    "1992": 1,
+    "2004": 1,
+    "2005": 1,
+    "2009": 1,
+    "2011": 1,
+    "2012": 1,
+    "2013": 2,
+    "2014": 2,
+    "2015": 3,
+    "2016": 3,
+    "2017": 4,
+    "2018": 2,
+    "2019": 5,
+    "2020": 4,
+    "2021": 6,
+    "2022": 2,
+    "2023": 196,
+    "2024": 2816,
+    "2025": 3191,
+    "2026": 14922
+  },
+  "by_cell": {
+    "ai-marketing/empirical": 2347,
+    "social-media/empirical": 1319,
+    "survey/empirical": 1099,
+    "digital-marketing/empirical": 1062,
+    "consumer-behavior/empirical": 986,
+    "brand/empirical": 814,
+    "ai-marketing/framework": 741,
+    "survey/review": 616,
+    "survey/framework": 527,
+    "ai-marketing/measurement": 525,
+    "brand/framework": 507,
+    "ai-marketing/review": 489,
+    "social-media/review": 439,
+    "social-media/framework": 430,
+    "consumer-behavior/framework": 414,
+    "cx-retail/framework": 411,
+    "cx-retail/empirical": 409,
+    "digital-marketing/framework": 406,
+    "digital-marketing/case-study": 374,
+    "ai-marketing/case-study": 341,
+    "digital-marketing/review": 339,
+    "brand/review": 334,
+    "consumer-behavior/review": 326,
+    "brand/case-study": 306,
+    "cx-retail/review": 304,
+    "analytics/measurement": 294,
+    "content-marketing/empirical": 248,
+    "ai-marketing/theory": 226,
+    "social-media/theory": 224,
+    "consumer-behavior/case-study": 219,
+    "social-media/measurement": 218,
+    "digital-marketing/theory": 210,
+    "digital-marketing/measurement": 195,
+    "survey/case-study": 185,
+    "social-media/case-study": 183,
+    "content-marketing/review": 179,
+    "consumer-behavior/theory": 170,
+    "cx-retail/theory": 169,
+    "privacy-data/empirical": 149,
+    "b2b/empirical": 147,
+    "analytics/empirical": 146,
+    "content-marketing/theory": 142,
+    "content-marketing/case-study": 132,
+    "consumer-behavior/measurement": 128,
+    "cx-retail/case-study": 126,
+    "cx-retail/measurement": 124,
+    "survey/theory": 123,
+    "content-marketing/framework": 120,
+    "survey/measurement": 109,
+    "privacy-data/framework": 106,
+    "brand/measurement": 103,
+    "b2b/framework": 98,
+    "privacy-data/review": 93,
+    "brand/theory": 83,
+    "content-marketing/measurement": 82,
+    "analytics/framework": 73,
+    "privacy-data/theory": 68,
+    "analytics/review": 63,
+    "privacy-data/measurement": 58,
+    "analytics/case-study": 56,
+    "b2b/case-study": 55,
+    "privacy-data/case-study": 55,
+    "analytics/theory": 45,
+    "b2b/review": 45,
+    "b2b/theory": 44,
+    "b2b/measurement": 8
+  },
+  "emerging_themes_12m": [
+    {
+      "keyword": "benchmark",
+      "papers": 438
+    },
+    {
+      "keyword": "survey",
+      "papers": 2234
+    },
+    {
+      "keyword": "evaluation",
+      "papers": 1350
+    },
+    {
+      "keyword": "framework",
+      "papers": 4506
+    },
+    {
+      "keyword": "autonomous",
+      "papers": 275
+    },
+    {
+      "keyword": "model",
+      "papers": 5440
+    },
+    {
+      "keyword": "dataset",
+      "papers": 629
+    },
+    {
+      "keyword": "system",
+      "papers": 4456
+    },
+    {
+      "keyword": "method",
+      "papers": 3995
+    },
+    {
+      "keyword": "human",
+      "papers": 1608
+    }
+  ],
+  "momentum": [
+    {
+      "id": "survey",
+      "name": "Survey",
+      "total": 2659,
+      "recent": 2211,
+      "prior": 211,
+      "growth_pct": 947.9,
+      "recent_share": 0.832,
+      "papers_per_month": 184.2,
+      "score": 1031.1
+    },
+    {
+      "id": "brand",
+      "name": "Brand",
+      "total": 2147,
+      "recent": 1689,
+      "prior": 231,
+      "growth_pct": 631.2,
+      "recent_share": 0.787,
+      "papers_per_month": 140.8,
+      "score": 709.9
+    },
+    {
+      "id": "consumer-behavior",
+      "name": "Consumer Behavior",
+      "total": 2243,
+      "recent": 1710,
+      "prior": 255,
+      "growth_pct": 570.6,
+      "recent_share": 0.762,
+      "papers_per_month": 142.5,
+      "score": 646.8
+    },
+    {
+      "id": "social-media",
+      "name": "Social Media",
+      "total": 2813,
+      "recent": 2004,
+      "prior": 385,
+      "growth_pct": 420.5,
+      "recent_share": 0.712,
+      "papers_per_month": 167.0,
+      "score": 491.7
+    },
+    {
+      "id": "cx-retail",
+      "name": "Cx Retail",
+      "total": 1543,
+      "recent": 1135,
+      "prior": 233,
+      "growth_pct": 387.1,
+      "recent_share": 0.736,
+      "papers_per_month": 94.6,
+      "score": 460.7
+    },
+    {
+      "id": "digital-marketing",
+      "name": "Digital Marketing",
+      "total": 2586,
+      "recent": 1839,
+      "prior": 385,
+      "growth_pct": 377.7,
+      "recent_share": 0.711,
+      "papers_per_month": 153.2,
+      "score": 448.8
+    },
+    {
+      "id": "ai-marketing",
+      "name": "Ai Marketing",
+      "total": 4669,
+      "recent": 3192,
+      "prior": 832,
+      "growth_pct": 283.7,
+      "recent_share": 0.684,
+      "papers_per_month": 266.0,
+      "score": 352.1
+    },
+    {
+      "id": "analytics",
+      "name": "Analytics",
+      "total": 677,
+      "recent": 426,
+      "prior": 173,
+      "growth_pct": 146.2,
+      "recent_share": 0.629,
+      "papers_per_month": 35.5,
+      "score": 209.1
+    },
+    {
+      "id": "b2b",
+      "name": "B2B",
+      "total": 397,
+      "recent": 209,
+      "prior": 106,
+      "growth_pct": 97.2,
+      "recent_share": 0.526,
+      "papers_per_month": 17.4,
+      "score": 149.8
+    },
+    {
+      "id": "privacy-data",
+      "name": "Privacy Data",
+      "total": 529,
+      "recent": 281,
+      "prior": 149,
+      "growth_pct": 88.6,
+      "recent_share": 0.531,
+      "papers_per_month": 23.4,
+      "score": 141.7
+    },
+    {
+      "id": "content-marketing",
+      "name": "Content Marketing",
+      "total": 903,
+      "recent": 495,
+      "prior": 275,
+      "growth_pct": 80.0,
+      "recent_share": 0.548,
+      "papers_per_month": 41.2,
+      "score": 134.8
+    }
+  ],
+  "category_trajectory": {
+    "ai-marketing": {
+      "2017": 1,
+      "2020": 1,
+      "2021": 1,
+      "2023": 84,
+      "2024": 632,
+      "2025": 847,
+      "2026": 3103
+    },
+    "analytics": {
+      "1987": 1,
+      "1988": 1,
+      "1992": 1,
+      "2004": 1,
+      "2005": 1,
+      "2009": 1,
+      "2017": 1,
+      "2018": 1,
+      "2019": 1,
+      "2021": 1,
+      "2024": 81,
+      "2025": 176,
+      "2026": 410
+    },
+    "b2b": {
+      "2023": 20,
+      "2024": 72,
+      "2025": 106,
+      "2026": 199
+    },
+    "brand": {
+      "2024": 249,
+      "2025": 218,
+      "2026": 1680
+    },
+    "consumer-behavior": {
+      "2011": 1,
+      "2013": 2,
+      "2014": 2,
+      "2015": 3,
+      "2016": 1,
+      "2017": 2,
+      "2018": 1,
+      "2019": 2,
+      "2021": 1,
+      "2022": 1,
+      "2023": 6,
+      "2024": 273,
+      "2025": 251,
+      "2026": 1697
+    },
+    "content-marketing": {
+      "2023": 6,
+      "2024": 149,
+      "2025": 285,
+      "2026": 463
+    },
+    "cx-retail": {
+      "2020": 2,
+      "2021": 1,
+      "2024": 198,
+      "2025": 225,
+      "2026": 1117
+    },
+    "digital-marketing": {
+      "2023": 46,
+      "2024": 368,
+      "2025": 368,
+      "2026": 1804
+    },
+    "privacy-data": {
+      "2016": 1,
+      "2019": 1,
+      "2024": 109,
+      "2025": 152,
+      "2026": 266
+    },
+    "social-media": {
+      "2012": 1,
+      "2016": 1,
+      "2019": 1,
+      "2020": 1,
+      "2021": 2,
+      "2022": 1,
+      "2023": 34,
+      "2024": 422,
+      "2025": 374,
+      "2026": 1976
+    },
+    "survey": {
+      "2024": 263,
+      "2025": 189,
+      "2026": 2207
+    }
+  },
+  "keyword_bursts": [
+    {
+      "keyword": "benchmark",
+      "recent": 438,
+      "total": 465,
+      "burst_score": 1.31,
+      "recent_share": 0.0288
+    },
+    {
+      "keyword": "survey",
+      "recent": 2234,
+      "total": 2460,
+      "burst_score": 1.27,
+      "recent_share": 0.1471
+    },
+    {
+      "keyword": "evaluation",
+      "recent": 1350,
+      "total": 1477,
+      "burst_score": 1.27,
+      "recent_share": 0.0889
+    },
+    {
+      "keyword": "framework",
+      "recent": 4506,
+      "total": 5058,
+      "burst_score": 1.24,
+      "recent_share": 0.2966
+    },
+    {
+      "keyword": "autonomous",
+      "recent": 275,
+      "total": 308,
+      "burst_score": 1.24,
+      "recent_share": 0.0181
+    },
+    {
+      "keyword": "model",
+      "recent": 5440,
+      "total": 6329,
+      "burst_score": 1.2,
+      "recent_share": 0.3581
+    },
+    {
+      "keyword": "dataset",
+      "recent": 629,
+      "total": 734,
+      "burst_score": 1.19,
+      "recent_share": 0.0414
+    },
+    {
+      "keyword": "system",
+      "recent": 4456,
+      "total": 5311,
+      "burst_score": 1.17,
+      "recent_share": 0.2933
+    },
+    {
+      "keyword": "method",
+      "recent": 3995,
+      "total": 4769,
+      "burst_score": 1.17,
+      "recent_share": 0.263
+    },
+    {
+      "keyword": "human",
+      "recent": 1608,
+      "total": 1923,
+      "burst_score": 1.17,
+      "recent_share": 0.1059
+    },
+    {
+      "keyword": "scalable",
+      "recent": 185,
+      "total": 221,
+      "burst_score": 1.17,
+      "recent_share": 0.0122
+    },
+    {
+      "keyword": "analysis",
+      "recent": 4897,
+      "total": 5986,
+      "burst_score": 1.14,
+      "recent_share": 0.3224
+    },
+    {
+      "keyword": "review",
+      "recent": 3775,
+      "total": 4624,
+      "burst_score": 1.14,
+      "recent_share": 0.2485
+    },
+    {
+      "keyword": "novel",
+      "recent": 534,
+      "total": 681,
+      "burst_score": 1.09,
+      "recent_share": 0.0352
+    },
+    {
+      "keyword": "tool",
+      "recent": 2094,
+      "total": 2733,
+      "burst_score": 1.07,
+      "recent_share": 0.1378
+    }
+  ],
+  "source_breakdown": {
+    "arxiv": 1503,
+    "doi": 17276,
+    "other": 2387
+  },
+  "venues": [
+    {
+      "name": "Zenodo (CERN European Organization for Nuclear Research)",
+      "papers": 1710
+    },
+    {
+      "name": "SSRN Electronic Journal",
+      "papers": 204
+    },
+    {
+      "name": "Advances in computational intelligence and robotics book series",
+      "papers": 192
+    },
+    {
+      "name": "Advances in Economics Management and Political Sciences",
+      "papers": 144
+    },
+    {
+      "name": "Routledge eBooks",
+      "papers": 137
+    },
+    {
+      "name": "Sustainability",
+      "papers": 116
+    },
+    {
+      "name": "Int. Journal For Multidisciplinary Research",
+      "papers": 113
+    },
+    {
+      "name": "Figshare",
+      "papers": 110
+    },
+    {
+      "name": "INTERANTIONAL JOURNAL OF SCIENTIFIC RESEARCH IN ENGINEERING AND MANAGEMENT",
+      "papers": 106
+    },
+    {
+      "name": "Research Square",
+      "papers": 85
+    },
+    {
+      "name": "Iterative Int. Publishers eBooks",
+      "papers": 81
+    },
+    {
+      "name": "IGI Global eBooks",
+      "papers": 80
+    },
+    {
+      "name": "Journal of theoretical and applied electronic commerce research",
+      "papers": 79
+    },
+    {
+      "name": "DOAJ (DOAJ: Directory of Open Access Journals)",
+      "papers": 76
+    },
+    {
+      "name": "Portuguese National Funding Agency for Science, Research and Technology (RCAAP Project by FCT)",
+      "papers": 76
+    },
+    {
+      "name": "Int. Journal of Research Publication and Reviews",
+      "papers": 72
+    },
+    {
+      "name": "Advances in marketing, customer relationship management, and e-services book series",
+      "papers": 69
+    },
+    {
+      "name": "Journal of Marketing Analytics",
+      "papers": 68
+    },
+    {
+      "name": "Lecture notes in networks and systems",
+      "papers": 67
+    },
+    {
+      "name": "Preprints.org",
+      "papers": 65
+    }
+  ],
+  "gaps": {
+    "thinnest_cells": [
+      {
+        "cell": "b2b/measurement",
+        "papers": 8
+      },
+      {
+        "cell": "b2b/theory",
+        "papers": 44
+      },
+      {
+        "cell": "analytics/theory",
+        "papers": 45
+      },
+      {
+        "cell": "b2b/review",
+        "papers": 45
+      },
+      {
+        "cell": "b2b/case-study",
+        "papers": 55
+      },
+      {
+        "cell": "privacy-data/case-study",
+        "papers": 55
+      },
+      {
+        "cell": "analytics/case-study",
+        "papers": 56
+      },
+      {
+        "cell": "privacy-data/measurement",
+        "papers": 58
+      },
+      {
+        "cell": "analytics/review",
+        "papers": 63
+      },
+      {
+        "cell": "privacy-data/theory",
+        "papers": 68
+      }
+    ],
+    "white_space": [
+      {
+        "cell": "b2b/measurement",
+        "total": 8,
+        "recent": 7,
+        "recent_share": 0.88
+      }
+    ],
+    "underexplored": []
+  },
+  "top_authors": [
+    {
+      "name": "Loso Judijanto",
+      "papers": 24
+    },
+    {
+      "name": "Ratih Hurriyati",
+      "papers": 23
+    },
+    {
+      "name": "Worldly Knowledge Publishing Centre",
+      "papers": 21
+    },
+    {
+      "name": "Tony Wijaya",
+      "papers": 16
+    },
+    {
+      "name": "Hassan Ali Al-Ababneh",
+      "papers": 16
+    },
+    {
+      "name": "Usep Suhud",
+      "papers": 14
+    },
+    {
+      "name": "Alb\u00e9rico Travassos Ros\u00e1rio",
+      "papers": 13
+    },
+    {
+      "name": "Alberto Regis",
+      "papers": 12
+    },
+    {
+      "name": "Murali Krishna Pasupuleti",
+      "papers": 12
+    },
+    {
+      "name": "Geetha Manoharan",
+      "papers": 12
+    },
+    {
+      "name": "Abdelrehim Awad",
+      "papers": 12
+    },
+    {
+      "name": "Heny Hendrayati",
+      "papers": 12
+    },
+    {
+      "name": "Weng Marc Lim",
+      "papers": 12
+    },
+    {
+      "name": "Sanjeev Kumar",
+      "papers": 12
+    },
+    {
+      "name": "Yulius Eka Agung SAk ST MSI CAP",
+      "papers": 12
+    }
+  ],
+  "prolific_authors": [
+    {
+      "name": "Loso Judijanto",
+      "papers": 24
+    },
+    {
+      "name": "Ratih Hurriyati",
+      "papers": 23
+    },
+    {
+      "name": "Worldly Knowledge Publishing Centre",
+      "papers": 21
+    },
+    {
+      "name": "Tony Wijaya",
+      "papers": 16
+    },
+    {
+      "name": "Hassan Ali Al-Ababneh",
+      "papers": 16
+    },
+    {
+      "name": "Usep Suhud",
+      "papers": 14
+    },
+    {
+      "name": "Alb\u00e9rico Travassos Ros\u00e1rio",
+      "papers": 13
+    },
+    {
+      "name": "Alberto Regis",
+      "papers": 12
+    },
+    {
+      "name": "Murali Krishna Pasupuleti",
+      "papers": 12
+    },
+    {
+      "name": "Geetha Manoharan",
+      "papers": 12
+    },
+    {
+      "name": "Abdelrehim Awad",
+      "papers": 12
+    },
+    {
+      "name": "Heny Hendrayati",
+      "papers": 12
+    },
+    {
+      "name": "Weng Marc Lim",
+      "papers": 12
+    },
+    {
+      "name": "Sanjeev Kumar",
+      "papers": 12
+    },
+    {
+      "name": "Yulius Eka Agung SAk ST MSI CAP",
+      "papers": 12
+    },
+    {
+      "name": "Agus Rahayu",
+      "papers": 11
+    },
+    {
+      "name": "Jincheng Zhang",
+      "papers": 11
+    },
+    {
+      "name": "Philip Kotler",
+      "papers": 11
+    },
+    {
+      "name": "Setyo Ferry Wibowo",
+      "papers": 10
+    },
+    {
+      "name": "Ratih Amelia",
+      "papers": 10
+    },
+    {
+      "name": "Nyoman Dwika Ayu Amrita",
+      "papers": 10
+    },
+    {
+      "name": "Rhian Indradewa",
+      "papers": 10
+    },
+    {
+      "name": "Kazi Abdul Mannan",
+      "papers": 10
+    },
+    {
+      "name": "Vanessa Gaffar",
+      "papers": 10
+    },
+    {
+      "name": "Dmitry Zharnikov",
+      "papers": 9
+    },
+    {
+      "name": "Simon Suwanzy Dzreke",
+      "papers": 9
+    },
+    {
+      "name": "Mohammad Badruddoza Talukder",
+      "papers": 9
+    },
+    {
+      "name": "Benediktus Rolando",
+      "papers": 9
+    },
+    {
+      "name": "Matti Haverila",
+      "papers": 9
+    },
+    {
+      "name": "Yulius Eka Agung Seputra",
+      "papers": 9
+    }
+  ],
+  "top_authors_recent": [
+    {
+      "name": "Ratih Hurriyati",
+      "papers": 22
+    },
+    {
+      "name": "Worldly Knowledge Publishing Centre",
+      "papers": 21
+    },
+    {
+      "name": "Loso Judijanto",
+      "papers": 19
+    },
+    {
+      "name": "Tony Wijaya",
+      "papers": 14
+    },
+    {
+      "name": "Alberto Regis",
+      "papers": 12
+    },
+    {
+      "name": "Usep Suhud",
+      "papers": 12
+    },
+    {
+      "name": "Yulius Eka Agung SAk ST MSI CAP",
+      "papers": 12
+    },
+    {
+      "name": "Hassan Ali Al-Ababneh",
+      "papers": 11
+    },
+    {
+      "name": "Jincheng Zhang",
+      "papers": 11
+    },
+    {
+      "name": "Ratih Amelia",
+      "papers": 10
+    },
+    {
+      "name": "Rhian Indradewa",
+      "papers": 10
+    },
+    {
+      "name": "Kazi Abdul Mannan",
+      "papers": 10
+    },
+    {
+      "name": "Setyo Ferry Wibowo",
+      "papers": 9
+    },
+    {
+      "name": "Dmitry Zharnikov",
+      "papers": 9
+    },
+    {
+      "name": "Nyoman Dwika Ayu Amrita",
+      "papers": 9
+    }
+  ]
+}

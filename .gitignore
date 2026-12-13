@@ -45,3 +45,7 @@ ai-lead-marketing-papers.yaml
 # Local-only generated artifacts (build locally; never track)
 /state/
 .hypothesis/
+
+# pipeline outputs must be tracked (freshness gate compares them)
+!statistics.json
+!docs/papers.json
