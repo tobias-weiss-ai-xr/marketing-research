@@ -109,7 +109,7 @@ This repo is designed to be driven by coding agents (OpenCode, Claude Code, …)
 ## 📊 Corpus Statistics
 
 **21,261 papers** across **11 categories**.
-Sources: **arXiv** 1503 (7%) · **DOI** 17346 (82%) · **Other** 2412 (11%).
+Sources: **arXiv** 1503 (7%) · **DOI** 17350 (82%) · **Other** 2408 (11%).
 Full paper list: [GitHub Pages site](https://tobias-weiss-ai-xr.github.io/marketing-research).
 
 ### Top categories

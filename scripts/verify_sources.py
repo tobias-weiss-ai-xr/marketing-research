@@ -6,7 +6,12 @@ Two-stage check (the second stage only runs when needed):
   2) Browser (Playwright, optional, --browser):  re-check UNCERTAIN URLs.
        2xx/3xx → OK       404/410/400 → BROKEN
        401/403/405/406/418 → BOTBLOCK (warn, never fails)
-       429/503 (transient) & connection-drops → UNCERTAIN (warn)
+       429/503 (transient), 5xx-after-retries & connection-drops → UNCERTAIN (warn)
+
+Only *definitively-dead* links fail CI: 400, 404, 410 and DNS failures.
+5xx server errors are warned (UNCERTAIN), not failed — arXiv/doi.org throw
+transient 5xx that make weekly CI flaky, and the auto-fixer would otherwise
+drop healthy papers on a bad server day.
 
 Politeness — "don't hammer":
   - Limited concurrency (``workers``, default 4).
@@ -14,11 +19,14 @@ Politeness — "don't hammer":
     any single host (default 1.0s) — avoids rate-limiting doi.org / github.
   - On HTTP 429 (and 503), honours ``Retry-After`` and backs off before
     retrying.
-  401/403/405/406/418 without a browser are reported as BOTBLOCK (warn);
-  429/503 and connection drops (bulk-scan throttling from CI IPs, e.g. on
-  doi.org/dblp) are transient => UNCERTAIN. CI stays stable while still
-  catching definitively-dead links: 400/404/410, 5xx-after-retries
-  (except 503) and DNS failures (domain gone).
+  - **Staleness cache**: URLs verified ``ok`` are NOT re-requested until they
+    are ``reverify_ok_after_days`` days stale (default 3 years). Bot-blocked
+    URLs are skipped for ``reverify_botblock_after_days`` (default 90).
+    Definitively-dead links are never cached — they are re-checked every run
+    so recovery/fixes are noticed immediately. The cache lives in
+    ``cache_file`` (default ``verify-sources-cache.json``), is committed to
+    git, and therefore persists across CI runs: a weekly audit only spends
+    requests on URLs that are new, bot-blocked (>90d), or known-broken.
 
 Fail early:
   When ``fail_on_broken`` is set, the scan aborts as soon as the first
@@ -42,6 +50,9 @@ Config (JSON or YAML). Paths are resolved relative to the config file.
       fail_on_broken: true
       fail_early: true
       report: verify-sources-report.json
+      cache_file: verify-sources-cache.json
+      reverify_ok_after_days: 1095      # 3 years
+      reverify_botblock_after_days: 90
 
 Usage:
     verify_sources.py CONFIG.yaml
@@ -58,6 +69,7 @@ import time
 from collections import Counter
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from dataclasses import dataclass
+from datetime import datetime, timezone
 from typing import Any
 from urllib.parse import urlparse
 
@@ -65,6 +77,10 @@ DEFAULT_UA = (
     "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
     "(KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36"
 )
+
+DEFAULT_CACHE_FILE = "verify-sources-cache.json"
+DEFAULT_REVERIFY_OK_DAYS = 3 * 365          # don't re-verify OK URLs for 3 years
+DEFAULT_REVERIFY_BOTBLOCK_DAYS = 90         # re-try bot-blocked URLs quarterly
 
 # ── politeness state (shared across worker threads) ──────────────────────────
 _host_locks: dict[str, threading.Lock] = {}
@@ -141,6 +157,93 @@ def iter_entries(inp: dict, base: str):
                 u = it.get(uf)
                 if u:
                     yield (eid, u, uf, label)
+
+
+# --------------------------------------------------------------------- cache
+def cache_paths(cfg_path: str, settings: dict) -> tuple[str, int, int]:
+    """Resolve (cache_file_path, ok_ttl_days, botblock_ttl_days) from settings."""
+    base = os.path.dirname(os.path.abspath(cfg_path)) if cfg_path else os.getcwd()
+    cache_file = settings.get("cache_file", DEFAULT_CACHE_FILE)
+    ok_days = int(settings.get("reverify_ok_after_days", DEFAULT_REVERIFY_OK_DAYS))
+    bb_days = int(settings.get("reverify_botblock_after_days",
+                               DEFAULT_REVERIFY_BOTBLOCK_DAYS))
+    return _resolve(base, cache_file), ok_days, bb_days
+
+
+def load_cache(path: str) -> dict:
+    """Load the staleness cache; tolerate missing/corrupt files (start fresh)."""
+    try:
+        with open(path, encoding="utf-8") as fh:
+            data = json.load(fh)
+        return data.get("urls", {}) if isinstance(data, dict) else {}
+    except (OSError, ValueError):
+        return {}
+
+
+def _cache_age_days(entry: dict, now: datetime) -> float:
+    try:
+        then = datetime.fromisoformat(entry["t"])
+    except (KeyError, ValueError):
+        return float("inf")
+    if then.tzinfo is None:
+        then = then.replace(tzinfo=timezone.utc)
+    return (now - then).total_seconds() / 86400.0
+
+
+def cached_verdict(entry: dict, verdict: str, now: datetime,
+                   ok_days: int, bb_days: int) -> str | None:
+    """Return the cached verdict to reuse, or None if the URL must be checked.
+
+    ``ok`` is reused until ``ok_days`` stale; ``botblock`` until ``bb_days``;
+    ``broken`` is never reused (fixes/recoveries must be noticed immediately).
+    """
+    if verdict not in ("ok", "botblock"):
+        return None
+    age = _cache_age_days(entry, now)
+    ttl = ok_days if verdict == "ok" else bb_days
+    if age <= ttl:
+        return verdict
+    return None
+
+
+def update_cache(cache: dict, results: list["Result"], now: datetime,
+                 ok_days: int) -> dict:
+    """Merge fresh verdicts into the cache.
+
+    ok/botblock → stored with a fresh timestamp; broken → dropped (so the
+    next run re-checks, and recovery by fix_broken_sources.py is noticed).
+    OK-entries older than ok_days + 365 are pruned to bound file size.
+    """
+    for r in results:
+        if r.verdict in ("ok", "botblock"):
+            cache[r.url] = {"v": r.verdict, "t": now.isoformat(timespec="seconds"),
+                            "s": r.http_status}
+        elif r.verdict == "broken":
+            cache.pop(r.url, None)
+    prune_before = ok_days + 365
+    for url in [u for u, e in cache.items() if _cache_age_days(e, now) > prune_before]:
+        del cache[url]
+    return cache
+
+
+def write_cache(path: str, cache: dict) -> bool:
+    """Atomically write the cache; returns True when the file changed."""
+    payload = {"version": 1, "updated": datetime.now(timezone.utc).isoformat(timespec="seconds"),
+               "urls": dict(sorted(cache.items()))}
+    tmp = path + ".tmp"
+    old = None
+    try:
+        with open(path, encoding="utf-8") as fh:
+            old = fh.read()
+    except OSError:
+        pass
+    body = json.dumps(payload, indent=1, ensure_ascii=False, sort_keys=True) + "\n"
+    if old == body:
+        return False
+    with open(tmp, "w", encoding="utf-8") as fh:
+        fh.write(body)
+    os.replace(tmp, path)
+    return True
 
 
 # --------------------------------------------------------------------- checking
@@ -232,15 +335,14 @@ def http_check(url: str, timeout: int, ua: str) -> dict:
                     except ValueError:
                         time.sleep(1.5 * (attempt + 1))
                     continue
-                if attempt < 2:
-                    time.sleep(1.5 * (attempt + 1))
-                    continue
                 return {"status": s, "kind": "uncertain", "note": f"transient ({s})"}
-            if 500 <= s < 600:  # sonstige Serverfehler -> retry, dann tot
+            if 500 <= s < 600:  # sonstige Serverfehler -> retry, dann UNCERTAIN
+                # 5xx ist meist transient (arXiv 500s, doi.org 520s, Login-Walls
+                # 511) und macht CI sonst flaky. Warnung statt Failure.
                 if attempt < 2:
                     time.sleep(1.5 * (attempt + 1))
                     continue
-                return {"status": s, "kind": "broken", "note": f"server error {s}"}
+                return {"status": s, "kind": "uncertain", "note": f"server error {s} (transient?)"}
             return {"status": s, "kind": "uncertain",  # nicht-standard Codes (z. B. 468)
                     "note": f"HTTP {s} (nonstandard)"}
         except requests.exceptions.SSLError:
@@ -284,7 +386,7 @@ def browser_check(url: str, ua: str) -> dict:
             return {"kind": "broken", "note": f"browser {s}"}
         if s in (401, 403):
             return {"kind": "botblock", "note": f"browser {s} (valid official URL)"}
-        return {"kind": "broken", "note": f"browser {s}"}
+        return {"kind": "uncertain", "note": f"browser {s}"}
     except Exception as e:  # noqa: BLE001
         return {"kind": "uncertain", "note": f"browser err: {type(e).__name__}"}
 
@@ -301,7 +403,8 @@ def resolve_verdict(http_kind: str, browser_kind: str | None) -> str:
 
 
 # ------------------------------------------------------------------------- run
-def run(config: dict, cfg_path: str = "") -> tuple[Counter, list[Result], int]:
+def run(config: dict, cfg_path: str = "") -> tuple[Counter, list[Result], int, dict]:
+    """Verify all input URLs. Returns (totals, results, exit_status, cache)."""
     base = os.path.dirname(os.path.abspath(cfg_path)) if cfg_path else os.getcwd()
     settings = config.get("settings", {})
     timeout = int(settings.get("timeout", 20))
@@ -311,6 +414,9 @@ def run(config: dict, cfg_path: str = "") -> tuple[Counter, list[Result], int]:
     use_browser = bool(settings.get("browser", False))
     fail = bool(settings.get("fail_on_broken", True))
     fail_early = bool(settings.get("fail_early", True))
+    cache_file, ok_days, bb_days = cache_paths(cfg_path, settings)
+    cache = load_cache(cache_file)
+    now = datetime.now(timezone.utc)
 
     items = [i for inp in config.get("inputs", []) for i in iter_entries(inp, base)]
 
@@ -333,10 +439,34 @@ def run(config: dict, cfg_path: str = "") -> tuple[Counter, list[Result], int]:
             verdict=verdict, note=(b or {}).get("note") or h["note"],
         )
 
+    def cached_result(item) -> Result:
+        eid, url, field, label = item
+        entry = cache[url]
+        v = entry["v"]
+        return Result(
+            source=label, id=eid, field=field, url=url,
+            http_status=entry.get("s"),
+            http_kind="ok" if v == "ok" else "uncertain",
+            verdict=v,
+            note=f"cached ({entry.get('t', '?')[:10]}, re-verify after "
+                 f"{ok_days if v == 'ok' else bb_days}d)",
+        )
+
     results: list[Result] = []
     broken = False
+    to_check: list = []
+    cache_hits = 0
+    for it in items:
+        entry = cache.get(it[1])
+        v = cached_verdict(entry, entry.get("v", ""), now, ok_days, bb_days) if entry else None
+        if v is not None:
+            results.append(cached_result(it))
+            cache_hits += 1
+        else:
+            to_check.append(it)
+
     with ThreadPoolExecutor(max_workers=workers) as ex:
-        futures = {ex.submit(check_one, it): it for it in items}
+        futures = {ex.submit(check_one, it): it for it in to_check}
         for fut in as_completed(futures):
             res = fut.result()
             results.append(res)
@@ -348,8 +478,12 @@ def run(config: dict, cfg_path: str = "") -> tuple[Counter, list[Result], int]:
                     break
 
     totals = Counter(r.verdict for r in results)
+    totals["cache_hits"] = cache_hits
     status = 0 if not broken else 1
-    return totals, results, status
+
+    cache = update_cache(cache, results, now, ok_days)
+    write_cache(cache_file, cache)
+    return totals, results, status, cache
 
 
 def render_summary(totals: Counter, results: list[Result]) -> str:
@@ -358,7 +492,8 @@ def render_summary(totals: Counter, results: list[Result]) -> str:
         "",
         f"- OK: {totals.get('ok', 0)}  "
         f"bot-block (warn): {totals.get('botblock', 0)}  "
-        f"**BROKEN: {totals.get('broken', 0)}**",
+        f"**BROKEN: {totals.get('broken', 0)}**  "
+        f"cache hits: {totals.get('cache_hits', 0)}",
         "",
     ]
     broken = [r for r in results if r.verdict == "broken"]
@@ -403,7 +538,7 @@ def main(argv: list[str] | None = None) -> int:
     if args.report:
         config["settings"]["report"] = args.report
 
-    totals, results, status = run(config, args.config)
+    totals, results, status, _cache = run(config, args.config)
 
     summary = render_summary(totals, results)
     print(summary)
@@ -411,7 +546,7 @@ def main(argv: list[str] | None = None) -> int:
     report_path = config["settings"].get("report")
     if report_path:
         out = {
-            "totals": dict(totals),
+            "totals": {k: v for k, v in totals.items()},
             "results": [r.to_dict() for r in results],
         }
         with open(report_path, "w", encoding="utf-8") as fh:
