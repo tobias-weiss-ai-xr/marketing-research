@@ -82,6 +82,7 @@ jobs:
       - name: Upload report
         if: always()
         uses: actions/upload-artifact@v4
+        continue-on-error: true   # report is auxiliary; final gate is the real signal
         with:
           name: verify-sources-report
           path: verify-sources-report*.json
