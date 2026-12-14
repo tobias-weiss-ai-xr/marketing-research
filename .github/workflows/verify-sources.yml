@@ -85,6 +85,7 @@ jobs:
         with:
           name: verify-sources-report
           path: verify-sources-report*.json
+          retention-days: 1
 
       - name: Commit refreshed cache
         run: |
