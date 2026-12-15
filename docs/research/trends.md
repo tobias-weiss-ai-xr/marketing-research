@@ -1,7 +1,7 @@
 # Trends (12-Month View)
 
-**Generated:** 2026-12-13  
-**Window:** since 2025-12 — 15191 of 21166 papers
+**Generated:** 2026-12-15  
+**Window:** since 2025-12 — 15921 of 21896 papers
 
 ## 🔥 Keyword Bursts
 
@@ -9,38 +9,38 @@
 |---------|--------|-------|-------|
 | world model | 12 | 12 | 1.4× |
 | deep rl | 1 | 1 | 1.4× |
-| survey | 2234 | 2460 | 1.3× |
-| policy | 1220 | 1336 | 1.3× |
-| causal | 597 | 644 | 1.3× |
-| benchmark | 438 | 465 | 1.3× |
-| uncertainty | 346 | 363 | 1.3× |
-| agentic | 292 | 307 | 1.3× |
-| transfer | 277 | 294 | 1.3× |
-| memory | 196 | 211 | 1.3× |
-| reward | 164 | 181 | 1.3× |
-| retrieval | 143 | 155 | 1.3× |
-| hierarchical | 125 | 138 | 1.3× |
-| multi-agent | 122 | 135 | 1.3× |
-| stochastic | 61 | 67 | 1.3× |
+| survey | 2393 | 2619 | 1.3× |
+| policy | 1283 | 1399 | 1.3× |
+| causal | 644 | 691 | 1.3× |
+| benchmark | 456 | 483 | 1.3× |
+| uncertainty | 371 | 388 | 1.3× |
+| agentic | 299 | 314 | 1.3× |
+| transfer | 298 | 315 | 1.3× |
+| memory | 203 | 218 | 1.3× |
+| reward | 172 | 189 | 1.3× |
+| retrieval | 149 | 161 | 1.3× |
+| stochastic | 62 | 68 | 1.3× |
+| embodied | 32 | 35 | 1.3× |
+| decision | 3601 | 4247 | 1.2× |
 
 ## 📈 Fastest-Growing Cells
 
 | Cell | Recent | Total | Recent Share |
 |------|--------|-------|--------------|
-| `survey/empirical` | 1034 | 1099 | 94% |
-| `survey/framework` | 481 | 527 | 91% |
-| `cx-retail/empirical` | 373 | 409 | 91% |
+| `survey/empirical` | 1097 | 1162 | 94% |
+| `cx-retail/empirical` | 402 | 438 | 92% |
+| `survey/framework` | 495 | 541 | 91% |
 | `b2b/measurement` | 7 | 8 | 88% |
-| `analytics/empirical` | 127 | 146 | 87% |
-| `consumer-behavior/review` | 278 | 326 | 85% |
-| `brand/framework` | 423 | 507 | 83% |
-| `consumer-behavior/framework` | 337 | 414 | 81% |
-| `brand/review` | 268 | 334 | 80% |
-| `brand/empirical` | 648 | 814 | 80% |
-| `social-media/review` | 345 | 439 | 79% |
-| `digital-marketing/review` | 267 | 339 | 79% |
-| `social-media/framework` | 332 | 430 | 77% |
-| `cx-retail/review` | 232 | 304 | 76% |
-| `consumer-behavior/theory` | 129 | 170 | 76% |
+| `analytics/empirical` | 137 | 156 | 88% |
+| `consumer-behavior/review` | 293 | 341 | 86% |
+| `brand/framework` | 454 | 538 | 84% |
+| `brand/review` | 295 | 361 | 82% |
+| `consumer-behavior/framework` | 356 | 433 | 82% |
+| `brand/empirical` | 713 | 879 | 81% |
+| `digital-marketing/review` | 288 | 360 | 80% |
+| `social-media/review` | 361 | 455 | 79% |
+| `social-media/framework` | 355 | 453 | 78% |
+| `cx-retail/review` | 246 | 318 | 77% |
+| `consumer-behavior/theory` | 137 | 178 | 77% |
 
 Regenerate with `python3 tools/trend_scanner.py --months 12`.

@@ -1,7 +1,7 @@
 # Literature Review
 
-**Generated:** 2026-12-13  
-**Corpus:** 21,166 papers across 11 categories
+**Generated:** 2026-12-15  
+**Corpus:** 21,896 papers across 11 categories
 
 > Synthesis of the corpus. Category insights are grounded in title/abstract analysis of the papers themselves.
 
@@ -11,17 +11,17 @@
 
 | Rank | Category | Papers |
 |------|----------|--------|
-| 1 | AI & Marketing | 4669 |
-| 2 | Social Media & Creator Marketing | 2813 |
-| 3 | Surveys, Trends & Meta-Studies | 2659 |
-| 4 | Digital & Performance Marketing | 2586 |
-| 5 | Consumer Behavior & Psychology | 2243 |
-| 6 | Brand Strategy & Management | 2147 |
-| 7 | Customer Experience, Omnichannel & Retail | 1543 |
-| 8 | Content & Storytelling | 903 |
+| 1 | AI & Marketing | 4798 |
+| 2 | Social Media & Creator Marketing | 2917 |
+| 3 | Surveys, Trends & Meta-Studies | 2760 |
+| 4 | Digital & Performance Marketing | 2663 |
+| 5 | Consumer Behavior & Psychology | 2327 |
+| 6 | Brand Strategy & Management | 2282 |
+| 7 | Customer Experience, Omnichannel & Retail | 1601 |
+| 8 | Content & Storytelling | 914 |
 
 **Time span:** 1987–2026 (median year 2016)
-**Dominant aspects:** Empirical Studies (8726), Frameworks & Models (3833), Reviews & Surveys (3227)
+**Dominant aspects:** Empirical Studies (9070), Frameworks & Models (3971), Reviews & Surveys (3362)
 
 ---
 
@@ -29,17 +29,17 @@
 
 | Category | Total | Last 12m | Prior 12m | Growth | 12-m share | Papers/mo |
 |----------|------:|---------:|----------:|-------:|----------:|----------:|
-| Survey | 2659 | 2211 | 211 | +948% | 83% | 184.2 |
-| Brand | 2147 | 1689 | 231 | +631% | 79% | 140.8 |
-| Consumer Behavior | 2243 | 1710 | 255 | +571% | 76% | 142.5 |
-| Social Media | 2813 | 2004 | 385 | +420% | 71% | 167.0 |
-| Cx Retail | 1543 | 1135 | 233 | +387% | 74% | 94.6 |
-| Digital Marketing | 2586 | 1839 | 385 | +378% | 71% | 153.2 |
-| Ai Marketing | 4669 | 3192 | 832 | +284% | 68% | 266.0 |
-| Analytics | 677 | 426 | 173 | +146% | 63% | 35.5 |
-| B2B | 397 | 209 | 106 | +97% | 53% | 17.4 |
-| Privacy Data | 529 | 281 | 149 | +89% | 53% | 23.4 |
-| Content Marketing | 903 | 495 | 275 | +80% | 55% | 41.2 |
+| Survey | 2760 | 2312 | 211 | +996% | 84% | 192.7 |
+| Brand | 2282 | 1824 | 231 | +690% | 80% | 152.0 |
+| Consumer Behavior | 2327 | 1794 | 255 | +604% | 77% | 149.5 |
+| Social Media | 2917 | 2108 | 385 | +448% | 72% | 175.7 |
+| Cx Retail | 1601 | 1193 | 233 | +412% | 74% | 99.4 |
+| Digital Marketing | 2663 | 1916 | 385 | +398% | 72% | 159.7 |
+| Ai Marketing | 4798 | 3321 | 832 | +299% | 69% | 276.8 |
+| Analytics | 692 | 441 | 173 | +155% | 64% | 36.8 |
+| B2B | 402 | 214 | 106 | +102% | 53% | 17.8 |
+| Privacy Data | 540 | 292 | 149 | +96% | 54% | 24.3 |
+| Content Marketing | 914 | 506 | 275 | +84% | 55% | 42.2 |
 
 ---
 
@@ -50,9 +50,9 @@
 | `b2b/measurement` | 8 |
 | `b2b/theory` | 44 |
 | `analytics/theory` | 45 |
-| `b2b/review` | 45 |
-| `b2b/case-study` | 55 |
+| `b2b/review` | 47 |
 | `privacy-data/case-study` | 55 |
+| `b2b/case-study` | 56 |
 | `analytics/case-study` | 56 |
 | `privacy-data/measurement` | 58 |
 
@@ -70,12 +70,12 @@
 
 | Author | Papers (recent) |
 |--------|-----------------|
+| Gheorghe Beschea | 47 |
 | Ratih Hurriyati | 22 |
 | Worldly Knowledge Publishing Centre | 21 |
 | Loso Judijanto | 19 |
 | Tony Wijaya | 14 |
 | Alberto Regis | 12 |
-| Usep Suhud | 12 |
 
 ---
 
@@ -84,7 +84,7 @@
 
 ### AI & Marketing (`ai-marketing`)
 
-**Corpus size:** 4669 papers
+**Corpus size:** 4798 papers
 
 **Recent papers:**
 
@@ -96,7 +96,7 @@
 
 ### Social Media & Creator Marketing (`social-media`)
 
-**Corpus size:** 2813 papers
+**Corpus size:** 2917 papers
 
 **Recent papers:**
 
@@ -108,7 +108,7 @@
 
 ### Surveys, Trends & Meta-Studies (`survey`)
 
-**Corpus size:** 2659 papers
+**Corpus size:** 2760 papers
 
 **Recent papers:**
 
@@ -120,7 +120,7 @@
 
 ### Digital & Performance Marketing (`digital-marketing`)
 
-**Corpus size:** 2586 papers
+**Corpus size:** 2663 papers
 
 **Recent papers:**
 
@@ -132,7 +132,7 @@
 
 ### Consumer Behavior & Psychology (`consumer-behavior`)
 
-**Corpus size:** 2243 papers
+**Corpus size:** 2327 papers
 
 **Recent papers:**
 
@@ -144,7 +144,7 @@
 
 ### Brand Strategy & Management (`brand`)
 
-**Corpus size:** 2147 papers
+**Corpus size:** 2282 papers
 
 **Recent papers:**
 
@@ -156,7 +156,7 @@
 
 ### Customer Experience, Omnichannel & Retail (`cx-retail`)
 
-**Corpus size:** 1543 papers
+**Corpus size:** 1601 papers
 
 **Recent papers:**
 
@@ -168,7 +168,7 @@
 
 ### Content & Storytelling (`content-marketing`)
 
-**Corpus size:** 903 papers
+**Corpus size:** 914 papers
 
 **Recent papers:**
 
@@ -180,7 +180,7 @@
 
 ### Analytics, Attribution & Measurement (`analytics`)
 
-**Corpus size:** 677 papers
+**Corpus size:** 692 papers
 
 **Recent papers:**
 
@@ -192,7 +192,7 @@
 
 ### Data, Privacy & Cookieless Advertising (`privacy-data`)
 
-**Corpus size:** 529 papers
+**Corpus size:** 540 papers
 
 **Recent papers:**
 
@@ -204,7 +204,7 @@
 
 ### B2B & Account-Based Marketing (`b2b`)
 
-**Corpus size:** 397 papers
+**Corpus size:** 402 papers
 
 **Recent papers:**
 

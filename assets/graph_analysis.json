@@ -3,7 +3,7 @@
   {
    "id": "ai-marketing",
    "name": "AI & Marketing",
-   "count": 4669,
+   "count": 4798,
    "trajectory": {
     "2017": 1,
     "2020": 1,
@@ -11,24 +11,24 @@
     "2023": 84,
     "2024": 632,
     "2025": 847,
-    "2026": 3103
+    "2026": 3232
    },
    "momentum": {
     "id": "ai-marketing",
     "name": "Ai Marketing",
-    "total": 4669,
-    "recent": 3192,
+    "total": 4798,
+    "recent": 3321,
     "prior": 832,
-    "growth_pct": 283.7,
-    "recent_share": 0.684,
-    "papers_per_month": 266.0,
-    "score": 352.1
+    "growth_pct": 299.2,
+    "recent_share": 0.692,
+    "papers_per_month": 276.8,
+    "score": 368.4
    }
   },
   {
    "id": "analytics",
    "name": "Analytics, Attribution & Measurement",
-   "count": 677,
+   "count": 692,
    "trajectory": {
     "1987": 1,
     "1988": 1,
@@ -42,67 +42,67 @@
     "2021": 1,
     "2024": 81,
     "2025": 176,
-    "2026": 410
+    "2026": 425
    },
    "momentum": {
     "id": "analytics",
     "name": "Analytics",
-    "total": 677,
-    "recent": 426,
+    "total": 692,
+    "recent": 441,
     "prior": 173,
-    "growth_pct": 146.2,
-    "recent_share": 0.629,
-    "papers_per_month": 35.5,
-    "score": 209.1
+    "growth_pct": 154.9,
+    "recent_share": 0.637,
+    "papers_per_month": 36.8,
+    "score": 218.6
    }
   },
   {
    "id": "b2b",
    "name": "B2B & Account-Based Marketing",
-   "count": 397,
+   "count": 402,
    "trajectory": {
     "2023": 20,
     "2024": 72,
     "2025": 106,
-    "2026": 199
+    "2026": 204
    },
    "momentum": {
     "id": "b2b",
     "name": "B2B",
-    "total": 397,
-    "recent": 209,
+    "total": 402,
+    "recent": 214,
     "prior": 106,
-    "growth_pct": 97.2,
-    "recent_share": 0.526,
-    "papers_per_month": 17.4,
-    "score": 149.8
+    "growth_pct": 101.9,
+    "recent_share": 0.532,
+    "papers_per_month": 17.8,
+    "score": 155.1
    }
   },
   {
    "id": "brand",
    "name": "Brand Strategy & Management",
-   "count": 2147,
+   "count": 2282,
    "trajectory": {
     "2024": 249,
     "2025": 218,
-    "2026": 1680
+    "2026": 1815
    },
    "momentum": {
     "id": "brand",
     "name": "Brand",
-    "total": 2147,
-    "recent": 1689,
+    "total": 2282,
+    "recent": 1824,
     "prior": 231,
-    "growth_pct": 631.2,
-    "recent_share": 0.787,
-    "papers_per_month": 140.8,
-    "score": 709.9
+    "growth_pct": 689.6,
+    "recent_share": 0.799,
+    "papers_per_month": 152.0,
+    "score": 769.5
    }
   },
   {
    "id": "consumer-behavior",
    "name": "Consumer Behavior & Psychology",
-   "count": 2243,
+   "count": 2327,
    "trajectory": {
     "2011": 1,
     "2013": 2,
@@ -117,114 +117,114 @@
     "2023": 6,
     "2024": 273,
     "2025": 251,
-    "2026": 1697
+    "2026": 1781
    },
    "momentum": {
     "id": "consumer-behavior",
     "name": "Consumer Behavior",
-    "total": 2243,
-    "recent": 1710,
+    "total": 2327,
+    "recent": 1794,
     "prior": 255,
-    "growth_pct": 570.6,
-    "recent_share": 0.762,
-    "papers_per_month": 142.5,
-    "score": 646.8
+    "growth_pct": 603.5,
+    "recent_share": 0.771,
+    "papers_per_month": 149.5,
+    "score": 680.6
    }
   },
   {
    "id": "content-marketing",
    "name": "Content & Storytelling",
-   "count": 903,
+   "count": 914,
    "trajectory": {
     "2023": 6,
     "2024": 149,
     "2025": 285,
-    "2026": 463
+    "2026": 474
    },
    "momentum": {
     "id": "content-marketing",
     "name": "Content Marketing",
-    "total": 903,
-    "recent": 495,
+    "total": 914,
+    "recent": 506,
     "prior": 275,
-    "growth_pct": 80.0,
-    "recent_share": 0.548,
-    "papers_per_month": 41.2,
-    "score": 134.8
+    "growth_pct": 84.0,
+    "recent_share": 0.554,
+    "papers_per_month": 42.2,
+    "score": 139.4
    }
   },
   {
    "id": "cx-retail",
    "name": "Customer Experience, Omnichannel & Retail",
-   "count": 1543,
+   "count": 1601,
    "trajectory": {
     "2020": 2,
     "2021": 1,
     "2024": 198,
     "2025": 225,
-    "2026": 1117
+    "2026": 1175
    },
    "momentum": {
     "id": "cx-retail",
     "name": "Cx Retail",
-    "total": 1543,
-    "recent": 1135,
+    "total": 1601,
+    "recent": 1193,
     "prior": 233,
-    "growth_pct": 387.1,
-    "recent_share": 0.736,
-    "papers_per_month": 94.6,
-    "score": 460.7
+    "growth_pct": 412.0,
+    "recent_share": 0.745,
+    "papers_per_month": 99.4,
+    "score": 486.5
    }
   },
   {
    "id": "digital-marketing",
    "name": "Digital & Performance Marketing",
-   "count": 2586,
+   "count": 2663,
    "trajectory": {
     "2023": 46,
     "2024": 368,
     "2025": 368,
-    "2026": 1804
+    "2026": 1881
    },
    "momentum": {
     "id": "digital-marketing",
     "name": "Digital Marketing",
-    "total": 2586,
-    "recent": 1839,
+    "total": 2663,
+    "recent": 1916,
     "prior": 385,
-    "growth_pct": 377.7,
-    "recent_share": 0.711,
-    "papers_per_month": 153.2,
-    "score": 448.8
+    "growth_pct": 397.7,
+    "recent_share": 0.719,
+    "papers_per_month": 159.7,
+    "score": 469.6
    }
   },
   {
    "id": "privacy-data",
    "name": "Data, Privacy & Cookieless Advertising",
-   "count": 529,
+   "count": 540,
    "trajectory": {
     "2016": 1,
     "2019": 1,
     "2024": 109,
     "2025": 152,
-    "2026": 266
+    "2026": 277
    },
    "momentum": {
     "id": "privacy-data",
     "name": "Privacy Data",
-    "total": 529,
-    "recent": 281,
+    "total": 540,
+    "recent": 292,
     "prior": 149,
-    "growth_pct": 88.6,
-    "recent_share": 0.531,
-    "papers_per_month": 23.4,
-    "score": 141.7
+    "growth_pct": 96.0,
+    "recent_share": 0.541,
+    "papers_per_month": 24.3,
+    "score": 150.1
    }
   },
   {
    "id": "social-media",
    "name": "Social Media & Creator Marketing",
-   "count": 2813,
+   "count": 2917,
    "trajectory": {
     "2012": 1,
     "2016": 1,
@@ -235,39 +235,39 @@
     "2023": 34,
     "2024": 422,
     "2025": 374,
-    "2026": 1976
+    "2026": 2080
    },
    "momentum": {
     "id": "social-media",
     "name": "Social Media",
-    "total": 2813,
-    "recent": 2004,
+    "total": 2917,
+    "recent": 2108,
     "prior": 385,
-    "growth_pct": 420.5,
-    "recent_share": 0.712,
-    "papers_per_month": 167.0,
-    "score": 491.7
+    "growth_pct": 447.5,
+    "recent_share": 0.723,
+    "papers_per_month": 175.7,
+    "score": 519.8
    }
   },
   {
    "id": "survey",
    "name": "Surveys, Trends & Meta-Studies",
-   "count": 2659,
+   "count": 2760,
    "trajectory": {
     "2024": 263,
     "2025": 189,
-    "2026": 2207
+    "2026": 2308
    },
    "momentum": {
     "id": "survey",
     "name": "Survey",
-    "total": 2659,
-    "recent": 2211,
+    "total": 2760,
+    "recent": 2312,
     "prior": 211,
-    "growth_pct": 947.9,
-    "recent_share": 0.832,
-    "papers_per_month": 184.2,
-    "score": 1031.1
+    "growth_pct": 995.7,
+    "recent_share": 0.838,
+    "papers_per_month": 192.7,
+    "score": 1079.5
    }
   }
  ],
@@ -275,32 +275,32 @@
   {
    "id": "case-study",
    "name": "Case Studies & Practice",
-   "count": 2032
+   "count": 2074
   },
   {
    "id": "empirical",
    "name": "Empirical Studies",
-   "count": 8726
+   "count": 9070
   },
   {
    "id": "framework",
    "name": "Frameworks & Models",
-   "count": 3833
+   "count": 3971
   },
   {
    "id": "measurement",
    "name": "Measurement & Methods",
-   "count": 1844
+   "count": 1872
   },
   {
    "id": "review",
    "name": "Reviews & Surveys",
-   "count": 3227
+   "count": 3362
   },
   {
    "id": "theory",
    "name": "Theory & Conceptual",
-   "count": 1504
+   "count": 1547
   }
  ],
  "timeline": [
@@ -80832,6 +80832,21 @@
   [
    "2026-10",
    "ai-marketing",
+   "empirical"
+  ],
+  [
+   "2026-10",
+   "ai-marketing",
+   "empirical"
+  ],
+  [
+   "2026-10",
+   "ai-marketing",
+   "empirical"
+  ],
+  [
+   "2026-10",
+   "ai-marketing",
    "framework"
   ],
   [
@@ -81893,6 +81908,11 @@
    "2026-10",
    "ai-marketing",
    "review"
+  ],
+  [
+   "2026-10",
+   "ai-marketing",
+   "theory"
   ],
   [
    "2026-10",
@@ -82168,6 +82188,11 @@
    "2026-10",
    "analytics",
    "measurement"
+  ],
+  [
+   "2026-10",
+   "analytics",
+   "review"
   ],
   [
    "2026-10",
@@ -85122,7 +85147,7 @@
   [
    "2026-10",
    "consumer-behavior",
-   "measurement"
+   "framework"
   ],
   [
    "2026-10",
@@ -85158,6 +85183,21 @@
    "2026-10",
    "consumer-behavior",
    "measurement"
+  ],
+  [
+   "2026-10",
+   "consumer-behavior",
+   "measurement"
+  ],
+  [
+   "2026-10",
+   "consumer-behavior",
+   "measurement"
+  ],
+  [
+   "2026-10",
+   "consumer-behavior",
+   "review"
   ],
   [
    "2026-10",
@@ -85807,7 +85847,7 @@
   [
    "2026-10",
    "content-marketing",
-   "framework"
+   "empirical"
   ],
   [
    "2026-10",
@@ -85842,7 +85882,7 @@
   [
    "2026-10",
    "content-marketing",
-   "measurement"
+   "framework"
   ],
   [
    "2026-10",
@@ -85887,7 +85927,7 @@
   [
    "2026-10",
    "content-marketing",
-   "review"
+   "measurement"
   ],
   [
    "2026-10",
@@ -85937,12 +85977,7 @@
   [
    "2026-10",
    "content-marketing",
-   "theory"
-  ],
-  [
-   "2026-10",
-   "content-marketing",
-   "theory"
+   "review"
   ],
   [
    "2026-10",
@@ -85961,8 +85996,13 @@
   ],
   [
    "2026-10",
-   "cx-retail",
-   "case-study"
+   "content-marketing",
+   "theory"
+  ],
+  [
+   "2026-10",
+   "content-marketing",
+   "theory"
   ],
   [
    "2026-10",
@@ -86027,6 +86067,26 @@
   [
    "2026-10",
    "cx-retail",
+   "case-study"
+  ],
+  [
+   "2026-10",
+   "cx-retail",
+   "case-study"
+  ],
+  [
+   "2026-10",
+   "cx-retail",
+   "empirical"
+  ],
+  [
+   "2026-10",
+   "cx-retail",
+   "empirical"
+  ],
+  [
+   "2026-10",
+   "cx-retail",
    "empirical"
   ],
   [
@@ -86483,6 +86543,11 @@
    "2026-10",
    "cx-retail",
    "empirical"
+  ],
+  [
+   "2026-10",
+   "cx-retail",
+   "framework"
   ],
   [
    "2026-10",
@@ -88192,6 +88257,16 @@
   [
    "2026-10",
    "digital-marketing",
+   "empirical"
+  ],
+  [
+   "2026-10",
+   "digital-marketing",
+   "framework"
+  ],
+  [
+   "2026-10",
+   "digital-marketing",
    "framework"
   ],
   [
@@ -88893,6 +88968,11 @@
    "2026-10",
    "digital-marketing",
    "review"
+  ],
+  [
+   "2026-10",
+   "digital-marketing",
+   "theory"
   ],
   [
    "2026-10",
@@ -89087,7 +89167,7 @@
   [
    "2026-10",
    "privacy-data",
-   "framework"
+   "empirical"
   ],
   [
    "2026-10",
@@ -89157,7 +89237,7 @@
   [
    "2026-10",
    "privacy-data",
-   "measurement"
+   "framework"
   ],
   [
    "2026-10",
@@ -89167,12 +89247,7 @@
   [
    "2026-10",
    "privacy-data",
-   "review"
-  ],
-  [
-   "2026-10",
-   "privacy-data",
-   "review"
+   "measurement"
   ],
   [
    "2026-10",
@@ -89186,8 +89261,13 @@
   ],
   [
    "2026-10",
-   "social-media",
-   "case-study"
+   "privacy-data",
+   "review"
+  ],
+  [
+   "2026-10",
+   "privacy-data",
+   "review"
   ],
   [
    "2026-10",
@@ -89307,6 +89387,26 @@
   [
    "2026-10",
    "social-media",
+   "case-study"
+  ],
+  [
+   "2026-10",
+   "social-media",
+   "case-study"
+  ],
+  [
+   "2026-10",
+   "social-media",
+   "empirical"
+  ],
+  [
+   "2026-10",
+   "social-media",
+   "empirical"
+  ],
+  [
+   "2026-10",
+   "social-media",
    "empirical"
   ],
   [
@@ -90213,6 +90313,11 @@
    "2026-10",
    "social-media",
    "empirical"
+  ],
+  [
+   "2026-10",
+   "social-media",
+   "framework"
   ],
   [
    "2026-10",
@@ -90753,6 +90858,21 @@
    "2026-10",
    "social-media",
    "measurement"
+  ],
+  [
+   "2026-10",
+   "social-media",
+   "measurement"
+  ],
+  [
+   "2026-10",
+   "social-media",
+   "measurement"
+  ],
+  [
+   "2026-10",
+   "social-media",
+   "review"
   ],
   [
    "2026-10",
@@ -92257,6 +92377,11 @@
   [
    "2026-10",
    "survey",
+   "empirical"
+  ],
+  [
+   "2026-10",
+   "survey",
    "framework"
   ],
   [
@@ -92835,9 +92960,9 @@
    "theory"
   ],
   [
-   "2026-11",
-   "ai-marketing",
-   "case-study"
+   "2026-10",
+   "survey",
+   "theory"
   ],
   [
    "2026-11",
@@ -92962,6 +93087,96 @@
   [
    "2026-11",
    "ai-marketing",
+   "case-study"
+  ],
+  [
+   "2026-11",
+   "ai-marketing",
+   "case-study"
+  ],
+  [
+   "2026-11",
+   "ai-marketing",
+   "empirical"
+  ],
+  [
+   "2026-11",
+   "ai-marketing",
+   "empirical"
+  ],
+  [
+   "2026-11",
+   "ai-marketing",
+   "empirical"
+  ],
+  [
+   "2026-11",
+   "ai-marketing",
+   "empirical"
+  ],
+  [
+   "2026-11",
+   "ai-marketing",
+   "empirical"
+  ],
+  [
+   "2026-11",
+   "ai-marketing",
+   "empirical"
+  ],
+  [
+   "2026-11",
+   "ai-marketing",
+   "empirical"
+  ],
+  [
+   "2026-11",
+   "ai-marketing",
+   "empirical"
+  ],
+  [
+   "2026-11",
+   "ai-marketing",
+   "empirical"
+  ],
+  [
+   "2026-11",
+   "ai-marketing",
+   "empirical"
+  ],
+  [
+   "2026-11",
+   "ai-marketing",
+   "empirical"
+  ],
+  [
+   "2026-11",
+   "ai-marketing",
+   "empirical"
+  ],
+  [
+   "2026-11",
+   "ai-marketing",
+   "empirical"
+  ],
+  [
+   "2026-11",
+   "ai-marketing",
+   "empirical"
+  ],
+  [
+   "2026-11",
+   "ai-marketing",
+   "empirical"
+  ],
+  [
+   "2026-11",
+   "ai-marketing",
+   "empirical"
+  ],
+  [
+   "2026-11",
+   "ai-marketing",
    "empirical"
   ],
   [
@@ -94273,6 +94488,56 @@
    "2026-11",
    "ai-marketing",
    "empirical"
+  ],
+  [
+   "2026-11",
+   "ai-marketing",
+   "framework"
+  ],
+  [
+   "2026-11",
+   "ai-marketing",
+   "framework"
+  ],
+  [
+   "2026-11",
+   "ai-marketing",
+   "framework"
+  ],
+  [
+   "2026-11",
+   "ai-marketing",
+   "framework"
+  ],
+  [
+   "2026-11",
+   "ai-marketing",
+   "framework"
+  ],
+  [
+   "2026-11",
+   "ai-marketing",
+   "framework"
+  ],
+  [
+   "2026-11",
+   "ai-marketing",
+   "framework"
+  ],
+  [
+   "2026-11",
+   "ai-marketing",
+   "framework"
+  ],
+  [
+   "2026-11",
+   "ai-marketing",
+   "framework"
+  ],
+  [
+   "2026-11",
+   "ai-marketing",
+   "framework"
   ],
   [
    "2026-11",
@@ -94972,7 +95237,12 @@
   [
    "2026-11",
    "ai-marketing",
-   "review"
+   "measurement"
+  ],
+  [
+   "2026-11",
+   "ai-marketing",
+   "measurement"
   ],
   [
    "2026-11",
@@ -95283,6 +95553,66 @@
    "2026-11",
    "ai-marketing",
    "review"
+  ],
+  [
+   "2026-11",
+   "ai-marketing",
+   "review"
+  ],
+  [
+   "2026-11",
+   "ai-marketing",
+   "review"
+  ],
+  [
+   "2026-11",
+   "ai-marketing",
+   "review"
+  ],
+  [
+   "2026-11",
+   "ai-marketing",
+   "review"
+  ],
+  [
+   "2026-11",
+   "ai-marketing",
+   "review"
+  ],
+  [
+   "2026-11",
+   "ai-marketing",
+   "review"
+  ],
+  [
+   "2026-11",
+   "ai-marketing",
+   "review"
+  ],
+  [
+   "2026-11",
+   "ai-marketing",
+   "review"
+  ],
+  [
+   "2026-11",
+   "ai-marketing",
+   "theory"
+  ],
+  [
+   "2026-11",
+   "ai-marketing",
+   "theory"
+  ],
+  [
+   "2026-11",
+   "ai-marketing",
+   "theory"
+  ],
+  [
+   "2026-11",
+   "ai-marketing",
+   "theory"
   ],
   [
    "2026-11",
@@ -95432,7 +95762,17 @@
   [
    "2026-11",
    "analytics",
-   "framework"
+   "empirical"
+  ],
+  [
+   "2026-11",
+   "analytics",
+   "empirical"
+  ],
+  [
+   "2026-11",
+   "analytics",
+   "empirical"
   ],
   [
    "2026-11",
@@ -95463,6 +95803,16 @@
    "2026-11",
    "analytics",
    "framework"
+  ],
+  [
+   "2026-11",
+   "analytics",
+   "framework"
+  ],
+  [
+   "2026-11",
+   "analytics",
+   "measurement"
   ],
   [
    "2026-11",
@@ -95548,6 +95898,11 @@
    "2026-11",
    "analytics",
    "theory"
+  ],
+  [
+   "2026-11",
+   "b2b",
+   "case-study"
   ],
   [
    "2026-11",
@@ -95666,8 +96021,8 @@
   ],
   [
    "2026-11",
-   "brand",
-   "case-study"
+   "b2b",
+   "review"
   ],
   [
    "2026-11",
@@ -95847,6 +96202,76 @@
   [
    "2026-11",
    "brand",
+   "case-study"
+  ],
+  [
+   "2026-11",
+   "brand",
+   "case-study"
+  ],
+  [
+   "2026-11",
+   "brand",
+   "case-study"
+  ],
+  [
+   "2026-11",
+   "brand",
+   "empirical"
+  ],
+  [
+   "2026-11",
+   "brand",
+   "empirical"
+  ],
+  [
+   "2026-11",
+   "brand",
+   "empirical"
+  ],
+  [
+   "2026-11",
+   "brand",
+   "empirical"
+  ],
+  [
+   "2026-11",
+   "brand",
+   "empirical"
+  ],
+  [
+   "2026-11",
+   "brand",
+   "empirical"
+  ],
+  [
+   "2026-11",
+   "brand",
+   "empirical"
+  ],
+  [
+   "2026-11",
+   "brand",
+   "empirical"
+  ],
+  [
+   "2026-11",
+   "brand",
+   "empirical"
+  ],
+  [
+   "2026-11",
+   "brand",
+   "empirical"
+  ],
+  [
+   "2026-11",
+   "brand",
+   "empirical"
+  ],
+  [
+   "2026-11",
+   "brand",
    "empirical"
   ],
   [
@@ -96478,6 +96903,31 @@
    "2026-11",
    "brand",
    "empirical"
+  ],
+  [
+   "2026-11",
+   "brand",
+   "framework"
+  ],
+  [
+   "2026-11",
+   "brand",
+   "framework"
+  ],
+  [
+   "2026-11",
+   "brand",
+   "framework"
+  ],
+  [
+   "2026-11",
+   "brand",
+   "framework"
+  ],
+  [
+   "2026-11",
+   "brand",
+   "framework"
   ],
   [
    "2026-11",
@@ -97057,7 +97507,17 @@
   [
    "2026-11",
    "brand",
-   "theory"
+   "review"
+  ],
+  [
+   "2026-11",
+   "brand",
+   "review"
+  ],
+  [
+   "2026-11",
+   "brand",
+   "review"
   ],
   [
    "2026-11",
@@ -97071,8 +97531,8 @@
   ],
   [
    "2026-11",
-   "consumer-behavior",
-   "case-study"
+   "brand",
+   "theory"
   ],
   [
    "2026-11",
@@ -97157,6 +97617,31 @@
   [
    "2026-11",
    "consumer-behavior",
+   "case-study"
+  ],
+  [
+   "2026-11",
+   "consumer-behavior",
+   "empirical"
+  ],
+  [
+   "2026-11",
+   "consumer-behavior",
+   "empirical"
+  ],
+  [
+   "2026-11",
+   "consumer-behavior",
+   "empirical"
+  ],
+  [
+   "2026-11",
+   "consumer-behavior",
+   "empirical"
+  ],
+  [
+   "2026-11",
+   "consumer-behavior",
    "empirical"
   ],
   [
@@ -97858,6 +98343,16 @@
    "2026-11",
    "consumer-behavior",
    "empirical"
+  ],
+  [
+   "2026-11",
+   "consumer-behavior",
+   "framework"
+  ],
+  [
+   "2026-11",
+   "consumer-behavior",
+   "framework"
   ],
   [
    "2026-11",
@@ -98422,6 +98917,46 @@
   [
    "2026-11",
    "consumer-behavior",
+   "review"
+  ],
+  [
+   "2026-11",
+   "consumer-behavior",
+   "review"
+  ],
+  [
+   "2026-11",
+   "consumer-behavior",
+   "review"
+  ],
+  [
+   "2026-11",
+   "consumer-behavior",
+   "review"
+  ],
+  [
+   "2026-11",
+   "consumer-behavior",
+   "review"
+  ],
+  [
+   "2026-11",
+   "consumer-behavior",
+   "review"
+  ],
+  [
+   "2026-11",
+   "consumer-behavior",
+   "theory"
+  ],
+  [
+   "2026-11",
+   "consumer-behavior",
+   "theory"
+  ],
+  [
+   "2026-11",
+   "consumer-behavior",
    "theory"
   ],
   [
@@ -98862,6 +99397,56 @@
   [
    "2026-11",
    "cx-retail",
+   "case-study"
+  ],
+  [
+   "2026-11",
+   "cx-retail",
+   "empirical"
+  ],
+  [
+   "2026-11",
+   "cx-retail",
+   "empirical"
+  ],
+  [
+   "2026-11",
+   "cx-retail",
+   "empirical"
+  ],
+  [
+   "2026-11",
+   "cx-retail",
+   "empirical"
+  ],
+  [
+   "2026-11",
+   "cx-retail",
+   "empirical"
+  ],
+  [
+   "2026-11",
+   "cx-retail",
+   "empirical"
+  ],
+  [
+   "2026-11",
+   "cx-retail",
+   "empirical"
+  ],
+  [
+   "2026-11",
+   "cx-retail",
+   "empirical"
+  ],
+  [
+   "2026-11",
+   "cx-retail",
+   "empirical"
+  ],
+  [
+   "2026-11",
+   "cx-retail",
    "empirical"
   ],
   [
@@ -99268,6 +99853,21 @@
    "2026-11",
    "cx-retail",
    "empirical"
+  ],
+  [
+   "2026-11",
+   "cx-retail",
+   "framework"
+  ],
+  [
+   "2026-11",
+   "cx-retail",
+   "framework"
+  ],
+  [
+   "2026-11",
+   "cx-retail",
+   "framework"
   ],
   [
    "2026-11",
@@ -99508,6 +100108,31 @@
    "2026-11",
    "cx-retail",
    "measurement"
+  ],
+  [
+   "2026-11",
+   "cx-retail",
+   "review"
+  ],
+  [
+   "2026-11",
+   "cx-retail",
+   "review"
+  ],
+  [
+   "2026-11",
+   "cx-retail",
+   "review"
+  ],
+  [
+   "2026-11",
+   "cx-retail",
+   "review"
+  ],
+  [
+   "2026-11",
+   "cx-retail",
+   "review"
   ],
   [
    "2026-11",
@@ -99962,6 +100587,31 @@
   [
    "2026-11",
    "digital-marketing",
+   "case-study"
+  ],
+  [
+   "2026-11",
+   "digital-marketing",
+   "case-study"
+  ],
+  [
+   "2026-11",
+   "digital-marketing",
+   "empirical"
+  ],
+  [
+   "2026-11",
+   "digital-marketing",
+   "empirical"
+  ],
+  [
+   "2026-11",
+   "digital-marketing",
+   "empirical"
+  ],
+  [
+   "2026-11",
+   "digital-marketing",
    "empirical"
   ],
   [
@@ -100618,6 +101268,31 @@
    "2026-11",
    "digital-marketing",
    "empirical"
+  ],
+  [
+   "2026-11",
+   "digital-marketing",
+   "empirical"
+  ],
+  [
+   "2026-11",
+   "digital-marketing",
+   "empirical"
+  ],
+  [
+   "2026-11",
+   "digital-marketing",
+   "empirical"
+  ],
+  [
+   "2026-11",
+   "digital-marketing",
+   "empirical"
+  ],
+  [
+   "2026-11",
+   "digital-marketing",
+   "framework"
   ],
   [
    "2026-11",
@@ -100788,6 +101463,41 @@
    "2026-11",
    "digital-marketing",
    "measurement"
+  ],
+  [
+   "2026-11",
+   "digital-marketing",
+   "review"
+  ],
+  [
+   "2026-11",
+   "digital-marketing",
+   "review"
+  ],
+  [
+   "2026-11",
+   "digital-marketing",
+   "review"
+  ],
+  [
+   "2026-11",
+   "digital-marketing",
+   "review"
+  ],
+  [
+   "2026-11",
+   "digital-marketing",
+   "review"
+  ],
+  [
+   "2026-11",
+   "digital-marketing",
+   "review"
+  ],
+  [
+   "2026-11",
+   "digital-marketing",
+   "review"
   ],
   [
    "2026-11",
@@ -101187,7 +101897,7 @@
   [
    "2026-11",
    "privacy-data",
-   "framework"
+   "empirical"
   ],
   [
    "2026-11",
@@ -101242,7 +101952,7 @@
   [
    "2026-11",
    "privacy-data",
-   "measurement"
+   "framework"
   ],
   [
    "2026-11",
@@ -101252,12 +101962,7 @@
   [
    "2026-11",
    "privacy-data",
-   "review"
-  ],
-  [
-   "2026-11",
-   "privacy-data",
-   "review"
+   "measurement"
   ],
   [
    "2026-11",
@@ -101286,8 +101991,13 @@
   ],
   [
    "2026-11",
-   "social-media",
-   "case-study"
+   "privacy-data",
+   "review"
+  ],
+  [
+   "2026-11",
+   "privacy-data",
+   "review"
   ],
   [
    "2026-11",
@@ -101407,6 +102117,51 @@
   [
    "2026-11",
    "social-media",
+   "case-study"
+  ],
+  [
+   "2026-11",
+   "social-media",
+   "case-study"
+  ],
+  [
+   "2026-11",
+   "social-media",
+   "case-study"
+  ],
+  [
+   "2026-11",
+   "social-media",
+   "empirical"
+  ],
+  [
+   "2026-11",
+   "social-media",
+   "empirical"
+  ],
+  [
+   "2026-11",
+   "social-media",
+   "empirical"
+  ],
+  [
+   "2026-11",
+   "social-media",
+   "empirical"
+  ],
+  [
+   "2026-11",
+   "social-media",
+   "empirical"
+  ],
+  [
+   "2026-11",
+   "social-media",
+   "empirical"
+  ],
+  [
+   "2026-11",
+   "social-media",
    "empirical"
   ],
   [
@@ -102018,6 +102773,36 @@
    "2026-11",
    "social-media",
    "empirical"
+  ],
+  [
+   "2026-11",
+   "social-media",
+   "framework"
+  ],
+  [
+   "2026-11",
+   "social-media",
+   "framework"
+  ],
+  [
+   "2026-11",
+   "social-media",
+   "framework"
+  ],
+  [
+   "2026-11",
+   "social-media",
+   "framework"
+  ],
+  [
+   "2026-11",
+   "social-media",
+   "framework"
+  ],
+  [
+   "2026-11",
+   "social-media",
+   "framework"
   ],
   [
    "2026-11",
@@ -102383,6 +103168,21 @@
    "2026-11",
    "social-media",
    "measurement"
+  ],
+  [
+   "2026-11",
+   "social-media",
+   "measurement"
+  ],
+  [
+   "2026-11",
+   "social-media",
+   "measurement"
+  ],
+  [
+   "2026-11",
+   "social-media",
+   "review"
   ],
   [
    "2026-11",
@@ -102771,8 +103571,8 @@
   ],
   [
    "2026-11",
-   "survey",
-   "case-study"
+   "social-media",
+   "theory"
   ],
   [
    "2026-11",
@@ -102822,6 +103622,96 @@
   [
    "2026-11",
    "survey",
+   "case-study"
+  ],
+  [
+   "2026-11",
+   "survey",
+   "case-study"
+  ],
+  [
+   "2026-11",
+   "survey",
+   "empirical"
+  ],
+  [
+   "2026-11",
+   "survey",
+   "empirical"
+  ],
+  [
+   "2026-11",
+   "survey",
+   "empirical"
+  ],
+  [
+   "2026-11",
+   "survey",
+   "empirical"
+  ],
+  [
+   "2026-11",
+   "survey",
+   "empirical"
+  ],
+  [
+   "2026-11",
+   "survey",
+   "empirical"
+  ],
+  [
+   "2026-11",
+   "survey",
+   "empirical"
+  ],
+  [
+   "2026-11",
+   "survey",
+   "empirical"
+  ],
+  [
+   "2026-11",
+   "survey",
+   "empirical"
+  ],
+  [
+   "2026-11",
+   "survey",
+   "empirical"
+  ],
+  [
+   "2026-11",
+   "survey",
+   "empirical"
+  ],
+  [
+   "2026-11",
+   "survey",
+   "empirical"
+  ],
+  [
+   "2026-11",
+   "survey",
+   "empirical"
+  ],
+  [
+   "2026-11",
+   "survey",
+   "empirical"
+  ],
+  [
+   "2026-11",
+   "survey",
+   "empirical"
+  ],
+  [
+   "2026-11",
+   "survey",
+   "empirical"
+  ],
+  [
+   "2026-11",
+   "survey",
    "empirical"
   ],
   [
@@ -103543,6 +104433,11 @@
    "2026-11",
    "survey",
    "empirical"
+  ],
+  [
+   "2026-11",
+   "survey",
+   "framework"
   ],
   [
    "2026-11",
@@ -103842,7 +104737,7 @@
   [
    "2026-11",
    "survey",
-   "review"
+   "measurement"
   ],
   [
    "2026-11",
@@ -104023,6 +104918,26 @@
    "2026-11",
    "survey",
    "review"
+  ],
+  [
+   "2026-11",
+   "survey",
+   "review"
+  ],
+  [
+   "2026-11",
+   "survey",
+   "review"
+  ],
+  [
+   "2026-11",
+   "survey",
+   "review"
+  ],
+  [
+   "2026-11",
+   "survey",
+   "theory"
   ],
   [
    "2026-11",
@@ -104077,6 +104992,236 @@
   [
    "2026-12",
    "ai-marketing",
+   "case-study"
+  ],
+  [
+   "2026-12",
+   "ai-marketing",
+   "case-study"
+  ],
+  [
+   "2026-12",
+   "ai-marketing",
+   "case-study"
+  ],
+  [
+   "2026-12",
+   "ai-marketing",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "ai-marketing",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "ai-marketing",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "ai-marketing",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "ai-marketing",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "ai-marketing",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "ai-marketing",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "ai-marketing",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "ai-marketing",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "ai-marketing",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "ai-marketing",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "ai-marketing",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "ai-marketing",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "ai-marketing",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "ai-marketing",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "ai-marketing",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "ai-marketing",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "ai-marketing",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "ai-marketing",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "ai-marketing",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "ai-marketing",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "ai-marketing",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "ai-marketing",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "ai-marketing",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "ai-marketing",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "ai-marketing",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "ai-marketing",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "ai-marketing",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "ai-marketing",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "ai-marketing",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "ai-marketing",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "ai-marketing",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "ai-marketing",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "ai-marketing",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "ai-marketing",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "ai-marketing",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "ai-marketing",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "ai-marketing",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "ai-marketing",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "ai-marketing",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "ai-marketing",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "ai-marketing",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "ai-marketing",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "ai-marketing",
    "empirical"
   ],
   [
@@ -104298,6 +105443,106 @@
    "2026-12",
    "ai-marketing",
    "empirical"
+  ],
+  [
+   "2026-12",
+   "ai-marketing",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "ai-marketing",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "ai-marketing",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "ai-marketing",
+   "framework"
+  ],
+  [
+   "2026-12",
+   "ai-marketing",
+   "framework"
+  ],
+  [
+   "2026-12",
+   "ai-marketing",
+   "framework"
+  ],
+  [
+   "2026-12",
+   "ai-marketing",
+   "framework"
+  ],
+  [
+   "2026-12",
+   "ai-marketing",
+   "framework"
+  ],
+  [
+   "2026-12",
+   "ai-marketing",
+   "framework"
+  ],
+  [
+   "2026-12",
+   "ai-marketing",
+   "framework"
+  ],
+  [
+   "2026-12",
+   "ai-marketing",
+   "framework"
+  ],
+  [
+   "2026-12",
+   "ai-marketing",
+   "framework"
+  ],
+  [
+   "2026-12",
+   "ai-marketing",
+   "framework"
+  ],
+  [
+   "2026-12",
+   "ai-marketing",
+   "framework"
+  ],
+  [
+   "2026-12",
+   "ai-marketing",
+   "framework"
+  ],
+  [
+   "2026-12",
+   "ai-marketing",
+   "framework"
+  ],
+  [
+   "2026-12",
+   "ai-marketing",
+   "framework"
+  ],
+  [
+   "2026-12",
+   "ai-marketing",
+   "framework"
+  ],
+  [
+   "2026-12",
+   "ai-marketing",
+   "framework"
+  ],
+  [
+   "2026-12",
+   "ai-marketing",
+   "framework"
   ],
   [
    "2026-12",
@@ -104372,6 +105617,66 @@
   [
    "2026-12",
    "ai-marketing",
+   "measurement"
+  ],
+  [
+   "2026-12",
+   "ai-marketing",
+   "measurement"
+  ],
+  [
+   "2026-12",
+   "ai-marketing",
+   "measurement"
+  ],
+  [
+   "2026-12",
+   "ai-marketing",
+   "review"
+  ],
+  [
+   "2026-12",
+   "ai-marketing",
+   "review"
+  ],
+  [
+   "2026-12",
+   "ai-marketing",
+   "review"
+  ],
+  [
+   "2026-12",
+   "ai-marketing",
+   "review"
+  ],
+  [
+   "2026-12",
+   "ai-marketing",
+   "review"
+  ],
+  [
+   "2026-12",
+   "ai-marketing",
+   "review"
+  ],
+  [
+   "2026-12",
+   "ai-marketing",
+   "review"
+  ],
+  [
+   "2026-12",
+   "ai-marketing",
+   "review"
+  ],
+  [
+   "2026-12",
+   "ai-marketing",
+   "review"
+  ],
+  [
+   "2026-12",
+   "ai-marketing",
    "review"
   ],
   [
@@ -104423,6 +105728,41 @@
    "2026-12",
    "ai-marketing",
    "review"
+  ],
+  [
+   "2026-12",
+   "ai-marketing",
+   "review"
+  ],
+  [
+   "2026-12",
+   "ai-marketing",
+   "review"
+  ],
+  [
+   "2026-12",
+   "ai-marketing",
+   "review"
+  ],
+  [
+   "2026-12",
+   "ai-marketing",
+   "theory"
+  ],
+  [
+   "2026-12",
+   "ai-marketing",
+   "theory"
+  ],
+  [
+   "2026-12",
+   "ai-marketing",
+   "theory"
+  ],
+  [
+   "2026-12",
+   "ai-marketing",
+   "theory"
   ],
   [
    "2026-12",
@@ -104482,12 +105822,62 @@
   [
    "2026-12",
    "analytics",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "analytics",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "analytics",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "analytics",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "analytics",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "analytics",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "analytics",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "analytics",
+   "framework"
+  ],
+  [
+   "2026-12",
+   "analytics",
    "measurement"
   ],
   [
    "2026-12",
    "analytics",
    "measurement"
+  ],
+  [
+   "2026-12",
+   "analytics",
+   "measurement"
+  ],
+  [
+   "2026-12",
+   "analytics",
+   "review"
   ],
   [
    "2026-12",
@@ -104507,6 +105897,21 @@
   [
    "2026-12",
    "b2b",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "b2b",
+   "framework"
+  ],
+  [
+   "2026-12",
+   "b2b",
+   "review"
+  ],
+  [
+   "2026-12",
+   "b2b",
    "review"
   ],
   [
@@ -104527,6 +105932,116 @@
   [
    "2026-12",
    "brand",
+   "case-study"
+  ],
+  [
+   "2026-12",
+   "brand",
+   "case-study"
+  ],
+  [
+   "2026-12",
+   "brand",
+   "case-study"
+  ],
+  [
+   "2026-12",
+   "brand",
+   "case-study"
+  ],
+  [
+   "2026-12",
+   "brand",
+   "case-study"
+  ],
+  [
+   "2026-12",
+   "brand",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "brand",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "brand",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "brand",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "brand",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "brand",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "brand",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "brand",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "brand",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "brand",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "brand",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "brand",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "brand",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "brand",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "brand",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "brand",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "brand",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "brand",
    "empirical"
   ],
   [
@@ -104618,6 +106133,321 @@
    "2026-12",
    "brand",
    "empirical"
+  ],
+  [
+   "2026-12",
+   "brand",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "brand",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "brand",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "brand",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "brand",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "brand",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "brand",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "brand",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "brand",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "brand",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "brand",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "brand",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "brand",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "brand",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "brand",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "brand",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "brand",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "brand",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "brand",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "brand",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "brand",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "brand",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "brand",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "brand",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "brand",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "brand",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "brand",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "brand",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "brand",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "brand",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "brand",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "brand",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "brand",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "brand",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "brand",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "brand",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "brand",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "brand",
+   "framework"
+  ],
+  [
+   "2026-12",
+   "brand",
+   "framework"
+  ],
+  [
+   "2026-12",
+   "brand",
+   "framework"
+  ],
+  [
+   "2026-12",
+   "brand",
+   "framework"
+  ],
+  [
+   "2026-12",
+   "brand",
+   "framework"
+  ],
+  [
+   "2026-12",
+   "brand",
+   "framework"
+  ],
+  [
+   "2026-12",
+   "brand",
+   "framework"
+  ],
+  [
+   "2026-12",
+   "brand",
+   "framework"
+  ],
+  [
+   "2026-12",
+   "brand",
+   "framework"
+  ],
+  [
+   "2026-12",
+   "brand",
+   "framework"
+  ],
+  [
+   "2026-12",
+   "brand",
+   "framework"
+  ],
+  [
+   "2026-12",
+   "brand",
+   "framework"
+  ],
+  [
+   "2026-12",
+   "brand",
+   "framework"
+  ],
+  [
+   "2026-12",
+   "brand",
+   "framework"
+  ],
+  [
+   "2026-12",
+   "brand",
+   "framework"
+  ],
+  [
+   "2026-12",
+   "brand",
+   "framework"
+  ],
+  [
+   "2026-12",
+   "brand",
+   "framework"
+  ],
+  [
+   "2026-12",
+   "brand",
+   "framework"
+  ],
+  [
+   "2026-12",
+   "brand",
+   "framework"
+  ],
+  [
+   "2026-12",
+   "brand",
+   "framework"
+  ],
+  [
+   "2026-12",
+   "brand",
+   "framework"
+  ],
+  [
+   "2026-12",
+   "brand",
+   "framework"
+  ],
+  [
+   "2026-12",
+   "brand",
+   "framework"
+  ],
+  [
+   "2026-12",
+   "brand",
+   "framework"
+  ],
+  [
+   "2026-12",
+   "brand",
+   "framework"
+  ],
+  [
+   "2026-12",
+   "brand",
+   "framework"
   ],
   [
    "2026-12",
@@ -104702,6 +106532,136 @@
   [
    "2026-12",
    "brand",
+   "measurement"
+  ],
+  [
+   "2026-12",
+   "brand",
+   "measurement"
+  ],
+  [
+   "2026-12",
+   "brand",
+   "review"
+  ],
+  [
+   "2026-12",
+   "brand",
+   "review"
+  ],
+  [
+   "2026-12",
+   "brand",
+   "review"
+  ],
+  [
+   "2026-12",
+   "brand",
+   "review"
+  ],
+  [
+   "2026-12",
+   "brand",
+   "review"
+  ],
+  [
+   "2026-12",
+   "brand",
+   "review"
+  ],
+  [
+   "2026-12",
+   "brand",
+   "review"
+  ],
+  [
+   "2026-12",
+   "brand",
+   "review"
+  ],
+  [
+   "2026-12",
+   "brand",
+   "review"
+  ],
+  [
+   "2026-12",
+   "brand",
+   "review"
+  ],
+  [
+   "2026-12",
+   "brand",
+   "review"
+  ],
+  [
+   "2026-12",
+   "brand",
+   "review"
+  ],
+  [
+   "2026-12",
+   "brand",
+   "review"
+  ],
+  [
+   "2026-12",
+   "brand",
+   "review"
+  ],
+  [
+   "2026-12",
+   "brand",
+   "review"
+  ],
+  [
+   "2026-12",
+   "brand",
+   "review"
+  ],
+  [
+   "2026-12",
+   "brand",
+   "review"
+  ],
+  [
+   "2026-12",
+   "brand",
+   "review"
+  ],
+  [
+   "2026-12",
+   "brand",
+   "review"
+  ],
+  [
+   "2026-12",
+   "brand",
+   "review"
+  ],
+  [
+   "2026-12",
+   "brand",
+   "review"
+  ],
+  [
+   "2026-12",
+   "brand",
+   "review"
+  ],
+  [
+   "2026-12",
+   "brand",
+   "review"
+  ],
+  [
+   "2026-12",
+   "brand",
+   "review"
+  ],
+  [
+   "2026-12",
+   "brand",
    "review"
   ],
   [
@@ -104778,6 +106738,51 @@
    "2026-12",
    "brand",
    "theory"
+  ],
+  [
+   "2026-12",
+   "brand",
+   "theory"
+  ],
+  [
+   "2026-12",
+   "brand",
+   "theory"
+  ],
+  [
+   "2026-12",
+   "brand",
+   "theory"
+  ],
+  [
+   "2026-12",
+   "consumer-behavior",
+   "case-study"
+  ],
+  [
+   "2026-12",
+   "consumer-behavior",
+   "case-study"
+  ],
+  [
+   "2026-12",
+   "consumer-behavior",
+   "case-study"
+  ],
+  [
+   "2026-12",
+   "consumer-behavior",
+   "case-study"
+  ],
+  [
+   "2026-12",
+   "consumer-behavior",
+   "case-study"
+  ],
+  [
+   "2026-12",
+   "consumer-behavior",
+   "case-study"
   ],
   [
    "2026-12",
@@ -104872,6 +106877,226 @@
   [
    "2026-12",
    "consumer-behavior",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "consumer-behavior",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "consumer-behavior",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "consumer-behavior",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "consumer-behavior",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "consumer-behavior",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "consumer-behavior",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "consumer-behavior",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "consumer-behavior",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "consumer-behavior",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "consumer-behavior",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "consumer-behavior",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "consumer-behavior",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "consumer-behavior",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "consumer-behavior",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "consumer-behavior",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "consumer-behavior",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "consumer-behavior",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "consumer-behavior",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "consumer-behavior",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "consumer-behavior",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "consumer-behavior",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "consumer-behavior",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "consumer-behavior",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "consumer-behavior",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "consumer-behavior",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "consumer-behavior",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "consumer-behavior",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "consumer-behavior",
+   "framework"
+  ],
+  [
+   "2026-12",
+   "consumer-behavior",
+   "framework"
+  ],
+  [
+   "2026-12",
+   "consumer-behavior",
+   "framework"
+  ],
+  [
+   "2026-12",
+   "consumer-behavior",
+   "framework"
+  ],
+  [
+   "2026-12",
+   "consumer-behavior",
+   "framework"
+  ],
+  [
+   "2026-12",
+   "consumer-behavior",
+   "framework"
+  ],
+  [
+   "2026-12",
+   "consumer-behavior",
+   "framework"
+  ],
+  [
+   "2026-12",
+   "consumer-behavior",
+   "framework"
+  ],
+  [
+   "2026-12",
+   "consumer-behavior",
+   "framework"
+  ],
+  [
+   "2026-12",
+   "consumer-behavior",
+   "framework"
+  ],
+  [
+   "2026-12",
+   "consumer-behavior",
+   "framework"
+  ],
+  [
+   "2026-12",
+   "consumer-behavior",
+   "framework"
+  ],
+  [
+   "2026-12",
+   "consumer-behavior",
+   "framework"
+  ],
+  [
+   "2026-12",
+   "consumer-behavior",
+   "framework"
+  ],
+  [
+   "2026-12",
+   "consumer-behavior",
+   "framework"
+  ],
+  [
+   "2026-12",
+   "consumer-behavior",
+   "framework"
+  ],
+  [
+   "2026-12",
+   "consumer-behavior",
    "framework"
   ],
   [
@@ -104922,7 +107147,17 @@
   [
    "2026-12",
    "consumer-behavior",
-   "review"
+   "measurement"
+  ],
+  [
+   "2026-12",
+   "consumer-behavior",
+   "measurement"
+  ],
+  [
+   "2026-12",
+   "consumer-behavior",
+   "measurement"
   ],
   [
    "2026-12",
@@ -104983,6 +107218,81 @@
    "2026-12",
    "consumer-behavior",
    "review"
+  ],
+  [
+   "2026-12",
+   "consumer-behavior",
+   "review"
+  ],
+  [
+   "2026-12",
+   "consumer-behavior",
+   "review"
+  ],
+  [
+   "2026-12",
+   "consumer-behavior",
+   "review"
+  ],
+  [
+   "2026-12",
+   "consumer-behavior",
+   "review"
+  ],
+  [
+   "2026-12",
+   "consumer-behavior",
+   "review"
+  ],
+  [
+   "2026-12",
+   "consumer-behavior",
+   "review"
+  ],
+  [
+   "2026-12",
+   "consumer-behavior",
+   "review"
+  ],
+  [
+   "2026-12",
+   "consumer-behavior",
+   "review"
+  ],
+  [
+   "2026-12",
+   "consumer-behavior",
+   "review"
+  ],
+  [
+   "2026-12",
+   "consumer-behavior",
+   "theory"
+  ],
+  [
+   "2026-12",
+   "consumer-behavior",
+   "theory"
+  ],
+  [
+   "2026-12",
+   "consumer-behavior",
+   "theory"
+  ],
+  [
+   "2026-12",
+   "consumer-behavior",
+   "theory"
+  ],
+  [
+   "2026-12",
+   "consumer-behavior",
+   "theory"
+  ],
+  [
+   "2026-12",
+   "consumer-behavior",
+   "theory"
   ],
   [
    "2026-12",
@@ -104997,6 +107307,36 @@
   [
    "2026-12",
    "content-marketing",
+   "case-study"
+  ],
+  [
+   "2026-12",
+   "content-marketing",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "content-marketing",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "content-marketing",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "content-marketing",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "content-marketing",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "content-marketing",
    "empirical"
   ],
   [
@@ -105016,6 +107356,26 @@
   ],
   [
    "2026-12",
+   "content-marketing",
+   "review"
+  ],
+  [
+   "2026-12",
+   "content-marketing",
+   "review"
+  ],
+  [
+   "2026-12",
+   "content-marketing",
+   "review"
+  ],
+  [
+   "2026-12",
+   "content-marketing",
+   "theory"
+  ],
+  [
+   "2026-12",
    "cx-retail",
    "case-study"
   ],
@@ -105067,6 +107427,116 @@
   [
    "2026-12",
    "cx-retail",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "cx-retail",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "cx-retail",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "cx-retail",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "cx-retail",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "cx-retail",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "cx-retail",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "cx-retail",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "cx-retail",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "cx-retail",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "cx-retail",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "cx-retail",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "cx-retail",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "cx-retail",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "cx-retail",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "cx-retail",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "cx-retail",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "cx-retail",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "cx-retail",
+   "framework"
+  ],
+  [
+   "2026-12",
+   "cx-retail",
+   "framework"
+  ],
+  [
+   "2026-12",
+   "cx-retail",
+   "framework"
+  ],
+  [
+   "2026-12",
+   "cx-retail",
+   "framework"
+  ],
+  [
+   "2026-12",
+   "cx-retail",
    "framework"
   ],
   [
@@ -105093,6 +107563,71 @@
    "2026-12",
    "cx-retail",
    "framework"
+  ],
+  [
+   "2026-12",
+   "cx-retail",
+   "framework"
+  ],
+  [
+   "2026-12",
+   "cx-retail",
+   "framework"
+  ],
+  [
+   "2026-12",
+   "cx-retail",
+   "measurement"
+  ],
+  [
+   "2026-12",
+   "cx-retail",
+   "measurement"
+  ],
+  [
+   "2026-12",
+   "cx-retail",
+   "review"
+  ],
+  [
+   "2026-12",
+   "cx-retail",
+   "review"
+  ],
+  [
+   "2026-12",
+   "cx-retail",
+   "review"
+  ],
+  [
+   "2026-12",
+   "cx-retail",
+   "review"
+  ],
+  [
+   "2026-12",
+   "cx-retail",
+   "review"
+  ],
+  [
+   "2026-12",
+   "cx-retail",
+   "review"
+  ],
+  [
+   "2026-12",
+   "cx-retail",
+   "review"
+  ],
+  [
+   "2026-12",
+   "cx-retail",
+   "review"
+  ],
+  [
+   "2026-12",
+   "cx-retail",
+   "review"
   ],
   [
    "2026-12",
@@ -105191,6 +107726,56 @@
   ],
   [
    "2026-12",
+   "cx-retail",
+   "theory"
+  ],
+  [
+   "2026-12",
+   "digital-marketing",
+   "case-study"
+  ],
+  [
+   "2026-12",
+   "digital-marketing",
+   "case-study"
+  ],
+  [
+   "2026-12",
+   "digital-marketing",
+   "case-study"
+  ],
+  [
+   "2026-12",
+   "digital-marketing",
+   "case-study"
+  ],
+  [
+   "2026-12",
+   "digital-marketing",
+   "case-study"
+  ],
+  [
+   "2026-12",
+   "digital-marketing",
+   "case-study"
+  ],
+  [
+   "2026-12",
+   "digital-marketing",
+   "case-study"
+  ],
+  [
+   "2026-12",
+   "digital-marketing",
+   "case-study"
+  ],
+  [
+   "2026-12",
+   "digital-marketing",
+   "case-study"
+  ],
+  [
+   "2026-12",
    "digital-marketing",
    "case-study"
   ],
@@ -105358,6 +107943,141 @@
    "2026-12",
    "digital-marketing",
    "empirical"
+  ],
+  [
+   "2026-12",
+   "digital-marketing",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "digital-marketing",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "digital-marketing",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "digital-marketing",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "digital-marketing",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "digital-marketing",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "digital-marketing",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "digital-marketing",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "digital-marketing",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "digital-marketing",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "digital-marketing",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "digital-marketing",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "digital-marketing",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "digital-marketing",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "digital-marketing",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "digital-marketing",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "digital-marketing",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "digital-marketing",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "digital-marketing",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "digital-marketing",
+   "framework"
+  ],
+  [
+   "2026-12",
+   "digital-marketing",
+   "framework"
+  ],
+  [
+   "2026-12",
+   "digital-marketing",
+   "framework"
+  ],
+  [
+   "2026-12",
+   "digital-marketing",
+   "framework"
+  ],
+  [
+   "2026-12",
+   "digital-marketing",
+   "framework"
+  ],
+  [
+   "2026-12",
+   "digital-marketing",
+   "framework"
+  ],
+  [
+   "2026-12",
+   "digital-marketing",
+   "framework"
+  ],
+  [
+   "2026-12",
+   "digital-marketing",
+   "framework"
   ],
   [
    "2026-12",
@@ -105457,6 +108177,111 @@
   [
    "2026-12",
    "digital-marketing",
+   "review"
+  ],
+  [
+   "2026-12",
+   "digital-marketing",
+   "review"
+  ],
+  [
+   "2026-12",
+   "digital-marketing",
+   "review"
+  ],
+  [
+   "2026-12",
+   "digital-marketing",
+   "review"
+  ],
+  [
+   "2026-12",
+   "digital-marketing",
+   "review"
+  ],
+  [
+   "2026-12",
+   "digital-marketing",
+   "review"
+  ],
+  [
+   "2026-12",
+   "digital-marketing",
+   "review"
+  ],
+  [
+   "2026-12",
+   "digital-marketing",
+   "review"
+  ],
+  [
+   "2026-12",
+   "digital-marketing",
+   "review"
+  ],
+  [
+   "2026-12",
+   "digital-marketing",
+   "review"
+  ],
+  [
+   "2026-12",
+   "digital-marketing",
+   "review"
+  ],
+  [
+   "2026-12",
+   "digital-marketing",
+   "review"
+  ],
+  [
+   "2026-12",
+   "digital-marketing",
+   "review"
+  ],
+  [
+   "2026-12",
+   "digital-marketing",
+   "review"
+  ],
+  [
+   "2026-12",
+   "digital-marketing",
+   "theory"
+  ],
+  [
+   "2026-12",
+   "digital-marketing",
+   "theory"
+  ],
+  [
+   "2026-12",
+   "digital-marketing",
+   "theory"
+  ],
+  [
+   "2026-12",
+   "digital-marketing",
+   "theory"
+  ],
+  [
+   "2026-12",
+   "digital-marketing",
+   "theory"
+  ],
+  [
+   "2026-12",
+   "digital-marketing",
+   "theory"
+  ],
+  [
+   "2026-12",
+   "digital-marketing",
+   "theory"
+  ],
+  [
+   "2026-12",
+   "digital-marketing",
    "theory"
   ],
   [
@@ -105492,6 +108317,46 @@
   [
    "2026-12",
    "privacy-data",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "privacy-data",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "privacy-data",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "privacy-data",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "privacy-data",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "privacy-data",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "privacy-data",
+   "framework"
+  ],
+  [
+   "2026-12",
+   "privacy-data",
+   "framework"
+  ],
+  [
+   "2026-12",
+   "privacy-data",
    "framework"
   ],
   [
@@ -105511,6 +108376,36 @@
   ],
   [
    "2026-12",
+   "privacy-data",
+   "review"
+  ],
+  [
+   "2026-12",
+   "social-media",
+   "case-study"
+  ],
+  [
+   "2026-12",
+   "social-media",
+   "case-study"
+  ],
+  [
+   "2026-12",
+   "social-media",
+   "case-study"
+  ],
+  [
+   "2026-12",
+   "social-media",
+   "case-study"
+  ],
+  [
+   "2026-12",
+   "social-media",
+   "case-study"
+  ],
+  [
+   "2026-12",
    "social-media",
    "case-study"
   ],
@@ -105732,6 +108627,196 @@
   [
    "2026-12",
    "social-media",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "social-media",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "social-media",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "social-media",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "social-media",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "social-media",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "social-media",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "social-media",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "social-media",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "social-media",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "social-media",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "social-media",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "social-media",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "social-media",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "social-media",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "social-media",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "social-media",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "social-media",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "social-media",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "social-media",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "social-media",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "social-media",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "social-media",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "social-media",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "social-media",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "social-media",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "social-media",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "social-media",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "social-media",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "social-media",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "social-media",
+   "framework"
+  ],
+  [
+   "2026-12",
+   "social-media",
+   "framework"
+  ],
+  [
+   "2026-12",
+   "social-media",
+   "framework"
+  ],
+  [
+   "2026-12",
+   "social-media",
+   "framework"
+  ],
+  [
+   "2026-12",
+   "social-media",
+   "framework"
+  ],
+  [
+   "2026-12",
+   "social-media",
+   "framework"
+  ],
+  [
+   "2026-12",
+   "social-media",
+   "framework"
+  ],
+  [
+   "2026-12",
+   "social-media",
+   "framework"
+  ],
+  [
+   "2026-12",
+   "social-media",
    "framework"
   ],
   [
@@ -105778,6 +108863,76 @@
    "2026-12",
    "social-media",
    "framework"
+  ],
+  [
+   "2026-12",
+   "social-media",
+   "framework"
+  ],
+  [
+   "2026-12",
+   "social-media",
+   "framework"
+  ],
+  [
+   "2026-12",
+   "social-media",
+   "framework"
+  ],
+  [
+   "2026-12",
+   "social-media",
+   "framework"
+  ],
+  [
+   "2026-12",
+   "social-media",
+   "framework"
+  ],
+  [
+   "2026-12",
+   "social-media",
+   "framework"
+  ],
+  [
+   "2026-12",
+   "social-media",
+   "framework"
+  ],
+  [
+   "2026-12",
+   "social-media",
+   "framework"
+  ],
+  [
+   "2026-12",
+   "social-media",
+   "measurement"
+  ],
+  [
+   "2026-12",
+   "social-media",
+   "measurement"
+  ],
+  [
+   "2026-12",
+   "social-media",
+   "measurement"
+  ],
+  [
+   "2026-12",
+   "social-media",
+   "measurement"
+  ],
+  [
+   "2026-12",
+   "social-media",
+   "measurement"
+  ],
+  [
+   "2026-12",
+   "social-media",
+   "measurement"
   ],
   [
    "2026-12",
@@ -105872,6 +109027,116 @@
   [
    "2026-12",
    "social-media",
+   "review"
+  ],
+  [
+   "2026-12",
+   "social-media",
+   "review"
+  ],
+  [
+   "2026-12",
+   "social-media",
+   "review"
+  ],
+  [
+   "2026-12",
+   "social-media",
+   "review"
+  ],
+  [
+   "2026-12",
+   "social-media",
+   "review"
+  ],
+  [
+   "2026-12",
+   "social-media",
+   "review"
+  ],
+  [
+   "2026-12",
+   "social-media",
+   "review"
+  ],
+  [
+   "2026-12",
+   "social-media",
+   "review"
+  ],
+  [
+   "2026-12",
+   "social-media",
+   "review"
+  ],
+  [
+   "2026-12",
+   "social-media",
+   "review"
+  ],
+  [
+   "2026-12",
+   "social-media",
+   "review"
+  ],
+  [
+   "2026-12",
+   "social-media",
+   "review"
+  ],
+  [
+   "2026-12",
+   "social-media",
+   "review"
+  ],
+  [
+   "2026-12",
+   "social-media",
+   "review"
+  ],
+  [
+   "2026-12",
+   "social-media",
+   "theory"
+  ],
+  [
+   "2026-12",
+   "social-media",
+   "theory"
+  ],
+  [
+   "2026-12",
+   "social-media",
+   "theory"
+  ],
+  [
+   "2026-12",
+   "social-media",
+   "theory"
+  ],
+  [
+   "2026-12",
+   "social-media",
+   "theory"
+  ],
+  [
+   "2026-12",
+   "social-media",
+   "theory"
+  ],
+  [
+   "2026-12",
+   "social-media",
+   "theory"
+  ],
+  [
+   "2026-12",
+   "social-media",
+   "theory"
+  ],
+  [
+   "2026-12",
+   "social-media",
    "theory"
   ],
   [
@@ -105922,6 +109187,126 @@
   [
    "2026-12",
    "survey",
+   "case-study"
+  ],
+  [
+   "2026-12",
+   "survey",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "survey",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "survey",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "survey",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "survey",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "survey",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "survey",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "survey",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "survey",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "survey",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "survey",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "survey",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "survey",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "survey",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "survey",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "survey",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "survey",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "survey",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "survey",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "survey",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "survey",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "survey",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "survey",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "survey",
    "empirical"
   ],
   [
@@ -106043,6 +109428,186 @@
    "2026-12",
    "survey",
    "empirical"
+  ],
+  [
+   "2026-12",
+   "survey",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "survey",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "survey",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "survey",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "survey",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "survey",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "survey",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "survey",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "survey",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "survey",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "survey",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "survey",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "survey",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "survey",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "survey",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "survey",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "survey",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "survey",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "survey",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "survey",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "survey",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "survey",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "survey",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "survey",
+   "framework"
+  ],
+  [
+   "2026-12",
+   "survey",
+   "framework"
+  ],
+  [
+   "2026-12",
+   "survey",
+   "framework"
+  ],
+  [
+   "2026-12",
+   "survey",
+   "framework"
+  ],
+  [
+   "2026-12",
+   "survey",
+   "framework"
+  ],
+  [
+   "2026-12",
+   "survey",
+   "framework"
+  ],
+  [
+   "2026-12",
+   "survey",
+   "framework"
+  ],
+  [
+   "2026-12",
+   "survey",
+   "framework"
+  ],
+  [
+   "2026-12",
+   "survey",
+   "framework"
+  ],
+  [
+   "2026-12",
+   "survey",
+   "framework"
+  ],
+  [
+   "2026-12",
+   "survey",
+   "framework"
+  ],
+  [
+   "2026-12",
+   "survey",
+   "framework"
+  ],
+  [
+   "2026-12",
+   "survey",
+   "framework"
   ],
   [
    "2026-12",
@@ -106097,6 +109662,41 @@
   [
    "2026-12",
    "survey",
+   "measurement"
+  ],
+  [
+   "2026-12",
+   "survey",
+   "measurement"
+  ],
+  [
+   "2026-12",
+   "survey",
+   "review"
+  ],
+  [
+   "2026-12",
+   "survey",
+   "review"
+  ],
+  [
+   "2026-12",
+   "survey",
+   "review"
+  ],
+  [
+   "2026-12",
+   "survey",
+   "review"
+  ],
+  [
+   "2026-12",
+   "survey",
+   "review"
+  ],
+  [
+   "2026-12",
+   "survey",
    "review"
   ],
   [
@@ -106128,6 +109728,56 @@
    "2026-12",
    "survey",
    "review"
+  ],
+  [
+   "2026-12",
+   "survey",
+   "review"
+  ],
+  [
+   "2026-12",
+   "survey",
+   "review"
+  ],
+  [
+   "2026-12",
+   "survey",
+   "review"
+  ],
+  [
+   "2026-12",
+   "survey",
+   "review"
+  ],
+  [
+   "2026-12",
+   "survey",
+   "review"
+  ],
+  [
+   "2026-12",
+   "survey",
+   "review"
+  ],
+  [
+   "2026-12",
+   "survey",
+   "review"
+  ],
+  [
+   "2026-12",
+   "survey",
+   "review"
+  ],
+  [
+   "2026-12",
+   "survey",
+   "theory"
+  ],
+  [
+   "2026-12",
+   "survey",
+   "theory"
   ],
   [
    "2026-12",
@@ -106138,70 +109788,74 @@
  "venues": [
   {
    "name": "Zenodo (CERN European Organization for Nuclear Research)",
-   "papers": 1710
+   "papers": 1855
   },
   {
    "name": "SSRN Electronic Journal",
-   "papers": 204
+   "papers": 205
   },
   {
    "name": "Advances in computational intelligence and robotics book series",
    "papers": 192
   },
   {
-   "name": "Advances in Economics Management and Political Sciences",
-   "papers": 144
+   "name": "Routledge eBooks",
+   "papers": 152
   },
   {
-   "name": "Routledge eBooks",
-   "papers": 137
+   "name": "Advances in Economics Management and Political Sciences",
+   "papers": 148
   },
   {
    "name": "Sustainability",
-   "papers": 116
+   "papers": 118
+  },
+  {
+   "name": "Figshare",
+   "papers": 113
   },
   {
    "name": "Int. Journal For Multidisciplinary Research",
    "papers": 113
   },
   {
-   "name": "Figshare",
-   "papers": 110
-  },
-  {
    "name": "INTERANTIONAL JOURNAL OF SCIENTIFIC RESEARCH IN ENGINEERING AND MANAGEMENT",
-   "papers": 106
-  },
-  {
-   "name": "Research Square",
-   "papers": 85
+   "papers": 108
   },
   {
    "name": "Iterative Int. Publishers eBooks",
-   "papers": 81
+   "papers": 95
+  },
+  {
+   "name": "Research Square",
+   "papers": 88
   },
   {
    "name": "IGI Global eBooks",
-   "papers": 80
+   "papers": 85
   },
   {
    "name": "Journal of theoretical and applied electronic commerce research",
-   "papers": 79
+   "papers": 80
+  },
+  {
+   "name": "Portuguese National Funding Agency for Science, Research and Technology (RCAAP Project by FCT)",
+   "papers": 77
   },
   {
    "name": "DOAJ (DOAJ: Directory of Open Access Journals)",
    "papers": 76
   },
   {
-   "name": "Portuguese National Funding Agency for Science, Research and Technology (RCAAP Project by FCT)",
-   "papers": 76
-  },
-  {
    "name": "Int. Journal of Research Publication and Reviews",
-   "papers": 72
+   "papers": 73
   },
   {
    "name": "Advances in marketing, customer relationship management, and e-services book series",
+   "papers": 69
+  },
+  {
+   "name": "Advances in economics, business and management research/Advances in Economics, Business and Management Research",
    "papers": 69
   },
   {
@@ -106210,118 +109864,114 @@
   },
   {
    "name": "Lecture notes in networks and systems",
-   "papers": 67
-  },
-  {
-   "name": "Preprints.org",
-   "papers": 65
+   "papers": 68
   }
  ],
  "keyword_bursts": [
   {
    "keyword": "benchmark",
-   "recent": 438,
-   "total": 465,
-   "burst_score": 1.31,
-   "recent_share": 0.0288
+   "recent": 456,
+   "total": 483,
+   "burst_score": 1.3,
+   "recent_share": 0.0286
   },
   {
    "keyword": "survey",
-   "recent": 2234,
-   "total": 2460,
-   "burst_score": 1.27,
-   "recent_share": 0.1471
+   "recent": 2393,
+   "total": 2619,
+   "burst_score": 1.26,
+   "recent_share": 0.1503
   },
   {
    "keyword": "evaluation",
-   "recent": 1350,
-   "total": 1477,
-   "burst_score": 1.27,
-   "recent_share": 0.0889
+   "recent": 1441,
+   "total": 1568,
+   "burst_score": 1.26,
+   "recent_share": 0.0905
   },
   {
    "keyword": "framework",
-   "recent": 4506,
-   "total": 5058,
-   "burst_score": 1.24,
-   "recent_share": 0.2966
+   "recent": 4764,
+   "total": 5316,
+   "burst_score": 1.23,
+   "recent_share": 0.2992
   },
   {
    "keyword": "autonomous",
-   "recent": 275,
-   "total": 308,
-   "burst_score": 1.24,
-   "recent_share": 0.0181
+   "recent": 284,
+   "total": 317,
+   "burst_score": 1.23,
+   "recent_share": 0.0178
   },
   {
    "keyword": "model",
-   "recent": 5440,
-   "total": 6329,
-   "burst_score": 1.2,
-   "recent_share": 0.3581
+   "recent": 5789,
+   "total": 6678,
+   "burst_score": 1.19,
+   "recent_share": 0.3636
   },
   {
    "keyword": "dataset",
-   "recent": 629,
-   "total": 734,
+   "recent": 672,
+   "total": 777,
    "burst_score": 1.19,
-   "recent_share": 0.0414
+   "recent_share": 0.0422
   },
   {
    "keyword": "system",
-   "recent": 4456,
-   "total": 5311,
-   "burst_score": 1.17,
-   "recent_share": 0.2933
+   "recent": 4674,
+   "total": 5529,
+   "burst_score": 1.16,
+   "recent_share": 0.2936
   },
   {
    "keyword": "method",
-   "recent": 3995,
-   "total": 4769,
-   "burst_score": 1.17,
-   "recent_share": 0.263
+   "recent": 4216,
+   "total": 4990,
+   "burst_score": 1.16,
+   "recent_share": 0.2648
   },
   {
    "keyword": "human",
-   "recent": 1608,
-   "total": 1923,
-   "burst_score": 1.17,
-   "recent_share": 0.1059
+   "recent": 1700,
+   "total": 2015,
+   "burst_score": 1.16,
+   "recent_share": 0.1068
   },
   {
    "keyword": "scalable",
-   "recent": 185,
-   "total": 221,
-   "burst_score": 1.17,
-   "recent_share": 0.0122
+   "recent": 189,
+   "total": 225,
+   "burst_score": 1.16,
+   "recent_share": 0.0119
   },
   {
    "keyword": "analysis",
-   "recent": 4897,
-   "total": 5986,
+   "recent": 5181,
+   "total": 6270,
    "burst_score": 1.14,
-   "recent_share": 0.3224
+   "recent_share": 0.3254
   },
   {
    "keyword": "review",
-   "recent": 3775,
-   "total": 4624,
+   "recent": 4063,
+   "total": 4912,
    "burst_score": 1.14,
-   "recent_share": 0.2485
+   "recent_share": 0.2552
   },
   {
    "keyword": "novel",
-   "recent": 534,
-   "total": 681,
+   "recent": 558,
+   "total": 705,
    "burst_score": 1.09,
-   "recent_share": 0.0352
+   "recent_share": 0.035
   },
   {
    "keyword": "tool",
-   "recent": 2094,
-   "total": 2733,
+   "recent": 2196,
+   "total": 2835,
    "burst_score": 1.07,
-   "recent_share": 0.1378
+   "recent_share": 0.1379
   }
  ]
 }
