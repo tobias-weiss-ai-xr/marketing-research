@@ -513,6 +513,27 @@ def render_summary(totals: Counter, results: list[Result]) -> str:
     return "\n".join(lines)
 
 
+_INITIAL_PARENT = os.getppid()
+
+
+def _start_parent_watchdog() -> None:
+    """Die if the spawning step shell disappears (runner cancellation).
+
+    GitHub's concurrency ``cancel-in-progress`` kills the Runner.Worker but the
+    step's python child can survive, reparented to PID 1, and keep hammering
+    hosts for hours while the next run starts. Poll getppid() and exit fast.
+    ``os._exit`` avoids flushing half-written cache state mid-thread.
+    """
+
+    def _watch():
+        while True:
+            time.sleep(5)
+            if os.getppid() != _INITIAL_PARENT:
+                os._exit(1)
+
+    threading.Thread(target=_watch, daemon=True).start()
+
+
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(description="Repo-agnostic link-liveness verifier.")
     ap.add_argument("config", help="verify-sources config (JSON or YAML)")
@@ -525,7 +546,12 @@ def main(argv: list[str] | None = None) -> int:
                     help="abort on first BROKEN link (default)")
     ap.add_argument("--no-fail-early", dest="fail_early", action="store_false")
     ap.add_argument("--report", default=None, help="override report output path")
+    ap.add_argument("--watch-parent", action="store_true",
+                    help="exit promptly if the parent process dies (self-hosted runner cancellation guard)")
     args = ap.parse_args(argv)
+
+    if args.watch_parent:
+        _start_parent_watchdog()
 
     config = load_config(args.config)
     config.setdefault("settings", {})

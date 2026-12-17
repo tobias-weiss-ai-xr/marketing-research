@@ -77,7 +77,7 @@ jobs:
 
       - name: Final gate (fail on definitively-dead links)
         if: always() && steps.verify.outcome != 'skipped'
-        run: python scripts/verify_sources.py verify-sources.yaml --fail --no-fail-early --report verify-sources-report-final.json
+        run: python scripts/verify_sources.py --watch-parent verify-sources.yaml --fail --no-fail-early --report verify-sources-report-final.json
 
       - name: Upload report
         if: always()
