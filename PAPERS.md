@@ -1,6 +1,6 @@
 # 📚 Paper list
 
-30098 papers · generated from `papers.yaml` — do not edit by hand.
+30092 papers · generated from `papers.yaml` — do not edit by hand.
 
 
 - [📚 AI & Marketing](#ai-&-marketing)
@@ -2393,7 +2393,6 @@
 - [2025] **Artificial Intelligence in Marketing and Its Pitfalls as a Barrier for Sustainable Growth: A Systematic Literature Review** *Apple Academic Press eBooks* [[paper](https://doi.org/10.1201/9781003638100-8)]
 - [2025] **Application of Artificial Intelligence and Data-Driven Smart Marketing in the Industrialization of Intangible Cultural Heritage Cuisine: A Case Study of Chaoshan Cuisine** *Guangdong-Hong Kong-Macao Greater Bay Area International Conference on Digital Economy and Artificial Intelligence (DEAI)* [[paper](https://doi.org/10.1145/3745238.3745413)]
 - [2025] **Generative Artificial Intelligence in Real-World Applications: A Survey of Architectures, Use Cases, and Implementation Challenges** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.19652204)]
-- [2025] **UNCERTAINTY AVOIDANCE AND DIGITAL DIVIDE AMONG SALES AGENTS OF INTERNATIONAL INSURANCE FIRMS IN HANOI** *Hoa Binh University Journal of Science and Technology* [[paper](https://vjol-admin.dainv.online/hoabinh/article/view/109584)]
 - [2025] **AI Realtor: Towards Grounded Persuasive Language Generation for Automated Copywriting** [[paper](https://arxiv.org/abs/2502.16810)]
 - [2025] **AI-Driven Analysis of Drug Marketing Efficiency: Unveiling FDA Approval to Market Release Dynamics** *The AAPS Journal* [[paper](https://doi.org/10.1208/s12248-025-01039-4)]
 - [2025] **Artiffical intelligence elements as antecendents of social media consumer engagement and purchase intention** *International Communication of Chinese Culture* [[paper](https://doi.org/10.1007/s40636-025-00324-3)]
@@ -6388,7 +6387,6 @@
 - [2026] **STRATEGI PEMASARAN DIGITAL USAHA JASA TOP-UP E-WALLET DAN TARIK TUNAI DI ERA DIGITAL: STUDI KASUS GRACE PAY** *Pendas Jurnal Ilmiah Pendidikan Dasar* [[paper](https://journal.unpas.ac.id/index.php/pendas/article/view/74519)]
 - [2026] **Peningkatan Nilai Jual Produk Melalui Inovasi Kemasan dan Strategi Visual Branding Bagi Warga Belajar PKBM Nadya Kabupaten Bulukumba** *PATIKALA Jurnal Pengabdian Kepada Masyarakat* [[paper](https://doi.org/10.51574/patikala.v6i2.6137)]
 - [2026] **INTEGRATING SIMULATIONS AND EXPERIENTIAL LEARNING IN DIGITAL BUSINESS EDUCATION** *ICERI proceedings* [[paper](https://doi.org/10.21125/iceri.2026.0148)]
-- [2026] **UKRAINE`S ADVERTISING MARKET AMIDST TRANSFORMATION: CURRENT STATE AND DEVELOPMENT TRENDS** *Economic scope* [[paper](https://doi.org/10.30838/ep.218.388-395)]
 - [2026] **A Study on Consumer Behaviour and Purchase Intentions in E-Commerce Platforms** [[paper](https://doi.org/10.48047/ijss.5.9.2026.1)]
 - [2026] **Achievement Orientation, Personalized Experience, and Social Interaction as Drivers of Purchase Intention: The Mediating Roles of Personal Fulfillment and Social Connectedness in Digital Commerce** *International Journal of Current Science Research and Review* [[paper](https://doi.org/10.47191/ijcsrr/v9-i10-08)]
 - [2026] **AdKnob: Ad Intensity Control and Labeling for LLM-Native Advertising** [[paper](https://arxiv.org/abs/2611.00822)]
@@ -10086,7 +10084,6 @@
 - [2025] **Investigating Factors Affecting Gamification in Digital Marketing at Tehran Technical Complex** *Tiknuluzhī dar kār/āfarīnī va mudīriyyat-i istrātizhīk.* [[paper](https://doi.org/10.61838/kman.jtesm.4.1.6)]
 - [2025] **Strategi Digital Marketing Dalam Pengembangan Akun Kreator PT. Uplus Technology Indonesia** *Journal of Communication Business and Social Science (JCOBS)* [[paper](https://doi.org/10.25124/jcobs.v2i2.8737)]
 - [2025] **Success factors for small creative businesses in Finland : the role of digital marketing and immigrant entrepreneurship** *Theseus (Ammattikorkeakoulujen)* [[paper](https://www.theseus.fi/handle/10024/904938)]
-- [2025] **Digital Advertising Impact On Sales Performance Of Gen Z In Indonesia E-Commerce** *International Journal Of Science Technology & Management* [[paper](https://doi.org/10.46729/ijstm.v6i5.1364)]
 
 ##### 2024
 
@@ -10665,7 +10662,6 @@
 - [2026] **O monstro solto nas redes: a ressignificância orgânica do posicionamento da Monster Energy através da cocriação de valor e da marca de código aberto no UGC** *Univates Digital Library (Univates)* [[paper](https://hdl.handle.net/10737/5741)]
 - [2026] **Social Media and Digital Platforms for Health Promotion: A Narrative Review of Outcomes and Implementation Challenges** *Jurnal Ilmu Kesehatan Masyarakat* [[paper](https://doi.org/10.26553/jikm.2026.17.3.284-300)]
 - [2026] **Employee Engagement and Organizational Citizenship Behavior Among Village Officials: The Mediating Role of Organizational Commitment** *Jurnal Psikologi Wijaya Putra (Psikowipa)* [[paper](https://doi.org/10.38156/psikowipa.v7i2.547)]
-- [2026] **CONSUMER LOYALTY IN THE AGE OF ARTIFICIAL INTELLIGENCE (AI) AND SOCIAL COMMERCE: THE ROLE OF PERSONALIZATION, TRUST AND CUSTOMER EXPERIENCE** *Alvan Journal of Social Sciences* [[paper](https://doi.org/10.67638/ajss.2026.v3.i3.023)]
 - [2026] **The Influence of Content Marketing and User Generated Content on the Decision to Choose a College with Brand Image Mediation** *International Journal of Science and Society* [[paper](https://doi.org/10.54783/ijsoc.v8i4.1851)]
 - [2026] **Relationship Between User Generated Content (UGC), Brand Credibility and Purchase Intention Among Colombian Digital Consumers** *Repositorio Comunidad Politecnico Grancolombiano* [[paper](https://hdl.handle.net/10823/10969)]
 - [2026] **A COMPARATIVE STUDY OF DIGITAL MARKETING CHANNELS AND THEIR INFLUENCE ON CONSUMER BUYING BEHAVIOUR** *INTERANTIONAL JOURNAL OF SCIENTIFIC RESEARCH IN ENGINEERING AND MANAGEMENT* [[paper](https://doi.org/10.55041/ijsrem68082)]
@@ -13425,7 +13421,6 @@
 - [2026] **UTILIZING SOCIAL MEDIA PLATFORM AS A MARKETING STRATEGY TO ENHANCE PATRONAGE IN DIGITAL LIBRARIES IN TERTIARY INSTITUTIONS** *International Journal of Educational Research and Library Science* [[paper](https://doi.org/10.70382/tijerls.v13i8.100)]
 - [2026] **When Doctors Become Influencers: How Social Media Presence Disarms Persuasion Knowledge and Shapes Consumer Behaviors** *Journal of Consumer Affairs* [[paper](https://doi.org/10.1111/joca.70078)]
 - [2026] **AI-Powered Personalization and Consumer Purchase Intention in Social Commerce: The Mediating Roles of TAM Constructs and Trust** *International Conference on Cyber and IT Service Management (CITSM)* [[paper](https://doi.org/10.1109/citsm71915.2026.11769287)]
-- [2026] **PENGARUH USER GENERATED CONTENT TERHADAP PURCHASE INTENTION MELALUI BRAND IMAGE BEDAK TABUR MARCKS KOTA DEPOK** *JURNAL LENTERA BISNIS* [[paper](https://doi.org/10.34127/jrlab.v15i3.2474)]
 - [2026] **A Bibliometric Analysis of Impulsive Buying Research in Business and Management: Trends, Collaboration, and Future Research Directions (2020–2026)** *Jurnal Ilmiah Multidisiplin Indonesia (JIM-ID)* [[paper](https://ejournal.seaninstitute.or.id/index.php/esaprom/article/view/8995)]
 - [2026] **A STUDY ON THE IMPACT OF SOCIAL MEDIA MARKETING ON CONSUMER BUYING BEHAVIOUR** *Iterative International Publishers eBooks* [[paper](https://doi.org/10.58532/nbennurv6b3318c15)]
 - [2026] **A Study on The Influence of Social Media Marketing on Consumer Purchase Decisions in Virar City.** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.22732671)]
@@ -13669,7 +13664,6 @@
 - [2025] **Techniques and Tools for Information Extraction: Application to Social Media** *IntechOpen eBooks* [[paper](https://doi.org/10.5772/intechopen.1012726)]
 - [2025] **"Reverse Recommendation" Phenomenon on Social Media of Generation Z** *Interdisciplinary Humanities and Communication Studies* [[paper](https://doi.org/10.61173/j90r6x52)]
 - [2025] **The Art of Small Business Social Media: A Blueprint for Marketing Success** *Journal of Enterprising Communities People and Places in the Global Economy* [[paper](https://doi.org/10.1108/jec-10-2025-278)]
-- [2025] **USER-GENERATED CONTENT AS A TOOL FOR BUILDING BRAND TRUST** *Economic scope* [[paper](https://doi.org/10.30838/ep.205.49-56)]
 - [2025] **Impact of social media influencer marketing on customer purchase intention in the fashion industry: a systematic literature review** *Frontiers in Communication* [[paper](https://doi.org/10.3389/fcomm.2025.1676901)]
 - [2025] **Social Media Marketing Strategy in the Tourism Industry: A Systematic Literature Review** *Tourism Planning & Development* [[paper](https://doi.org/10.1080/21568316.2025.2549069)]
 - [2025] **Shopee as a Marketing Media: User Generated Content, Brand Trust, and Perceived Usefulness on Azarine Skincare Purchasing Decision** *International Journal of Business Economics and Social Development* [[paper](https://doi.org/10.46336/ijbesd.v6i4.994)]
