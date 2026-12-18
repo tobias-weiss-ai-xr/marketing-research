@@ -3,26 +3,26 @@
   {
    "id": "ai-marketing",
    "name": "AI & Marketing",
-   "count": 6005,
+   "count": 6012,
    "trajectory": {
     "2017": 1,
     "2020": 1,
     "2021": 1,
     "2023": 123,
     "2024": 847,
-    "2025": 1330,
-    "2026": 3702
+    "2025": 1333,
+    "2026": 3706
    },
    "momentum": {
     "id": "ai-marketing",
     "name": "Ai Marketing",
-    "total": 6005,
-    "recent": 3866,
-    "prior": 1270,
-    "growth_pct": 204.4,
+    "total": 6012,
+    "recent": 3870,
+    "prior": 1273,
+    "growth_pct": 204.0,
     "recent_share": 0.644,
-    "papers_per_month": 322.2,
-    "score": 268.8
+    "papers_per_month": 322.5,
+    "score": 268.4
    }
   },
   {
@@ -136,23 +136,23 @@
   {
    "id": "content-marketing",
    "name": "Content & Storytelling",
-   "count": 1230,
+   "count": 1235,
    "trajectory": {
     "2023": 15,
     "2024": 181,
-    "2025": 433,
-    "2026": 601
+    "2025": 434,
+    "2026": 605
    },
    "momentum": {
     "id": "content-marketing",
     "name": "Content Marketing",
-    "total": 1230,
-    "recent": 654,
+    "total": 1235,
+    "recent": 659,
     "prior": 404,
-    "growth_pct": 61.9,
-    "recent_share": 0.532,
-    "papers_per_month": 54.5,
-    "score": 115.1
+    "growth_pct": 63.1,
+    "recent_share": 0.534,
+    "papers_per_month": 54.9,
+    "score": 116.5
    }
   },
   {
@@ -182,23 +182,23 @@
   {
    "id": "digital-marketing",
    "name": "Digital & Performance Marketing",
-   "count": 4154,
+   "count": 4157,
    "trajectory": {
     "2023": 118,
     "2024": 734,
-    "2025": 1001,
-    "2026": 2301
+    "2025": 1002,
+    "2026": 2303
    },
    "momentum": {
     "id": "digital-marketing",
     "name": "Digital Marketing",
-    "total": 4154,
-    "recent": 2407,
-    "prior": 999,
+    "total": 4157,
+    "recent": 2409,
+    "prior": 1000,
     "growth_pct": 140.9,
-    "recent_share": 0.579,
-    "papers_per_month": 200.6,
-    "score": 198.8
+    "recent_share": 0.58,
+    "papers_per_month": 200.8,
+    "score": 198.9
    }
   },
   {
@@ -228,7 +228,7 @@
   {
    "id": "social-media",
    "name": "Social Media & Creator Marketing",
-   "count": 4455,
+   "count": 4469,
    "trajectory": {
     "2012": 1,
     "2016": 1,
@@ -237,20 +237,20 @@
     "2021": 2,
     "2022": 1,
     "2023": 135,
-    "2024": 855,
-    "2025": 987,
-    "2026": 2471
+    "2024": 856,
+    "2025": 988,
+    "2026": 2483
    },
    "momentum": {
     "id": "social-media",
     "name": "Social Media",
-    "total": 4455,
-    "recent": 2569,
-    "prior": 972,
-    "growth_pct": 164.3,
-    "recent_share": 0.577,
-    "papers_per_month": 214.1,
-    "score": 222.0
+    "total": 4469,
+    "recent": 2581,
+    "prior": 973,
+    "growth_pct": 165.3,
+    "recent_share": 0.578,
+    "papers_per_month": 215.1,
+    "score": 223.1
    }
   },
   {
@@ -285,27 +285,27 @@
   {
    "id": "empirical",
    "name": "Empirical Studies",
-   "count": 12085
+   "count": 12106
   },
   {
    "id": "framework",
    "name": "Frameworks & Models",
-   "count": 5257
+   "count": 5258
   },
   {
    "id": "measurement",
    "name": "Measurement & Methods",
-   "count": 2411
+   "count": 2412
   },
   {
    "id": "review",
    "name": "Reviews & Surveys",
-   "count": 5233
+   "count": 5237
   },
   {
    "id": "theory",
    "name": "Theory & Conceptual",
-   "count": 2053
+   "count": 2055
   }
  ],
  "timeline": [
@@ -15247,6 +15247,11 @@
   [
    "2024-06",
    "social-media",
+   "empirical"
+  ],
+  [
+   "2024-06",
+   "social-media",
    "framework"
   ],
   [
@@ -27363,6 +27368,11 @@
    "2025-01",
    "ai-marketing",
    "case-study"
+  ],
+  [
+   "2025-01",
+   "ai-marketing",
+   "empirical"
   ],
   [
    "2025-01",
@@ -32453,6 +32463,11 @@
    "2025-01",
    "digital-marketing",
    "review"
+  ],
+  [
+   "2025-01",
+   "digital-marketing",
+   "theory"
   ],
   [
    "2025-01",
@@ -36063,6 +36078,11 @@
    "2025-03",
    "ai-marketing",
    "case-study"
+  ],
+  [
+   "2025-03",
+   "ai-marketing",
+   "empirical"
   ],
   [
    "2025-03",
@@ -53843,6 +53863,11 @@
    "2025-10",
    "social-media",
    "measurement"
+  ],
+  [
+   "2025-10",
+   "social-media",
+   "review"
   ],
   [
    "2025-10",
@@ -54508,6 +54533,11 @@
    "2025-11",
    "ai-marketing",
    "framework"
+  ],
+  [
+   "2025-11",
+   "ai-marketing",
+   "measurement"
   ],
   [
    "2025-11",
@@ -58383,6 +58413,11 @@
    "2025-12",
    "content-marketing",
    "case-study"
+  ],
+  [
+   "2025-12",
+   "content-marketing",
+   "empirical"
   ],
   [
    "2025-12",
@@ -60428,6 +60463,16 @@
    "2026-01",
    "ai-marketing",
    "case-study"
+  ],
+  [
+   "2026-01",
+   "ai-marketing",
+   "empirical"
+  ],
+  [
+   "2026-01",
+   "ai-marketing",
+   "empirical"
   ],
   [
    "2026-01",
@@ -64352,6 +64397,11 @@
   [
    "2026-01",
    "content-marketing",
+   "empirical"
+  ],
+  [
+   "2026-01",
+   "content-marketing",
    "framework"
   ],
   [
@@ -65453,6 +65503,11 @@
    "2026-01",
    "digital-marketing",
    "case-study"
+  ],
+  [
+   "2026-01",
+   "digital-marketing",
+   "empirical"
   ],
   [
    "2026-01",
@@ -67273,6 +67328,11 @@
    "2026-01",
    "social-media",
    "measurement"
+  ],
+  [
+   "2026-01",
+   "social-media",
+   "review"
   ],
   [
    "2026-01",
@@ -84333,6 +84393,11 @@
    "2026-06",
    "content-marketing",
    "case-study"
+  ],
+  [
+   "2026-06",
+   "content-marketing",
+   "empirical"
   ],
   [
    "2026-06",
@@ -117753,6 +117818,11 @@
    "2026-09",
    "social-media",
    "measurement"
+  ],
+  [
+   "2026-09",
+   "social-media",
+   "review"
   ],
   [
    "2026-09",
@@ -130263,6 +130333,11 @@
    "2026-10",
    "social-media",
    "case-study"
+  ],
+  [
+   "2026-10",
+   "social-media",
+   "empirical"
   ],
   [
    "2026-10",
@@ -141463,6 +141538,11 @@
    "2026-11",
    "digital-marketing",
    "case-study"
+  ],
+  [
+   "2026-11",
+   "digital-marketing",
+   "empirical"
   ],
   [
    "2026-11",
@@ -142998,6 +143078,16 @@
    "2026-11",
    "social-media",
    "case-study"
+  ],
+  [
+   "2026-11",
+   "social-media",
+   "empirical"
+  ],
+  [
+   "2026-11",
+   "social-media",
+   "empirical"
   ],
   [
    "2026-11",
@@ -143647,6 +143737,11 @@
   [
    "2026-11",
    "social-media",
+   "empirical"
+  ],
+  [
+   "2026-11",
+   "social-media",
    "framework"
   ],
   [
@@ -145873,6 +145968,11 @@
    "2026-12",
    "ai-marketing",
    "case-study"
+  ],
+  [
+   "2026-12",
+   "ai-marketing",
+   "empirical"
   ],
   [
    "2026-12",
@@ -146613,6 +146713,11 @@
    "2026-12",
    "ai-marketing",
    "review"
+  ],
+  [
+   "2026-12",
+   "ai-marketing",
+   "theory"
   ],
   [
    "2026-12",
@@ -148178,6 +148283,16 @@
    "2026-12",
    "content-marketing",
    "case-study"
+  ],
+  [
+   "2026-12",
+   "content-marketing",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "content-marketing",
+   "empirical"
   ],
   [
    "2026-12",
@@ -149288,6 +149403,26 @@
    "2026-12",
    "social-media",
    "case-study"
+  ],
+  [
+   "2026-12",
+   "social-media",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "social-media",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "social-media",
+   "empirical"
+  ],
+  [
+   "2026-12",
+   "social-media",
+   "empirical"
   ],
   [
    "2026-12",
@@ -149777,6 +149912,11 @@
   [
    "2026-12",
    "social-media",
+   "framework"
+  ],
+  [
+   "2026-12",
+   "social-media",
    "measurement"
   ],
   [
@@ -149813,6 +149953,11 @@
    "2026-12",
    "social-media",
    "measurement"
+  ],
+  [
+   "2026-12",
+   "social-media",
+   "review"
   ],
   [
    "2026-12",
@@ -150658,7 +150803,7 @@
  "venues": [
   {
    "name": "Zenodo (CERN European Organization for Nuclear Research)",
-   "papers": 2209
+   "papers": 2214
   },
   {
    "name": "SSRN Electronic Journal",
@@ -150678,7 +150823,7 @@
   },
   {
    "name": "Advances in Economics Management and Political Sciences",
-   "papers": 200
+   "papers": 201
   },
   {
    "name": "Int. Journal For Multidisciplinary Research",
@@ -150726,7 +150871,7 @@
   },
   {
    "name": "Research Square",
-   "papers": 99
+   "papers": 100
   },
   {
    "name": "Advances in economics, business and management research/Advances in Economics, Business and Management Research",
@@ -150747,8 +150892,8 @@
   },
   {
    "keyword": "evaluation",
-   "recent": 1625,
-   "total": 1999,
+   "recent": 1628,
+   "total": 2002,
    "burst_score": 1.3,
    "recent_share": 0.0865
   },
@@ -150761,17 +150906,17 @@
   },
   {
    "keyword": "framework",
-   "recent": 5555,
-   "total": 7050,
+   "recent": 5556,
+   "total": 7052,
    "burst_score": 1.26,
-   "recent_share": 0.2956
+   "recent_share": 0.2953
   },
   {
    "keyword": "human",
-   "recent": 1960,
-   "total": 2622,
+   "recent": 1961,
+   "total": 2624,
    "burst_score": 1.2,
-   "recent_share": 0.1043
+   "recent_share": 0.1042
   },
   {
    "keyword": "dataset",
@@ -150782,22 +150927,22 @@
   },
   {
    "keyword": "model",
-   "recent": 6849,
-   "total": 9239,
+   "recent": 6856,
+   "total": 9250,
    "burst_score": 1.19,
    "recent_share": 0.3644
   },
   {
    "keyword": "system",
    "recent": 5576,
-   "total": 7588,
+   "total": 7589,
    "burst_score": 1.18,
-   "recent_share": 0.2967
+   "recent_share": 0.2963
   },
   {
    "keyword": "survey",
-   "recent": 2810,
-   "total": 3808,
+   "recent": 2813,
+   "total": 3813,
    "burst_score": 1.18,
    "recent_share": 0.1495
   },
@@ -150810,8 +150955,8 @@
   },
   {
    "keyword": "review",
-   "recent": 4785,
-   "total": 7051,
+   "recent": 4790,
+   "total": 7058,
    "burst_score": 1.09,
    "recent_share": 0.2546
   },
@@ -150824,24 +150969,24 @@
   },
   {
    "keyword": "novel",
-   "recent": 674,
-   "total": 1005,
+   "recent": 675,
+   "total": 1007,
    "burst_score": 1.07,
    "recent_share": 0.0359
   },
   {
    "keyword": "analysis",
-   "recent": 6303,
-   "total": 9579,
+   "recent": 6309,
+   "total": 9589,
    "burst_score": 1.05,
-   "recent_share": 0.3354
+   "recent_share": 0.3353
   },
   {
    "keyword": "method",
-   "recent": 5106,
-   "total": 7810,
+   "recent": 5110,
+   "total": 7816,
    "burst_score": 1.05,
-   "recent_share": 0.2717
+   "recent_share": 0.2716
   }
  ]
 }

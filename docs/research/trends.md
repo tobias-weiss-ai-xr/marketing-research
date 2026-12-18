@@ -1,7 +1,7 @@
 # Trends (12-Month View)
 
-**Generated:** 2026-12-17  
-**Window:** since 2025-12 — 18794 of 30069 papers
+**Generated:** 2026-12-18  
+**Window:** since 2025-12 — 18817 of 30098 papers
 
 ## 🔥 Keyword Bursts
 
@@ -11,9 +11,9 @@
 | deep rl | 1 | 1 | 1.6× |
 | agentic | 314 | 336 | 1.5× |
 | stochastic | 64 | 70 | 1.5× |
-| causal | 709 | 822 | 1.4× |
+| causal | 711 | 824 | 1.4× |
 | benchmark | 491 | 560 | 1.4× |
-| uncertainty | 425 | 484 | 1.4× |
+| uncertainty | 426 | 486 | 1.4× |
 | transfer | 317 | 375 | 1.4× |
 | memory | 224 | 264 | 1.4× |
 | retrieval | 156 | 178 | 1.4× |
@@ -21,7 +21,7 @@
 | multi-agent | 132 | 150 | 1.4× |
 | simulator | 36 | 42 | 1.4× |
 | self-supervised | 6 | 7 | 1.4× |
-| agent | 1307 | 1561 | 1.3× |
+| agent | 1308 | 1564 | 1.3× |
 
 ## 📈 Fastest-Growing Cells
 
@@ -35,8 +35,8 @@
 | `brand/review` | 330 | 466 | 71% |
 | `analytics/empirical` | 173 | 242 | 71% |
 | `consumer-behavior/review` | 353 | 501 | 70% |
-| `ai-marketing/empirical` | 1978 | 2864 | 69% |
-| `ai-marketing/measurement` | 412 | 600 | 69% |
+| `ai-marketing/empirical` | 1981 | 2869 | 69% |
+| `ai-marketing/measurement` | 412 | 601 | 69% |
 | `cx-retail/empirical` | 569 | 836 | 68% |
 | `brand/empirical` | 847 | 1262 | 67% |
 | `cx-retail/review` | 273 | 409 | 67% |

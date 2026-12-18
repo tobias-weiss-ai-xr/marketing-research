@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "total_papers": 30069,
-    "generated_date": "2026-12-17",
+    "total_papers": 30098,
+    "generated_date": "2026-12-18",
     "last_paper_date": "2026-12",
     "first_paper_date": "1987-01",
     "taxonomy": {
@@ -15,29 +15,29 @@
     "analysis_window": {
       "last_12m_start": "2025-12"
     },
-    "recent_12m": 18794,
-    "prior_12m": 6438
+    "recent_12m": 18817,
+    "prior_12m": 6443
   },
   "by_category": {
-    "ai-marketing": 6005,
+    "ai-marketing": 6012,
     "analytics": 993,
     "b2b": 453,
     "brand": 3092,
     "consumer-behavior": 3117,
-    "content-marketing": 1230,
+    "content-marketing": 1235,
     "cx-retail": 2442,
-    "digital-marketing": 4154,
+    "digital-marketing": 4157,
     "privacy-data": 717,
-    "social-media": 4455,
+    "social-media": 4469,
     "survey": 3411
   },
   "by_subcategory": {
     "case-study": 3030,
-    "empirical": 12085,
-    "framework": 5257,
-    "measurement": 2411,
-    "review": 5233,
-    "theory": 2053
+    "empirical": 12106,
+    "framework": 5258,
+    "measurement": 2412,
+    "review": 5237,
+    "theory": 2055
   },
   "by_year": {
     "1987": 1,
@@ -59,28 +59,28 @@
     "2021": 6,
     "2022": 2,
     "2023": 606,
-    "2024": 4731,
-    "2025": 6626,
-    "2026": 18065
+    "2024": 4732,
+    "2025": 6632,
+    "2026": 18087
   },
   "by_cell": {
-    "ai-marketing/empirical": 2864,
-    "social-media/empirical": 1876,
-    "digital-marketing/empirical": 1595,
+    "ai-marketing/empirical": 2869,
+    "social-media/empirical": 1885,
+    "digital-marketing/empirical": 1597,
     "consumer-behavior/empirical": 1367,
     "brand/empirical": 1262,
     "survey/empirical": 1245,
     "survey/review": 1118,
     "ai-marketing/framework": 994,
-    "social-media/review": 850,
+    "social-media/review": 854,
     "cx-retail/empirical": 836,
-    "social-media/framework": 789,
+    "social-media/framework": 790,
     "ai-marketing/review": 767,
     "digital-marketing/case-study": 720,
     "digital-marketing/review": 645,
     "brand/framework": 624,
     "survey/framework": 619,
-    "ai-marketing/measurement": 600,
+    "ai-marketing/measurement": 601,
     "digital-marketing/framework": 594,
     "cx-retail/framework": 583,
     "consumer-behavior/framework": 502,
@@ -90,11 +90,11 @@
     "brand/case-study": 446,
     "cx-retail/review": 409,
     "analytics/measurement": 395,
-    "content-marketing/empirical": 383,
+    "content-marketing/empirical": 388,
     "social-media/theory": 366,
-    "digital-marketing/theory": 333,
+    "digital-marketing/theory": 334,
     "consumer-behavior/case-study": 313,
-    "ai-marketing/theory": 304,
+    "ai-marketing/theory": 305,
     "social-media/case-study": 290,
     "social-media/measurement": 284,
     "digital-marketing/measurement": 267,
@@ -138,7 +138,7 @@
     },
     {
       "keyword": "evaluation",
-      "papers": 1625
+      "papers": 1628
     },
     {
       "keyword": "autonomous",
@@ -146,11 +146,11 @@
     },
     {
       "keyword": "framework",
-      "papers": 5555
+      "papers": 5556
     },
     {
       "keyword": "human",
-      "papers": 1960
+      "papers": 1961
     },
     {
       "keyword": "dataset",
@@ -158,7 +158,7 @@
     },
     {
       "keyword": "model",
-      "papers": 6849
+      "papers": 6856
     },
     {
       "keyword": "system",
@@ -166,7 +166,7 @@
     },
     {
       "keyword": "survey",
-      "papers": 2810
+      "papers": 2813
     },
     {
       "keyword": "scalable",
@@ -210,13 +210,13 @@
     {
       "id": "ai-marketing",
       "name": "Ai Marketing",
-      "total": 6005,
-      "recent": 3866,
-      "prior": 1270,
-      "growth_pct": 204.4,
+      "total": 6012,
+      "recent": 3870,
+      "prior": 1273,
+      "growth_pct": 204.0,
       "recent_share": 0.644,
-      "papers_per_month": 322.2,
-      "score": 268.8
+      "papers_per_month": 322.5,
+      "score": 268.4
     },
     {
       "id": "cx-retail",
@@ -232,24 +232,24 @@
     {
       "id": "social-media",
       "name": "Social Media",
-      "total": 4455,
-      "recent": 2569,
-      "prior": 972,
-      "growth_pct": 164.3,
-      "recent_share": 0.577,
-      "papers_per_month": 214.1,
-      "score": 222.0
+      "total": 4469,
+      "recent": 2581,
+      "prior": 973,
+      "growth_pct": 165.3,
+      "recent_share": 0.578,
+      "papers_per_month": 215.1,
+      "score": 223.1
     },
     {
       "id": "digital-marketing",
       "name": "Digital Marketing",
-      "total": 4154,
-      "recent": 2407,
-      "prior": 999,
+      "total": 4157,
+      "recent": 2409,
+      "prior": 1000,
       "growth_pct": 140.9,
-      "recent_share": 0.579,
-      "papers_per_month": 200.6,
-      "score": 198.8
+      "recent_share": 0.58,
+      "papers_per_month": 200.8,
+      "score": 198.9
     },
     {
       "id": "b2b",
@@ -287,13 +287,13 @@
     {
       "id": "content-marketing",
       "name": "Content Marketing",
-      "total": 1230,
-      "recent": 654,
+      "total": 1235,
+      "recent": 659,
       "prior": 404,
-      "growth_pct": 61.9,
-      "recent_share": 0.532,
-      "papers_per_month": 54.5,
-      "score": 115.1
+      "growth_pct": 63.1,
+      "recent_share": 0.534,
+      "papers_per_month": 54.9,
+      "score": 116.5
     }
   ],
   "category_trajectory": {
@@ -303,8 +303,8 @@
       "2021": 1,
       "2023": 123,
       "2024": 847,
-      "2025": 1330,
-      "2026": 3702
+      "2025": 1333,
+      "2026": 3706
     },
     "analytics": {
       "1987": 1,
@@ -353,8 +353,8 @@
     "content-marketing": {
       "2023": 15,
       "2024": 181,
-      "2025": 433,
-      "2026": 601
+      "2025": 434,
+      "2026": 605
     },
     "cx-retail": {
       "2020": 2,
@@ -367,8 +367,8 @@
     "digital-marketing": {
       "2023": 118,
       "2024": 734,
-      "2025": 1001,
-      "2026": 2301
+      "2025": 1002,
+      "2026": 2303
     },
     "privacy-data": {
       "2016": 1,
@@ -386,9 +386,9 @@
       "2021": 2,
       "2022": 1,
       "2023": 135,
-      "2024": 855,
-      "2025": 987,
-      "2026": 2471
+      "2024": 856,
+      "2025": 988,
+      "2026": 2483
     },
     "survey": {
       "2023": 33,
@@ -407,8 +407,8 @@
     },
     {
       "keyword": "evaluation",
-      "recent": 1625,
-      "total": 1999,
+      "recent": 1628,
+      "total": 2002,
       "burst_score": 1.3,
       "recent_share": 0.0865
     },
@@ -421,17 +421,17 @@
     },
     {
       "keyword": "framework",
-      "recent": 5555,
-      "total": 7050,
+      "recent": 5556,
+      "total": 7052,
       "burst_score": 1.26,
-      "recent_share": 0.2956
+      "recent_share": 0.2953
     },
     {
       "keyword": "human",
-      "recent": 1960,
-      "total": 2622,
+      "recent": 1961,
+      "total": 2624,
       "burst_score": 1.2,
-      "recent_share": 0.1043
+      "recent_share": 0.1042
     },
     {
       "keyword": "dataset",
@@ -442,22 +442,22 @@
     },
     {
       "keyword": "model",
-      "recent": 6849,
-      "total": 9239,
+      "recent": 6856,
+      "total": 9250,
       "burst_score": 1.19,
       "recent_share": 0.3644
     },
     {
       "keyword": "system",
       "recent": 5576,
-      "total": 7588,
+      "total": 7589,
       "burst_score": 1.18,
-      "recent_share": 0.2967
+      "recent_share": 0.2963
     },
     {
       "keyword": "survey",
-      "recent": 2810,
-      "total": 3808,
+      "recent": 2813,
+      "total": 3813,
       "burst_score": 1.18,
       "recent_share": 0.1495
     },
@@ -470,8 +470,8 @@
     },
     {
       "keyword": "review",
-      "recent": 4785,
-      "total": 7051,
+      "recent": 4790,
+      "total": 7058,
       "burst_score": 1.09,
       "recent_share": 0.2546
     },
@@ -484,35 +484,35 @@
     },
     {
       "keyword": "novel",
-      "recent": 674,
-      "total": 1005,
+      "recent": 675,
+      "total": 1007,
       "burst_score": 1.07,
       "recent_share": 0.0359
     },
     {
       "keyword": "analysis",
-      "recent": 6303,
-      "total": 9579,
+      "recent": 6309,
+      "total": 9589,
       "burst_score": 1.05,
-      "recent_share": 0.3354
+      "recent_share": 0.3353
     },
     {
       "keyword": "method",
-      "recent": 5106,
-      "total": 7810,
+      "recent": 5110,
+      "total": 7816,
       "burst_score": 1.05,
-      "recent_share": 0.2717
+      "recent_share": 0.2716
     }
   ],
   "source_breakdown": {
     "arxiv": 1520,
-    "doi": 24450,
-    "other": 4099
+    "doi": 24469,
+    "other": 4109
   },
   "venues": [
     {
       "name": "Zenodo (CERN European Organization for Nuclear Research)",
-      "papers": 2209
+      "papers": 2214
     },
     {
       "name": "SSRN Electronic Journal",
@@ -532,7 +532,7 @@
     },
     {
       "name": "Advances in Economics Management and Political Sciences",
-      "papers": 200
+      "papers": 201
     },
     {
       "name": "Int. Journal For Multidisciplinary Research",
@@ -580,7 +580,7 @@
     },
     {
       "name": "Research Square",
-      "papers": 99
+      "papers": 100
     },
     {
       "name": "Advances in economics, business and management research/Advances in Economics, Business and Management Research",
