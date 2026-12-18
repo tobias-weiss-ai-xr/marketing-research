@@ -784341,3 +784341,708 @@ papers:
     highlights the importance of a data-driven approach in developing sustainable
     and effective social media marketing strategies.
   venue: SISTEMASI
+- title: 'From data to insights: Generative AI in marketing'
+  date: 2025-01
+  url: https://doi.org/10.5937/eee25040n
+  category: ai-marketing
+  subcategory: empirical
+  authors:
+  - Katarina Njegić
+  - Maja Cogoljević
+  - Jovan Njegić
+  abstract: 'This paper provides the first systematic review of generative artificial
+    intelligence (Gen-AI) in marketing-insight generation, synthesizing 18 peer-reviewed
+    studies (2023-2025) across five domains: capability frameworks, consumer perception,
+    organizational adoption, creative practice, and ethics/governance. GEN-AI creates
+    marketing value through accelerated research workflows and enhanced creative output,
+    but only under specific conditions: rich data input, human oversight, and ethical
+    safeguards. Consumer studies show people cannot reliably detect AI-generated content
+    yet respond negatively to AI disclosure without human control cues. Organizational
+    evidence demonstrates GEN-AI increases profitability (β = .17, p < .01), customer
+    satisfaction (β = .21, p < .01), and acquisition (β = .26, p < .01), contingent
+    on supportive culture and change management. Creative applications achieve parity
+    on routine tasks but struggle with sophisticated humour and brand-tone alignment.
+    Ethical analysis reveals governance gaps where manipulation risks and privacy
+    concerns outpace regulatory responses. The review contributes by integrating findings
+    into a capability-governance continuum, extending adoption theories, and providing
+    practitioner guidelines: invest in high-input, high-control use cases; maintain
+    human stewardship visibility; institutionalize ethics-by-design. We outline future
+    research priorities including longitudinal consumer studies, cross-cultural validation,
+    and field tests of ethical safeguards.'
+  venue: ''
+- title: METHODOLOGICAL IMPLEMENTATION OF PERSONALIZED FOREIGN LANGUAGE LEARNING FOR
+    MARKETING PROFESSIONALS WITH THE USE OF ARTIFICIAL INTELLIGENCE
+  date: 2026-12
+  url: https://doi.org/10.5281/zenodo.25209549
+  category: ai-marketing
+  subcategory: theory
+  authors:
+  - Kaleriia Kovalova
+  abstract: 'The article presents the Marketing Research and Consumer Insights module
+    for personalized foreign language learning by marketing professionals using artificial
+    intelligence. It outlines the stages and mechanisms for adapting learning content
+    and communicative tasks to adult learners’ professional needs and proficiency
+    levels. The potential of AI for language support, professional communication simulation,
+    and adjustment of individual learning pathways is discussed. The module can be
+    used in professional development and independent foreign language learning. Keywords:
+    personalized learning, adult foreign language learning, marketing, artificial
+    intelligence, andragogical approach.'
+  venue: Zenodo (CERN European Organization for Nuclear Research)
+- title: AI and BtoB sales processes
+  date: 2026-01
+  url: https://shs.hal.science/halshs-05911828
+  category: ai-marketing
+  subcategory: empirical
+  authors:
+  - Ulrike Mayrhofer
+  - Lena Niederer
+  abstract: ''
+  venue: HAL
+- title: Analyzing ai adoption levels across the independent agent annuity sales cycle
+  date: 2026-01
+  url: https://repository.kpi.kharkov.ua/handle/KhPI-Press/106022
+  category: ai-marketing
+  subcategory: empirical
+  authors:
+  - O. V. Lobach
+  - Y. Budiukov
+  abstract: ''
+  venue: eNTUKhPIIR Repository (Kharkiv Polytechnic Institute)
+- title: Cost and efficiency analysis of token consumption by a hotel chain's virtual
+    sales agent
+  date: 2025-11
+  url: https://doi.org/10.5281/zenodo.25137609
+  category: ai-marketing
+  subcategory: measurement
+  authors:
+  - Carlos E. P. Gonçalves
+  abstract: 'University extension project for the Data Analysis course (Software Engineering,
+    Universidade Estácio de Sá), carried out with WAM Group, a resort and timeshare
+    group headquartered in Goiânia, Brazil. The subject is Wânia, a virtual agent
+    that works as an SDR, qualifying leads and simulating bookings, orchestrated in
+    n8n on OpenAI models (GPT-4.1 and GPT-4.1-mini). Using consumption data from October
+    7 to November 6, 2025 (OpenAI usage spreadsheets, n8n logs and the agent''s full
+    prompt), the report proposes metrics for average cost per request and for the
+    dispersion of token consumption, a t-test to compare the two models, and a 12-week
+    plan of analysis and team training. Targets: at least 30% lower average cost per
+    request and 15% lower variability, with no loss in the resolution rate of customer
+    conversations. The record contains the original report in Portuguese and an English
+    translation.'
+  venue: Zenodo (CERN European Organization for Nuclear Research)
+- title: UNCERTAINTY AVOIDANCE AND DIGITAL DIVIDE AMONG SALES AGENTS OF INTERNATIONAL
+    INSURANCE FIRMS IN HANOI
+  date: 2025-03
+  url: https://vjol-admin.dainv.online/hoabinh/article/view/109584
+  category: ai-marketing
+  subcategory: empirical
+  authors:
+  - Thái Thanh Hà
+  abstract: This research presents an exploratory investigation of sales agents of
+    international insurancefirms in Hanoi, aiming to understand the connection between
+    the Uncertainty Avoidance (UA), asdiscussed by Hofstede (2024), and the digital
+    divide identified by Jan van Dijk (2020). The surveyusing Google Form was administered
+    to 246 Vietnamese sales agents to collect data for SPSSanalysis. The AMOS path
+    diagram was then employed to test the hypotheses based on the conceptualmodel.
+    The findings indicate that Uncertainty Avoidance negatively impacts the digital
+    divide. Additionally, five other factors - Digital Usage, Digital Accessibility,
+    Digital Affordability, DigitalSupport, and Digital Literacy - also influence the
+    digital divide in various ways. Based on thesefindings, managerial implications
+    are provided to help bridge the digital divide among sales agentsin international
+    insurance firms in Vietnam. Limitations and future research are also recommendedto
+    enrich this new field of study
+  venue: Hoa Binh University Journal of Science and Technology
+- title: 'Impact of Artificial Intelligence in Marketing on Consumer Buying Behaviour:
+    An Indian Perspective'
+  date: 2026-12
+  url: https://doi.org/10.5281/zenodo.25302111
+  category: ai-marketing
+  subcategory: empirical
+  authors:
+  - Rukminee Madhukar Shinde
+  abstract: Artificial Intelligence (AI) is transforming marketing in India through
+    personalised recommendations, targeted advertisements and chatbots. This paper
+    examines how these tools influence consumer purchasing decisions, satisfaction
+    and brand loyalty. Based on secondary information from Indian reports, government
+    publications and academic studies, it finds that AI improves convenience, saves
+    time and helps businesses understand customers. However, data privacy, limited
+    digital literacy, misleading advertisements and consumer trust remain concerns.
+    Responsible and transparent use of AI is essential for building stronger consumer
+    relationships.
+  venue: Zenodo (CERN European Organization for Nuclear Research)
+- title: Formation of an enterprise's digital marketing strategy
+  date: 2026-01
+  url: https://elibrary.kubg.edu.ua/id/eprint/62150/1/D_Mykal_FEU_2026.pdf
+  category: digital-marketing
+  subcategory: empirical
+  authors:
+  - Денис Андрійович Микал
+  abstract: У першому розділі розкрито теоретико-методичні засади формування стратегії
+    цифрового маркетингу, його управлінську природу на основі моделей 5S і SOSTAC,
+    систематизовано цифрові інструменти, показники їхньої ефективності на базі збалансованої
+    системи показників та ризики реалізації стратегії в умовах воєнного стану. У другому
+    розділі проаналізовано діяльність будівельного підрядника ТОВ «ГРІН ТРЕЙДІНГ»,
+    оцінено якість корпоративного сайту (28,6 %) та ефективність цифрових інструментів
+    (46,6 %). У третьому розділі обґрунтовано стратегію побудови довіри за моделлю
+    SOSTAC із переходом до гібридної організаційної моделі, розроблено методику відбору
+    тендерів за інтегральним балом доцільності та комплекс заходів залучення й утримання
+    публічних замовників і ОСББ (прогнозований ROMI – 257–503 %). Зроблено висновок,
+    що ефективність цифрового маркетингу B2G-підприємства визначається впровадженням
+    аналітики, доказової бази досвіду та керованих процедур взаємодії із замовниками.
+  venue: Borys Grinchenko Kyiv University Institutional repository (Borys Grinchenko
+    Kyiv University)
+- title: Digital Advertising Impact On Sales Performance Of Gen Z In Indonesia E-Commerce
+  date: 2025-01
+  url: https://doi.org/10.46729/ijstm.v6i5.1364
+  category: digital-marketing
+  subcategory: theory
+  authors:
+  - Agung Wijoyo
+  abstract: This study investigates the impact of digital advertising effectiveness
+    and contextual relevance on sales performance among Generation Z consumers in
+    Indonesia’s e-commerce sector. The research aims to assess how persuasive clarity
+    and message personalization jointly influence purchasing behavior within one of
+    the fastest-growing digital economies in Southeast Asia. A quantitative survey
+    method was employed, targeting 300 Generation Z respondents (aged 18–27) in the
+    Greater Jakarta area who have experienced online advertising and subsequent purchases.
+    Data were collected through structured questionnaires and analyzed using multiple
+    regression with robustness checks to validate the findings. Measurement constructs
+    included advertising effectiveness, advertising relevance, and sales performance,
+    adapted from established marketing scales. The results show that both advertising
+    effectiveness and advertising relevance significantly and positively affect sales
+    performance, jointly explaining 66.5% of the variance in consumer purchase behavior.
+    These findings confirm that personalized, persuasive, and contextually relevant
+    digital ads are key drivers of Generation Z’s purchasing decisions. The study
+    is limited to respondents from the Greater Jakarta area, which may affect the
+    generalizability of results to other regions or age cohorts. Future research should
+    examine moderating factors such as platform type, consumer trust, and ad fatigue,
+    and extend the model to cross-country comparisons. For marketers and e-commerce
+    firms, the study highlights the need to integrate persuasive ad design with contextual
+    personalization. Effective strategies include leveraging influencer credibility,
+    employing real-time analytics, and developing content that resonates with Gen
+    Z’s lifestyle and values to maximize engagement and conversion. This research
+    contributes to marketing theory by extending the AIDA model and the Theory of
+    Planned Behavior to the context of Southeast Asian digital commerce. It provides
+    novel insights into the combined role of advertising effectiveness and relevance,
+    a dimension that remains underexplored in emerging markets, and offers actionable
+    implications for data-driven, consumer-centered advertising strategies.
+  venue: International Journal Of Science Technology & Management
+- title: 'UKRAINE`S ADVERTISING MARKET AMIDST TRANSFORMATION: CURRENT STATE AND DEVELOPMENT
+    TRENDS'
+  date: 2026-11
+  url: https://doi.org/10.30838/ep.218.388-395
+  category: digital-marketing
+  subcategory: empirical
+  authors:
+  - Iryna Horodniak
+  - Yuliia Hnativ
+  abstract: 'In today’s world, advertising is one of the most important tools for
+    business success. This is especially true for Ukraine where the advertising market
+    has changed a lot in recent years because of the war, economic problems and fast
+    digital growth. These changes make it hard to understand the market using only
+    old and general economic methods. The aim of this article is to study the current
+    state and development trends of the Ukrainian advertising market, using both economic
+    and structural analysis. The article uses several research methods: the economic-statistical
+    method to calculate the elasticity of the advertising market in relation to household
+    income (the median of annual elasticities in constant 1999 prices for 2001-2021
+    as household data after 2021 are unavailable), the comparative method to compare
+    Ukraine’s market with world and European markets and PEST analysis to study political,
+    economic, social and technological factors. The results show that the advertising
+    market reacts more strongly that household consumption to changes in income (the
+    median annual elasticity is 2,83 versus 0,64) and its largest declines coincide
+    with crisis periods. The study also shows that crisis period, such as 2009, 2014,
+    2020 and 2022, were accompanied by a faster move of advertising budgets from traditional
+    media, such as TV and print to digital channels. The PEST analysis outlines the
+    context of these changes: the war and new media laws, currency devaluation and
+    dependence on foreign platforms such as Google and Meta, changes in consumer behaviour
+    and the growth of new technologies like CTV and programmatic advertising, together
+    with new risks from AI search tools. A comparison with European countries shows
+    that Ukraine follows the same digital trends as other markets but at a much faster
+    speed. The scientific novelty of the article lies in the use of yearly elasticity
+    in constant prices instead of one general correlation coefficient, which makes
+    it possible to trace how the market’s reaction to economic shocks changes from
+    year to year, and in the combination of elasticity analysis with PEST analysis
+    to explain the causes of structural change. The results can be useful for advertisers
+    when they plan budgets during crises, for regulators when they think about the
+    market’s dependence on foreign platforms, and for future researchers who study
+    the Ukrainian advertising market.'
+  venue: Economic scope
+- title: อิทธิพลของการสื่อสารการตลาดผ่านสื่อสังคมออนไลน์และความไว้วางใจที่มีต่อการตัดสินใจซื้อสินค้าผ่านแอปพลิเคชันติ๊กต็อกของผู้บริโภคในจังหวัดภูเก็ต
+  date: 2026-10
+  url: https://doi.org/10.55164/pactj.v39i5.282470
+  category: social-media
+  subcategory: empirical
+  authors:
+  - สุชาดา เสนาน้อย
+  abstract: 'ที่มาและวัตถุประสงค์: ในปัจจุบันสื่อสังคมออนไลน์ได้กลายเป็นช่องทางสำคัญในการสื่อสารการตลาดที่ธุรกิจนำมาใช้เพื่อสร้างการรับรู้
+    กระตุ้นความสนใจ และโน้มน้าวการตัดสินใจซื้อของผู้บริโภค โดยเฉพาะอย่างยิ่งผ่านแอปพลิเคชันติ๊กต็อก
+    ซึ่งได้รับความนิยมอย่างแพร่หลายในจังหวัดภูเก็ตอันเป็นพื้นที่ที่มีการเติบโตของธุรกิจพาณิชย์อิเล็กทรอนิกส์และการท่องเที่ยวสูง
+    อย่างไรก็ตาม การที่ผู้บริโภคจะตัดสินใจซื้อสินค้าผ่านแอปพลิเคชันดังกล่าวได้นั้น
+    จำเป็นต้องอาศัยความไว้วางใจเป็นปัจจัยสำคัญประกอบด้วย งานวิจัยนี้จึงมีวัตถุประสงค์เพื่อศึกษา
+    1) การสื่อสารการตลาดผ่านสื่อสังคมออนไลน์ที่มีอิทธิพลต่อความไว้วางใจในการตัดสินใจซื้อสินค้าผ่านแอปพลิเคชันติ๊กต็อกของผู้บริโภคในจังหวัดภูเก็ต
+    2) การสื่อสารการตลาดผ่านสื่อสังคมออนไลน์ที่มีอิทธิพลต่อการตัดสินใจซื้อสินค้าผ่านแอปพลิเคชันติ๊กต็อกของผู้บริโภค
+    ในจังหวัดภูเก็ต และ3) ความไว้วางใจที่มีอิทธิพลต่อการตัดสินใจซื้อสินค้าผ่านแอปพลิเคชันติ๊กต็อกของผู้บริโภคในจังหวัดภูเก็ตระเบียบวิธีการศึกษา:
+    การวิจัยครั้งนี้เป็นการวิจัยเชิงปริมาณ กลุ่มตัวอย่างที่ใช้ในการศึกษาคือผู้บริโภคที่เคยซื้อสินค้าผ่านแอปพลิเคชันติ๊กต็อกในจังหวัดภูเก็ต
+    จำนวน 420 ตัวอย่าง โดยใช้วิธีการสุ่มตัวอย่างแบบชั้นภูมิ ร่วมกับการสุ่มตัวอย่างแบบตามความสะดวก
+    เครื่องมือที่ใช้ในการเก็บรวบรวมข้อมูลคือแบบสอบถาม สถิติที่ใช้ในการวิเคราะห์ข้อมูล
+    ได้แก่ สถิติเชิงพรรณนา ประกอบด้วยค่าความถี่ ร้อยละ ค่าเฉลี่ย และส่วนเบี่ยงเบนมาตรฐาน
+    ส่วนสถิติเชิงอนุมานที่ใช้ทดสอบสมมติฐาน ได้แก่ การวิเคราะห์การถดถอยพหุคูณ และการวิเคราะห์การถดถอยอย่างง่ายผลการศึกษา:
+    ผลการวิจัยพบว่า การสื่อสารการตลาดผ่านสื่อสังคมออนไลน์ มีอิทธิพลต่อความไว้วางใจในการตัดสินใจซื้อสินค้าผ่านแอปพลิเคชันติ๊กต็อกของผู้บริโภคในจังหวัดภูเก็ต
+    โดยตัวแปรที่สามารถนำมาสร้างสมการพยากรณ์ได้อย่างมีนัยสำคัญ ได้แก่ การสนองความต้องการเฉพาะ
+    (Beta = .430) ความบันเทิง (Beta = .166) และการบอกต่อทางอิเล็กทรอนิกส์ (Beta =
+    .124) ซึ่งร่วมกันสามารถอธิบายความผันแปรของความไว้วางใจได้ร้อยละ 45.90 นอกจากนี้ยังพบว่าการสื่อสารการตลาดผ่านสื่อสังคมออนไลน์มีอิทธิพลโดยตรงต่อการตัดสินใจซื้อสินค้าผ่านแอปพลิเคชันติ๊กต็อกด้วยเช่นกัน
+    โดยตัวแปรที่มีอิทธิพลต่อการสร้างสมการพยากรณ์ ได้แก่ ความบันเทิง (Beta = .346)
+    การบอกต่อทางอิเล็กทรอนิกส์ (Beta = .232) และการสนองความต้องการเฉพาะ (Beta = .178)
+    ซึ่งสามารถอธิบายความผันแปรของการตัดสินใจซื้อได้ร้อยละ 48.00 และเมื่อพิจารณาอิทธิพลของความไว้วางใจที่มีต่อการตัดสินใจซื้อโดยตรง
+    พบว่าความไว้วางใจมีอิทธิพลอย่างมีนัยสำคัญ โดยมีค่าสัมประสิทธิ์ถดถอยเท่ากับ .841
+    และสามารถอธิบายความผันแปรของการตัดสินใจซื้อได้ถึงร้อยละ 70.70 ซึ่งนับเป็นตัวแปรที่มีอิทธิพลสูงที่สุดในการศึกษาครั้งนี้การประยุกต์ใช้:
+    ผลการวิจัยนี้สามารถนำไปใช้เป็นแนวทางสำหรับผู้ประกอบการและนักการตลาดที่จำหน่ายสินค้าผ่านแอปพลิเคชันติ๊กต็อกในจังหวัดภูเก็ต
+    โดยควรให้ความสำคัญเป็นลำดับแรกกับการสร้างความไว้วางใจแก่ผู้บริโภค เนื่องจากเป็นปัจจัยที่มีอิทธิพลสูงสุดต่อการตัดสินใจซื้อ
+    เช่น การนำเสนอข้อมูลสินค้าที่โปร่งใส การมีรีวิวและหลักฐานทางสังคม (Social Proof)
+    ที่น่าเชื่อถือ และการรับประกันคุณภาพสินค้า นอกจากนี้ ควรพัฒนาเนื้อหาการสื่อสารการตลาดให้มีความบันเทิงและกระตุ้นให้เกิดการบอกต่อทางอิเล็กทรอนิกส์
+    รวมถึงออกแบบเนื้อหาให้ตอบสนองความต้องการเฉพาะของกลุ่มเป้าหมายแต่ละกลุ่ม เพื่อเพิ่มทั้งความไว้วางใจและโอกาสในการตัดสินใจซื้อสินค้าไปพร้อมกันบทสรุป:
+    การสื่อสารการตลาดผ่านสื่อสังคมออนไลน์มีอิทธิพลทั้งทางตรงต่อการตัดสินใจซื้อสินค้าผ่านแอปพลิเคชันติ๊กต็อกของผู้บริโภคในจังหวัดภูเก็ต
+    และทางอ้อมผ่านความไว้วางใจ โดยความไว้วางใจเป็นปัจจัยที่มีอิทธิพลสูงสุดต่อการตัดสินใจซื้อ
+    (อธิบายความผันแปรได้ร้อยละ 70.70) ผู้ประกอบการจึงควรให้ความสำคัญกับการสร้างความไว้วางใจควบคู่ไปกับการพัฒนากลยุทธ์การสื่อสารการตลาดที่มีความบันเทิง
+    เอื้อต่อการบอกต่อ และตอบสนองความต้องการเฉพาะของผู้บริโภค เพื่อเพิ่มยอดขายผ่านแอปพลิเคชันติ๊กต็อกอย่างยั่งยืน'
+  venue: Parichart Journal
+- title: Influence of social media marketing on brand loyalty of SMUK Rovaniemi
+  date: 2026-01
+  url: https://www.theseus.fi/handle/11111/135532
+  category: social-media
+  subcategory: review
+  authors:
+  - Archit Boghra
+  abstract: This thesis will investigate how social media marketing affects brand
+    loyalty, using the case example of SMUK Rovaniemi, a second-hand fashion store,
+    which is sustainable and can be found in Finland. Amidst the rising digitalisation
+    and rising awareness of sustainability by consumers, social media has emerged
+    as a crucial component of connecting with customers and developing brand perceptions.
+    The study seeks to address the hedging of social media marketing techniques to
+    customer loyalty in a business model which is sustainable. A qualitative case
+    study design was employed, which employed an interpretivist research philosophy
+    and inductive research design. Primary data were collected by conducting semi-structured
+    interview with the CEO of SMUK Rovaniemi whereas secondary data were obtained
+    by going through academic literature on social media marketing, brand loyalty
+    and consumer behaviour. They analysed the data through thematic analysis to determine
+    some of the key patterns and insights. The results indicate that social media
+    advertising, especially on Instagram, is an important element in driving customer
+    engagement, trust, and emotional connection, which are essential determinants
+    of customer loyalty to the brand. The research points out that the authenticity,
+    user interaction, perceived value, and sustainability messaging are the most important
+    factors contributing to consumer loyalty. Nonetheless, the use of one platform
+    and failure to diversify marketing strategies can be limiting to the growth of
+    the business. The study adds value to the already existing literature by shedding
+    some light on the connection between social media marketing and brand loyalty
+    concerning the context of small and sustainable fashion businesses. It also gives
+    some realistic advice on how digital marketing can be enhanced to develop a customer
+    relationship in the long-term.
+  venue: Theseus (Ammattikorkeakoulujen)
+- title: 'Shelf Space Is Not Demand: Price Architecture and Platform-Fee Economics
+    of a Pre-Collection Digital-Product Portfolio'
+  date: 2026-12
+  url: https://doi.org/10.5281/zenodo.25215504
+  category: social-media
+  subcategory: framework
+  authors:
+  - Christian Emmett Pinto
+  abstract: 'This case study argues that shelf space is not demand: listing a pre-collection
+    digital-product portfolio across platforms does not by itself create buyers. It
+    analyzes price architecture and platform-fee economics across Etsy, Gumroad, and
+    Contra, including long-tail dynamics in the creator economy, to show how fees
+    and pricing tiers determine what a catalog can actually earn before any collection
+    or marketing engine exists. Preprint — not peer reviewed. AI assistance disclosed
+    in manuscript.'
+  venue: Zenodo (CERN European Organization for Nuclear Research)
+- title: КОНВЕРГЕНЦІЯ НАТИВНОЇ РЕКЛАМИ ТА ПРОДАКТ-ПЛЕЙСМЕНТУ В ЦИФРОВИХ МАРКЕТИНГОВИХ
+    КОМУНІКАЦІЯХ
+  date: 2026-12
+  url: https://doi.org/10.32782/2415-3583/43.10
+  category: social-media
+  subcategory: empirical
+  authors:
+  - А. О. Дергоусова
+  - О. І. Зоріна
+  - В. А. Волохов
+  abstract: 'У статті досліджено конвергенцію нативної реклами та продакт-плейсменту
+    в умовах цифровізації маркетингових комунікацій. Обґрунтовано відмінності між
+    цими інструментами за базовим механізмом інтеграції: для нативної реклами визначальною
+    є форматна та стилістична відповідність медіасередовищу, а для продакт-плейсменту
+    – змістове включення бренду або товару в контент. Встановлено, що розвиток соціальних
+    мереж, influencer marketing, creator economy та гібридних рекламних форматів створює
+    умови для їх зближення. Запропоновано матрицю конвергенції за рівнем нативності
+    рекламного повідомлення та ступенем змістової інтеграції бренду. Виокремлено формальний,
+    змістовий, суб’єктний і технологічний рівні конвергенції. Обґрунтовано розширення
+    об’єкта рекламного менеджменту до управління архітектурою інтеграції бренду в
+    цифровий контент.'
+  venue: Підприємництво та інновації
+- title: The Impact of Social Commerce and Live Shopping on Consumer Behavior
+  date: 2026-12
+  url: https://anais.unievangelica.edu.br/index.php/CIPEEX/article/view/17006
+  category: social-media
+  subcategory: empirical
+  authors:
+  - Walter J´´unior Jôvencio De Faria
+  - Lucas Santos de Paula
+  - Vinicius Lima Menezes
+  abstract: 'INTRODUCTION: Social commerce and live streaming commerce are emerging
+    as new retail paradigms that integrate cutting-edge communication technologies
+    and synchronous social interaction into the contemporary online consumer experience.
+    OBJECTIVES: This study aims to provide an integrated analysis of the determinants
+    that influence purchase intention in these digital environments, investigating
+    critical variables such as social presence, platform trust, consumer learning
+    behavior, and user experience. METHODOLOGY: The methodological foundation of the
+    studies analyzed is based on quantitative research of a descriptive and explanatory
+    nature, primarily using structural equation modeling (SEM and PLS-SEM) to process
+    survey data collected in different countries, such as Brazil and China, with samples
+    ranging from 162 to more than 7,700 respondents. RESULTS: The results indicate
+    that the social presence of both the presenter (streamer) and other viewers has
+    positive and direct effects on purchase intention and consumer satisfaction, although
+    the presenter''s impact is often stronger in reducing feelings of loneliness and
+    increasing the perception of security. Trust, whether in the platform or its members,
+    acts as an indispensable mediating variable, strengthened by observational learning
+    and the quality of shared information, effectively mitigating the perception of
+    risk and uncertainty inherent in e-commerce. Furthermore, the immersive experience
+    and positive emotional engagement enhance the link between perceived social presence
+    and the final purchase decision. CONCLUSION: It is concluded that sustainable
+    success in these commercial modalities depends on managers'' strategic capacity
+    to foster interactive and transparent environments that promote social support,
+    requiring a heightened focus on perceived value and emotional resonance to maintain
+    engaged and resilient purchasing communities.'
+  venue: CIPEEX
+- title: 'Consumer Legal Protection in E-Commerce and Social Commerce Transactions
+    in Indonesia: A Literature Review of the Consumer Protection Law and E-Commerce
+    Regulations'
+  date: 2026-12
+  url: https://doi.org/10.5281/zenodo.25268235
+  category: social-media
+  subcategory: review
+  authors:
+  - Hotmaria Hertawaty Sijabat Gunawan Widjaja
+  abstract: ''
+  venue: Zenodo (CERN European Organization for Nuclear Research)
+- title: 'CONSUMER LOYALTY IN THE AGE OF ARTIFICIAL INTELLIGENCE (AI) AND SOCIAL COMMERCE:
+    THE ROLE OF PERSONALIZATION, TRUST AND CUSTOMER EXPERIENCE'
+  date: 2026-11
+  url: https://doi.org/10.67638/ajss.2026.v3.i3.023
+  category: social-media
+  subcategory: empirical
+  authors:
+  - Chukwuma Chrismacdonald Amaefule
+  - Chuka Uzoma Ifediora
+  abstract: Artificial intelligence and social commerce are changing consumer/customer
+    relationships through personalized recommendations, automated service and mediated
+    exchanges. This article looks at how personalization, trust and customer experience
+    jointly and seamlessly influence consumer loyalty, with implications for Nigerian
+    digital commerce. A conceptual review established Stimulus– Organism–Response,
+    Commitment–Trust Theory, Technology Acceptance, Customer Experience and Technology
+    Readiness theories as the theoretical framework. The review further identifies
+    perceived relevance and value as potential benefits of personalization, while
+    privacy concerns, and intrusiveness can undermine those benefits. Trust encompasses
+    evaluations of brands, digital platforms, sellers, creators, algorithms and data
+    practices. Customer experience connects individual technological encounters with
+    cumulative relationship evaluations. Social proof and community interaction are
+    the factors that shape credibility and willingness to maintain relationships.
+    The article proposes an integrated framework in which personalization and social
+    commerce influence loyalty through trust and customer experience, that is based
+    on transparency, perceived risk and technology readiness. A possible non-linear
+    relationship between personalization intensity and loyalty is advanced for empirical
+    testing. The article concludes that sustainable loyalty requires useful recommendations,
+    accountable data practices, authentic social signals and accessible human support.
+    Its contribution is conceptual integration rather than causal verification, providing
+    propositions and research priorities for longitudinal, experimental and contextually
+    grounded investigations in Nigeria.
+  venue: Alvan Journal of Social Sciences
+- title: 'Online Branding Perception and Consumer Trust in Nigerian Fashion SMEs:
+    Evidence from Social Commerce in Lagos'
+  date: 2026-12
+  url: https://doi.org/10.62154/ajmbr.2026.023.01046
+  category: social-media
+  subcategory: empirical
+  authors:
+  - Olakunle Adeboye SHOKOYA
+  - Opeyemi Ruth Shokoya
+  - Augustine Chibueze Iherobiem
+  abstract: 'This study examined how perceptions of online branding relate to consumer
+    trust in Nigerian fashion small and medium-sized enterprises (SMEs). Four perceptions
+    were tested as predictors of trust: overall branding perception, visual aesthetics,
+    perceived brand quality and social proof. A quantitative, cross-sectional survey
+    was carried out in February 2026 with 300 online fashion consumers in Lagos State,
+    selected by purposive sampling and reached online and face-to-face. Descriptive
+    statistics, reliability analysis, and Pearson correlation and multiple regression
+    with heteroscedasticity-consistent robust standard errors were used. The results
+    indicated that consumer trust had positive relationships with the overall branding
+    perception (r = .398, p < .001), visual aesthetics (r = .373, p < .001), perceived
+    brand quality (r = .516, p < .001) and review-checking frequency (r = .152, p
+    = .009). In the multiple regression model, however, overall branding perception
+    (B = .199, p = .028), visual aesthetics (B = .150, p = .029) and perceived brand
+    quality (B = .372, p < .001) were found to be significant consumer trust predictors,
+    whereas the frequency of checking reviews was not. This result implies that the
+    consumers'' trust in the fashion SMEs'' social commerce is more related to their
+    perceptions of brand quality and brand and visual presentation rather than to
+    their frequency of reliance on online brand reviews. The sample is purposive and
+    limited to Lagos, and several items mix cue and trust wording, so the findings
+    describe this sample and should not be generalised to all Nigerian fashion SMEs.'
+  venue: African Journal of Management and Business Research
+- title: USER-GENERATED CONTENT AS A TOOL FOR BUILDING BRAND TRUST
+  date: 2025-10
+  url: https://doi.org/10.30838/ep.205.49-56
+  category: social-media
+  subcategory: review
+  authors:
+  - Tetiana Havrylenko
+  - Anastasiia Pichkar
+  abstract: This article examines User-Generated Content (UGC) as a tool for building
+    brand trust, analyzing relationships between key factors of UGC effectiveness
+    and their impact on trust formation. The study identifies mechanisms of transforming
+    positive user content perception into brand trust and purchase intentions, emphasizing
+    subjective norms, information quality, and source credibility. Special focus is
+    given to social proof as a psychological driver of UGC influence across demographics.
+    The research also addresses declining trust in online reviews and outlines strategies
+    for ensuring authenticity and transparency. Results show that brands engaging
+    openly with reviews and maintaining transparent communication gain advantages
+    in trust and loyalty. The practical value lies in defining approaches to integrate
+    UGC into marketing strategies through transparency, diversity of opinions, and
+    authenticity, enabling companies to strengthen positions in a dynamic digital
+    environment.
+  venue: Economic scope
+- title: User-Generated Content Shapes Luxury Brand Desirability Through Social Proof
+  date: 2026-12
+  url: https://doi.org/10.54254/2754-1169/2026.40045
+  category: social-media
+  subcategory: empirical
+  authors:
+  - Jing Wang
+  abstract: 'Social media has changed how consumers view luxury brands, with UGC becoming
+    a significant factor influencing brand perception. Although it has been established
+    that UGC improves consumer trust and attitudes toward brands, there is little
+    information on how UGC impacts the luxury brand desirability via social proof.
+    The paper seeks to answer the following question: How does UGC influence luxury
+    brand desirability through social proof? In the study, a qualitative approach
+    has been used; three focus group discussions conducted with 19 participants examined
+    the role of luxury UGC and social proof in consumers'' perceptions. It has been
+    revealed that UGC was regarded as more credible than brand content if it seemed
+    genuine and relatable. Social proof worked through numerical indicators (likes,
+    comments) and identity cues associated with content creators. Friends were deemed
+    the most trustworthy, followed by regular customers, influencers, and celebrities.
+    Overall, the UGC played both positive and negative roles; authentic content increased
+    desirability, while excessive visibility decreased perceived exclusivity.'
+  venue: Advances in Economics Management and Political Sciences
+- title: The Influence of Content Marketing and User Generated Content on the Decision
+    to Choose a College with Brand Image Mediation
+  date: 2026-11
+  url: https://doi.org/10.54783/ijsoc.v8i4.1851
+  category: social-media
+  subcategory: empirical
+  authors:
+  - Sekar Arum
+  - Ari Susanti
+  abstract: The growing use of social media has changed how prospective students search
+    for and evaluate information when choosing a university. This study examines the
+    effect of Instagram content marketing and user generated content (UGC) on the
+    decision to choose STIE Surakarta, with brand image as a mediating variable. A
+    quantitative associative-causal survey was conducted among active STIE Surakarta
+    students who follow or have been exposed to the Instagram account @stiesurakarta.
+    Using purposive sampling and the Slovin (Yamane) formula, 100 respondents were
+    obtained from a population of 2,206 students. Data were collected through a Likert-scale
+    questionnaire and analyzed using PLS-SEM with SmartPLS 4, including outer model
+    evaluation, inner model evaluation, and bootstrapping. The results show that content
+    marketing has a positive and significant effect on brand image (β = 0.501; p <
+    0.001) and on choice decision (β = 0.293; p = 0.016). UGC has a positive and significant
+    effect on brand image (β = 0.328; p = 0.014) but no significant direct effect
+    on choice decision (β = 0.162; p = 0.108). Brand image has the strongest effect
+    on choice decision (β = 0.507; p < 0.001). Brand image partially mediates the
+    effect of content marketing (indirect effect = 0.254; p = 0.004) and fully mediates
+    the effect of UGC (indirect effect = 0.166; p = 0.023). The model explains 61.4%
+    of the variance in brand image and 78.4% in choice decision. These findings suggest
+    that higher education institutions should build a strong and consistent brand
+    image through official content and student-generated experiences.
+  venue: International Journal of Science and Society
+- title: Relationship Between User Generated Content (UGC), Brand Credibility and
+    Purchase Intention Among Colombian Digital Consumers
+  date: 2026-11
+  url: https://hdl.handle.net/10823/10969
+  category: social-media
+  subcategory: empirical
+  authors:
+  - César Augusto López Correa
+  - Kelly Ávila Chávez
+  abstract: Esta investigación cuantitativa, no experimental y transversal, analiza
+    la relación entre el contenido generado por usuarios (UGC), la credibilidad hacia
+    la marca y la intención de compra de consumidores digitales colombianos. El estudio
+    se apoya en el Marketing 4.0 de Kotler, Kartajaya y Setiawan (2017), la influencia
+    social informacional y normativa (Deutsch y Gerard, 1955) y el Modelo de Adopción
+    de Información (Sussman y Siegal, 2003). Se aplicó una encuesta en línea a 121
+    personas de entre 18 y 55 años, residentes en Bogotá, Medellín y Cali, seleccionadas
+    por conveniencia. Las tres variables obtuvieron valoraciones altas, con medias
+    superiores a 4 sobre 5. El UGC se asoció de forma positiva y significativa con
+    la credibilidad hacia la marca (ρ = 0,61) y con la intención de compra (ρ = 0,53),
+    mientras que la relación más fuerte se dio entre la credibilidad y la intención
+    de compra (ρ = 0,69; p < 0,001 en todos los casos). Estos resultados respaldan
+    la hipótesis del estudio. Por el diseño de la investigación, las relaciones se
+    interpretan como asociaciones y no como relaciones de causa y efecto.
+  venue: Repositorio Comunidad Politecnico Grancolombiano
+- title: PENGARUH USER GENERATED CONTENT TERHADAP PURCHASE INTENTION MELALUI BRAND
+    IMAGE BEDAK TABUR MARCKS KOTA DEPOK
+  date: 2026-09
+  url: https://doi.org/10.34127/jrlab.v15i3.2474
+  category: social-media
+  subcategory: review
+  authors:
+  - Khusni Faizah
+  - Suci Ayu Sudari
+  - Nur Fitri Dewi
+  abstract: This study aims to analyze the influence of User Generated Content on
+    Purchase Intention through Brand Image for Marcks Loose Powder in Depok. The research
+    method used was a quantitative approach, with data collected via a questionnaire
+    administered to 100 respondent individuals who had previously viewed reviews or
+    user generated content related to Marcks Loose Powder. The sampling technique
+    used was nonprobability sampling with an incidental sampling approach. Data analysis
+    was conducted using SmartPLS 4.0 software via the Partial Least Squares – Structural
+    Equation Modeling (PLS-SEM) approach. The analysis stages included testing the
+    measurement model (outer model), the structural model (inner model), and hypothesis
+    testing. The results of the study indicate that User Generated Content significant
+    effect on Brand Image, and Brand Image significant effect on Purchase Intention.
+    Furthermore, User Generated Content also significant effect on Purchase Intention
+    through Brand Image as a mediating variable. These findings highlight the importance
+    of user generated content strategies in enhancing brand image, which ultimately
+    encourages consumers to purchase Marcks Loose Powder.
+  venue: JURNAL LENTERA BISNIS
+- title: Understand the role of user-generated content on purchase intention of ChatGPT
+    premium in undergraduate student
+  date: 2024-06
+  url: https://doi.org/10.20525/ijrbs.v13i3.3430
+  category: social-media
+  subcategory: empirical
+  authors:
+  - Fitriana Dwi Andarsari
+  - Nanang Suryadi
+  abstract: The study investigates the impact of user-generated content (UGC) on the
+    purchase intention (PI) of ChatGPT Premium among undergraduate students, focusing
+    on the mediating roles of brand attitude (BA) and brand trust (BT) by using SOR
+    and HOE models. Using quantitative research methods and analyzing data from 105
+    undergraduate students who using TikTok in Malang City, Indonesia. Data analysis
+    using SEM-PLS, and the results show that user-generated content has no direct
+    effect on purchase intention. Meanwhile, user-generated content has a direct positive
+    and significant effect on brand attitude and brand trust. Each brand attitude
+    and brand trust also have a significant positive effect on purchase intention.
+    Positive UGC can increase brand attitude and brand trust as well as increase interest
+    in purchasing premium ChatGPT. Furthermore, based on the results of the indirect
+    effect, it is known that brand attitude and brand trust can mediate the influence
+    of user-generated content on purchase intention, where both act as full mediators
+    in this research. This paper offers valuable insights into how UGC on platforms
+    like TikTok influences consumer behavior in the context of freemium to premium
+    transitions.
+  venue: International Journal of Research in Business and Social Science (2147-4478)
+- title: Peningkatan Brand Awarness melalui Content Marketing di Instagram Jasa Event
+    Organizer Auliacorp
+  date: 2026-01
+  url: https://ejurnal.ulbi.ac.id/index.php/promark/article/view/4728
+  category: content-marketing
+  subcategory: empirical
+  authors:
+  - Suci Fika Widyana
+  - Bheben Oscar
+  - Aida Fatya Nursukma
+  abstract: Penelitian ini bertujuan untuk mengetahui pengaruh content marketing di
+    instagram terhadap brand awareness jasa event organizer Auliacorp. Instagram sebagai
+    media sosial berbasis visual, memiliki kapasitas untuk meningkatkan kesadaran
+    merek melalui konten yang menarik, informatif dan relevan. Penelitian ini menggunakan
+    metode kuantitatif dengan teknik pengumpulan data melalui kuesioner yang disebarkan
+    kepada 100 responden yang telah ditentukan dengan rumus slovin yang mewakili total
+    populasi sebesar 3.187 pengikut instagram Auliacorp. Analisis data dalam penelitian
+    ini dengan menggunakan analisis regresi linier sederhana. Hasil dari analisis
+    regresi linier sederhana sebesar 64,2% menunjukkan bahwa content marketing berpengaruh
+    positif signifikan terhadap brand awareness.
+  venue: Pro Mark
+- title: Pengaruh Brand Awarness Dan Content Marketing Terhadap Keputusan Pembelian
+    Di Momoyo Kotamobagu
+  date: 2026-06
+  url: https://jurnal.udk1.ac.id/index.php/emanis/article/view/102
+  category: content-marketing
+  subcategory: empirical
+  authors:
+  - Christianando Andreas Alfons
+  - Siciliya C. Mokoginta
+  - Iwan H.P. Manoppo
+  abstract: Penelitian ini dilatarbelakangi oleh semakin berkembangnya industri minuman
+    kekinian dan meningkatnya penggunaan strategi pemasaran digital dalam membangun
+    kesadaran merek serta menarik minat konsumen. Penelitian ini bertujuan untuk menganalisis
+    dan mengukur pengaruh brand awareness dan content marketing terhadap keputusan
+    pembelian konsumen di Momoyo Kotamobagu, baik secara parsial maupun simultan.
+    Metode penelitian yang diterapkan adalah kuantitatif dengan pendekatan asosiatif.
+    Data primer dikumpulkan melalui penyebaran kuesioner berbasis Google Form kepada
+    75 konsumen Momoyo Kotamobagu yang pernah melakukan pembelian minimal satu kali.
+    Teknik analisis data meliputi uji validitas, uji reliabilitas, uji asumsi klasik,
+    analisis regresi linier berganda, uji t, uji F, dan koefisien determinasi menggunakan
+    SPSS versi 31.0. Hasil penelitian menunjukkan bahwa brand awareness berpengaruh
+    positif dan signifikan terhadap keputusan pembelian. Content marketing juga berpengaruh
+    positif dan signifikan terhadap keputusan pembelian. Secara simultan, brand awareness
+    dan content marketing berpengaruh positif dan signifikan terhadap keputusan pembelian
+    konsumen Momoyo Kotamobagu. Hasil penelitian ini menunjukkan bahwa peningkatan
+    kesadaran merek dan penyajian konten pemasaran yang menarik dan relevan dapat
+    menjadi strategi penting dalam mendorong keputusan pembelian konsumen.
+  venue: Jurnal Ekonomi Manajemen Bisnis
+- title: 'A Study on Urban Brand Content Marketing and Value Enhancement Strategies:
+    Focusing on the Wuzhen Theatre Festival'
+  date: 2025-12
+  url: https://doi.org/10.54385/cbt.2025.5.2.105
+  category: content-marketing
+  subcategory: empirical
+  authors:
+  - Asia Cultural Creativity Inst.
+  - Xinyi Zhang
+  - Hyewon Jang
+  abstract: 随着全球城市化进程的不断深入，城市间的竞争已从资源与基础设施的比拼，逐步转向品牌形象与文化软实力的较量。城市品牌作为城市核心竞争力的集中体现，其构建与传播策略日益成为城市管理与发展的重要组成部分。本文以乌镇戏剧节为典型案例，系统探讨城市品牌内容营销与价值提升的内在机制与实践路径。研究表明，乌镇戏剧节通过主题化叙事、数字化传播、文旅融合等策略，成功将地域文化资源转化为具有国际影响力的品牌内容，实现了从“传统水乡”到“文化地标”的城市形象跃升。其以内容为核心、以体验为纽带、以品牌为导向的营销模式，为同类城市在文化节事策划与品牌建设方面提供了可借鉴的范式。研究不仅丰富了城市品牌与内容营销的理论内涵，也为城市在全球化背景下的品牌差异化竞争提供了实践启示。
+  venue: Asia Cultural Creativity Institute
+- title: STRATEGI CONTENT MARKETING MELALUI INSTAGRAM DALAM MENINGKATKAN BRAND AWARENESS
+    MS GLOW PRAMBANAN
+  date: 2026-12
+  url: https://e-journal.naureendigition.com/index.php/pmb/article/view/2228
+  category: content-marketing
+  subcategory: empirical
+  authors:
+  - Misbahul Anam
+  - Siti Kusandhitasari Jayaningrum
+  abstract: Tujuan penulisan ini untuk menganalisis implementasi pemasaran konten
+    pada akun Instagram @msglowprambanan demi membangun kesadaran merek publik. Data
+    menunjukkan bahwa pemanfaatan fitur interaktif platform (Feed, Stories, Reels,
+    Live) dan variasi konten (edukasi perawatan kulit, promosi, testimoni) sukses
+    memicu peningkatan pengikut, minat beli, serta profitabilitas Agen MS Glow Prambanan.
+    Walaupun efektif memperluas jangkauan pasar, strategi ini masih menghadapi hambatan
+    internal berupa inkonsistensi engagement, manajemen waktu unggah, keterbatasan
+    ide kreatif, dan belum adanya kalender konten yang sistematis di tengah kompetisi
+    industri skincare yang masif.
+  venue: Jurnal Pijar
+- title: Role of Storytelling in Enhancing Consumer Brand Engagement
+  date: 2026-12
+  url: https://doi.org/10.21203/rs.3.rs-10880003/v1
+  category: content-marketing
+  subcategory: empirical
+  authors:
+  - Ashwath Bommannavar
+  - Deepak Shyam
+  abstract: In today's market environment, where customers are constantly exposed
+    to brand messaging via social media and digital means of communication, brand
+    storytelling has emerged as a key marketing practice. In addition to the mere
+    communication of product benefits and functional features, brand storytelling
+    enables companies to present brand-related experiences and narratives that consumers
+    may find appealing. The present paper focuses on the role of brand storytelling
+    in increasing consumer brand engagement by considering four dimensions – emotional
+    appeal, authenticity, relatability, and story quality. The research adopted a
+    quantitative, descriptive, and explanatory research design. Primary data collection
+    was done using a structured online questionnaire, and 216 responses were included
+    in the analysis. Descriptive statistics, Cronbach's Alpha, Pearson correlation,
+    multiple linear regression, ANOVA, and hypothesis testing were employed to examine
+    the relationships between brand storytelling dimensions and consumer brand engagement.
+    The results have shown that all the storytelling dimensions are positively correlated
+    with consumer brand engagement. The strongest correlation has been found for story
+    quality (r = 0.768), followed by relatability (r = 0.743), authenticity (r = 0.724),
+    and emotional appeal (r = 0.663). The regression analysis has shown high explanatory
+    power of the proposed model (R² = 0.889). The analysis of standardized beta has
+    identified the dimension of story quality (β = 0.303) as the strongest contributor
+    among the storytelling dimensions. The results indicate that consumers are more
+    willing to interact with the brands when their stories are developed, meaningful,
+    authentic, and relevant to their experience. The research gives some valuable
+    recommendations for marketers and brand managers who need to utilize brand storytelling
+    as a way to improve consumer engagement with brands.
+  venue: Research Square
