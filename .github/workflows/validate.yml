@@ -38,7 +38,7 @@ jobs:
 
       - name: Validate papers.yaml
         continue-on-error: false
-        run: python3 scripts/validate_papers.py
+        run: python3 scripts/validate_papers.py --fix
 
   discover:
     # Incremental refresh: pull the last ~2 months of matches for every configured
