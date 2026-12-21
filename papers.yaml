@@ -787064,21 +787064,6 @@ papers:
     systems, the implementation of performance-based influencer marketing, and the
     strengthening of brands' social missions.
   venue: Herald of Khmelnytskyi National University Economic sciences
-- title: B2B Outbound Tools Pricing & BYOK Index 2026
-  date: 2026-12
-  url: https://doi.org/10.23728/b2share.y4j7c-ped61
-  category: b2b
-  subcategory: empirical
-  authors:
-  - ACA Research
-  abstract: 'Only 15.3% of 118 B2B outbound and prospecting tools document bring-your-own-key
-    (BYOK) support in December 2026, while 75.4% document an MCP server for AI agents
-    and 78.8% meter usage with credits. Median lowest advertised paid plan is $49/month.
-    Covers cold email, LinkedIn automation, enrichment, verification, inbox infrastructure,
-    sales engagement, AI SDR, and GTM tools (118 rows, 46 columns, source URLs & verbatim
-    evidence snippets). Published by ACA Research (https://automatedclientacquisition.com).
-    Canonical Zenodo archive: https://zenodo.org/records/25327590 (DOI: 10.5281/zenodo.25327590).'
-  venue: CDI B2Share
 - title: Coolie AI — AI GTM Agent for Signal-Based Sales Prospecting
   date: 2026-12
   url: https://doi.org/10.5281/zenodo.25423690
@@ -787823,40 +787808,6 @@ papers:
     continuity, document organization, communication with property owners and tenants,
     and the ability to monitor properties over time. In this'
   venue: Zenodo (CERN European Organization for Nuclear Research)
-- title: Branding development of the M. network Cosmetics" based on digital marketing
-    tools
-  date: 2026-11
-  url: https://doi.org/10.26118/2782-4586-2026-599-610
-  category: ai-marketing
-  subcategory: framework
-  authors:
-  - Alexandra Nazarova
-  - Valeriya Kasatkina
-  abstract: The article examines the specifics of the branding transformation of the
-    M network. Cosmetics" in the context of digitalization of the Russian cosmetics
-    retail market. The analysis of the competitive environment, including specialized
-    beauty networks, drogeri format and digital marketplaces, influencing the formation
-    of consumer perception of the brand, is carried out. Based on the Brand Wheel
-    model, the brand's identity is structured, its key attributes, functional and
-    emotional values, as well as positioning features in an omnichannel environment
-    are identified. The analysis of digital communications, loyalty programs and the
-    main points of consumer contact with the brand is carried out. As a result of
-    the research, an author's model of a digital beauty assistant in the chatbot format
-    is proposed, integrated into the omnichannel interaction system of the M network.
-    Cosmetics" with consumers. The developed chatbot is focused on personalized selection
-    of cosmetic products, analysis of user preferences, support of the client's path
-    and increasing the level of emotional engagement of the audience. The proposed
-    model allows us to consider a chatbot as a tool not only for digital service,
-    but also for branding, ensuring the formation of sustainable consumer loyalty
-    and strengthening the brand's competitive position in the mass market segment.
-    The scientific novelty of the research lies in the development of a conceptual
-    model for integrating an AI chatbot into a cosmetics retail digital branding system
-    based on the relationship between personalization, omnichannel communications
-    and emotional customer experience. The practical significance of the research
-    is determined by the possibility of using the proposed model by Russian retail
-    chains to develop digital channels of interaction with consumers and increase
-    the effectiveness of marketing communications.
-  venue: Journal of Monetary Economics and Management
 - title: 'Strategic Trust-Building in Conversational AI Services: Enhancing Consumer
     Confidence Through Inclusive and Innovative Marketing Practice'
   date: 2026-10
@@ -788358,35 +788309,6 @@ papers:
     the benefits, applications, challenges, and future opportunities of Data Analytics
     in Digital Marketing.
   venue: International Journal of Research Publication and Reviews
-- title: 'Digital Marketing Strategy Adoption and Healthcare Professional Engagement
-    in the Pharmaceutical Industry: An Empirical Study of Delhi-NCR'
-  date: 2026-12
-  url: https://doi.org/10.9790/487x-2812012030
-  category: digital-marketing
-  subcategory: empirical
-  authors:
-  - Bhagwat Prasad Gupta
-  abstract: The rapid digitalisation of healthcare has transformed the manner in which
-    pharmaceutical companies communicate with healthcare professionals (HCPs). Traditional
-    face-to-face detailing is increasingly complemented by e-detailing, email marketing,
-    webinars, digital continuing medical education, professional social media, mobile
-    applications, customer relationship management systems and omnichannel communication.
-    Against this background, the present study examines digital marketing strategy
-    adoption and its relationship with healthcare professional engagement in pharmaceutical
-    companies operating in Delhi-NCR. The study further investigates whether engagement
-    with healthcare professionals is associated with the perceived effectiveness of
-    pharmaceutical companies’ digital marketing efforts. A quantitative, cross-sectional
-    research design was adopted with a proposed sample of 400 healthcare professionals
-    from Delhi, Gurugram, Noida-Ghaziabad and Faridabad. Data were measured through
-    a structured five-point Likert-scale questionnaire. Descriptive statistics, reliability
-    analysis, exploratory factor analysis, Pearson correlation, ANOVA and regression
-    analysis were employed. The illustrative findings indicate a positive association
-    between digital marketing strategy adoption and HCP engagement and between HCP
-    engagement and perceived marketing effectiveness. The study contributes to the
-    emerging Indian literature by examining pharmaceutical digital marketing through
-    an integrated strategy-engagement-effectiveness framework within the geographically
-    important Delhi-NCR healthcare ecosystem.
-  venue: IOSR Journal of Business and Management
 - title: Real estate digital marketing agency in India
   date: 2026-12
   url: https://doi.org/10.5281/zenodo.25232178
@@ -788399,44 +788321,6 @@ papers:
     and drive property sales through SEO, paid advertising, content marketing and
     data-driven strategies.
   venue: Zenodo (CERN European Organization for Nuclear Research)
-- title: 'CHOOSING A DIGITAL MARKETING STRATEGY FOR BOOK MARKET ACTORS: A TYPOLOGY,
-    A ROLE-BASED TOOL MATRIX AND A SELECTION APPROACH'
-  date: 2026-11
-  url: https://doi.org/10.30838/ep.219.38-48
-  category: digital-marketing
-  subcategory: empirical
-  authors:
-  - Р.І. Голубовський
-  - Олексій Другов
-  abstract: 'Digital marketing tools are widely available to publishers, bookshops
-    and digital platforms, so their mere use does not create a competitive advantage:
-    the managerial problem is to choose a coherent configuration of tools that fits
-    the position and role of a particular actor. In the Ukrainian book market, this
-    choice is complicated by multifunctionality, as the same company often acts as
-    a publisher, an online retailer and the owner of a bookshop chain. The article
-    aims to improve the typology of digital marketing strategies used by book market
-    actors and the approach to choosing a digital marketing strategy, and to propose
-    a matrix that matches digital marketing tools to actor roles. The study draws
-    on the configurational approach and the method of ideal types. The empirical base
-    is the author’s content analysis of the public digital practices of 27 Ukrainian
-    publishers, bookshops and digital platforms in August-September 2026, complemented
-    by website traffic estimates. The typology comprises seven ideal types at the
-    intersection of the strategic stance towards the digital environment (defender,
-    analyser, prospector) and the functional focus (transactional, content and communication,
-    relational); each type has a performance mechanism, focal tools and an ordinal
-    diagnostic profile. The matrix matches 29 tools to four roles (publishing, online
-    retail, offline chain retail and platform) and assigns each cell a basic, recommended
-    or optional level of use by a sequential rule based on five criteria; all basic
-    levels depend only on functional criticality and are therefore robust to one-step
-    changes in the other criteria. The approach consists of six stages, from diagnosis
-    to correction. The current type is identified from public data by the distance
-    between the actor’s ordinal profile and the ideal profiles and is confirmed by
-    mandatory recognition signs; the target type is chosen among the types admissible
-    for the actor’s roles and scale. A trial application to the 27 actors identified
-    a distinct type for 8 of them, a transitional state for 8 and no type for 11.
-    The approach allows book market actors and consultants to define the mandatory
-    tool set, diagnose the current strategy and sequence investments.'
-  venue: Economic scope
 - title: 'Digital Marketing Strategies and Online Consumer Engagement: An Empirical
     Study of E-Commerce Customers Based on Secondary Data'
   date: 2026-12
@@ -788854,92 +788738,6 @@ papers:
     digital and precision marketing in the U.S. sports industry. CCS CONCEPTS Information
     systems ~ Information systems applications ~ Data mining'
   venue: Research Square
-- title: 'GENERATIVE ARTIFICIAL INTELLIGENCE IN INTERNATIONAL MARKETING COMMUNICATIONS:
-    OPPORTUNITIES AND CHALLENGES FOR INTERNATIONAL BUSINESS'
-  date: 2026-11
-  url: https://doi.org/10.30838/ep.219.139-148
-  category: digital-marketing
-  subcategory: empirical
-  authors:
-  - Валерія Коробка
-  - Оксана Болотна
-  - Тетяна Шуба
-  abstract: Ukrainian businesses entering European Union markets need advertising
-    content that communicates a product proposition clearly while meeting local expectations
-    and applicable requirements. Generative artificial intelligence offers additional
-    ways to produce and adapt images and videos, yet a visually convincing output
-    does not establish commercial effectiveness or justify its use in every brand
-    context. This article aims to identify the conditions for responsible application
-    of generative visual advertising in international marketing communications and
-    to develop an opportunity–risk matrix, a pre-launch review procedure and a creative
-    passport structure. The study combines a structured narrative review of scholarly
-    publications, a comparison of published advertising experiments, documentary analysis
-    of regulatory sources, and exploratory thematic analysis of a small archive of
-    public Threads discussions. The qualitative material is used to identify practical
-    concerns rather than to estimate attitudes among Ukrainian marketers or European
-    consumers. The analysis distinguishes production opportunities from demonstrated
-    advertising outcomes and separates participants’ accounts from independently measured
-    campaign performance. The discussion material indicates variation across projects
-    and highlights layout quality, brand fit and the perceived value of originality.
-    The proposed framework links each production opportunity to a corresponding risk
-    and a review action. Particular attention is paid to product accuracy, cultural
-    relevance, intellectual property, personal data and transparency obligations.
-    The article differentiates the responsibilities of AI system providers and deployers
-    and explains why disclosure does not substitute for truthful product representation
-    or lawful use of input materials. The opportunity–risk matrix, review procedure
-    and creative passport structure connect these requirements with decisions to revise,
-    test, publish or withdraw content. The passport records the creative version,
-    target market, input materials, human editing and approval decision. The practical
-    value of these tools lies in making approval decisions traceable and helping businesses
-    evaluate complete production costs alongside campaign outcomes. Further empirical
-    validation of the proposed tools requires comparable campaigns in several markets,
-    with confirmed purchases, production costs and brand trust measured separately.
-  venue: Economic scope
-- title: ТРАНСФОРМАЦІЯ МАРКЕТИНГОВИХ КОМУНІКАЦІЙ ПІДПРИЄМСТВ ТОРГІВЛІ В УМОВАХ ЦИФРОВІЗАЦІЇ
-    ЕКОНОМІКИ
-  date: 2026-12
-  url: https://economicspace.pgasa.dp.ua/article/view/384432
-  category: digital-marketing
-  subcategory: empirical
-  authors:
-  - Oleksandr Nosachenko
-  - Анатолій Іванович Ковальов
-  abstract: The article examines the specific features of the transformation of marketing
-    communications of retail enterprises in the context of economic digitalization.
-    The study of the nature of changes in the interaction between retail enterprises
-    and consumers, driven by the widespread adoption of digital technologies, the
-    development of e-commerce, and shifts in consumer behaviour patterns, highlights
-    the relevance of the research problem. This problem is associated with identifying
-    the key directions for transforming marketing communications of retail enterprises
-    based on the integration of digital technologies, interaction personalization,
-    and the development of a seamless customer experience. The purpose of the article
-    is to investigate the specific features of the transformation of marketing communications
-    of retail enterprises in the context of economic digitalization, identify the
-    main directions for integrating digital tools into communication activities, and
-    substantiate a conceptual approach to improving their effectiveness. The study
-    employs the comparative analysis method to identify the differences between traditional,
-    multichannel, and omnichannel marketing communication models, as well as to substantiate
-    the advantages of integrated consumer interaction. The modelling method and structural-logical
-    analysis are used to develop a conceptual sequence for transforming the marketing
-    communications of a retail enterprise. The computational and analytical method
-    is applied to substantiate a system of indicators for assessing the effectiveness
-    of digital marketing communications, including the conversion rate (CR) and return
-    on advertising spend (ROAS). The main digital marketing communication tools are
-    systematized, including social media, content marketing, search engine optimization,
-    contextual advertising, email marketing, mobile applications, and customer relationship
-    management (CRM) systems. The need to move from the use of individual digital
-    channels towards an integrated omnichannel communication system focused on creating
-    a seamless customer experience is substantiated. A conceptual sequence for transforming
-    the marketing communications of a retail enterprise is proposed. It encompasses
-    the assessment of communication potential, channel integration, interaction personalization,
-    performance evaluation, and adjustment of the communication strategy. The main
-    directions for improving the effectiveness of digital marketing communications
-    and their role in building the competitive advantages of retail enterprises are
-    identified. The practical value of the findings lies in their potential application
-    by retail enterprises to improve their marketing communication systems, enhance
-    the effectiveness of consumer interactions, and strengthen their competitive market
-    positions.
-  venue: Scientific periodicals of Ukraine
 - title: Admission Campaign Communication Practices of Higher Education Institutions
     in Ukraine’s Frontline Regions Amid an Ongoing Crisis
   date: 2026-11
@@ -789102,46 +788900,6 @@ papers:
     a more meaningful part of the customer journey. How Beten UK Supports Digital
     Signage Projects Choosing a digital signage provider involves more than selec
   venue: Zenodo (CERN European Organization for Nuclear Research)
-- title: 'UKRAINE`S ADVERTISING MARKET AMIDST TRANSFORMATION: CURRENT STATE AND DEVELOPMENT
-    TRENDS'
-  date: 2026-11
-  url: https://doi.org/10.30838/ep.218.388-395
-  category: digital-marketing
-  subcategory: empirical
-  authors:
-  - Iryna Horodniak
-  - Yuliia Hnativ
-  abstract: 'In today’s world, advertising is one of the most important tools for
-    business success. This is especially true for Ukraine where the advertising market
-    has changed a lot in recent years because of the war, economic problems and fast
-    digital growth. These changes make it hard to understand the market using only
-    old and general economic methods. The aim of this article is to study the current
-    state and development trends of the Ukrainian advertising market, using both economic
-    and structural analysis. The article uses several research methods: the economic-statistical
-    method to calculate the elasticity of the advertising market in relation to household
-    income (the median of annual elasticities in constant 1999 prices for 2001-2021
-    as household data after 2021 are unavailable), the comparative method to compare
-    Ukraine’s market with world and European markets and PEST analysis to study political,
-    economic, social and technological factors. The results show that the advertising
-    market reacts more strongly that household consumption to changes in income (the
-    median annual elasticity is 2,83 versus 0,64) and its largest declines coincide
-    with crisis periods. The study also shows that crisis period, such as 2009, 2014,
-    2020 and 2022, were accompanied by a faster move of advertising budgets from traditional
-    media, such as TV and print to digital channels. The PEST analysis outlines the
-    context of these changes: the war and new media laws, currency devaluation and
-    dependence on foreign platforms such as Google and Meta, changes in consumer behaviour
-    and the growth of new technologies like CTV and programmatic advertising, together
-    with new risks from AI search tools. A comparison with European countries shows
-    that Ukraine follows the same digital trends as other markets but at a much faster
-    speed. The scientific novelty of the article lies in the use of yearly elasticity
-    in constant prices instead of one general correlation coefficient, which makes
-    it possible to trace how the market’s reaction to economic shocks changes from
-    year to year, and in the combination of elasticity analysis with PEST analysis
-    to explain the causes of structural change. The results can be useful for advertisers
-    when they plan budgets during crises, for regulators when they think about the
-    market’s dependence on foreign platforms, and for future researchers who study
-    the Ukrainian advertising market.'
-  venue: Economic scope
 - title: 'BRIDGING THE GAP: CRITICAL RESEARCH NEEDS IN AI-POWERED MARKETING'
   date: 2026-11
   url: https://doi.org/10.5281/zenodo.25183669
@@ -789595,44 +789353,6 @@ papers:
     capacity-building programmes and incentives for digital adoption are recommended
     to strengthen the sector’s contribution to urban economic development.
   venue: East African Journal of Business and Economics
-- title: The mediating role of brand attitude in the relationship between influencers
-    marketing on social media and purchase intention in Saudi Arabia
-  date: 2026-12
-  url: https://doi.org/10.24200/jonus.vol12iss1pp37-59
-  category: social-media
-  subcategory: empirical
-  authors:
-  - Lojaina Alnakar
-  - Marhana Mohamed Anuar
-  abstract: 'Background and Purpose: Social media marketing has become a crucial strategy
-    for restaurants seeking to attract and retain customers in a competitive environment.
-    Among the various digital marketing tools, influencer marketing has emerged as
-    a powerful approach for shaping consumer attitudes and driving purchase behaviour.
-    However, despite its widespread adoption, there is limited empirical understanding
-    of how influencer characteristics affect consumer responses in the restaurant
-    context. Grounded in the Stimulus-Organism-Response (S-O-R) framework, this study
-    aims to examine how influencer trustworthiness, expertise, and homophily influence
-    consumers’ brand attitude and purchase intention in Saudi Arabia’s casual dining
-    sector. It further explores the mediating role of brand attitude in these relationships.
-    Methodology: Data were collected through an online survey targeting active social
-    media followers of casual dining restaurants in Saudi Arabia. A total of 343 valid
-    responses were obtained using purposive sampling. The data were analysed using
-    Partial Least Squares Structural Equation Modelling (PLS-SEM) with bootstrapping
-    to test direct and mediating relationships among the study variables. Findings:
-    Results reveal that influencer trustworthiness and expertise significantly enhance
-    brand attitude and purchase intention, while homophily does not have a significant
-    direct effect on purchase intention. Brand attitude positively influences purchase
-    intention and mediates the effects of all three influencer attributes on purchase
-    intention. Contributions: This study contributes to Stimuli-Organism-Response
-    (S-O-R) framework by clarifying how specific influencer traits shape consumer
-    decision-making in restaurant contexts. Practically, it offers guidance for restaurant
-    marketers in selecting influencers and fostering favourable brand attitudes to
-    optimize social media marketing outcomes. Keywords: Social media influencers,
-    brand attitude, purchase intention, casual dining restaurants. Cite as: Alnakar,
-    L., & Mohamed Anuar, M. (2026). The mediating role of brand attitude in the relationship
-    between influencers marketing on social media and purchase intention in Saudi
-    Arabia. Journal of Nusantara Studies, 12(1), 37-59. http://dx.doi.org/10.24200/jonus.vol12iss1pp37-59'
-  venue: Journal of Nusantara Studies (JONUS)
 - title: The Influence of Social Media Marketing, Electronic Word of Mouth (E-WOM),
     and Brand Trust on Consumer Purchase Decisions on E-Commerce Platforms
   date: 2026-12
@@ -789954,38 +789674,6 @@ papers:
     include selecting influencers based on authenticity and brand fit, as well as
     managing transparent sponsorship disclosures.
   venue: International journal of business, economics & management
-- title: 'CONSUMER LOYALTY IN THE AGE OF ARTIFICIAL INTELLIGENCE (AI) AND SOCIAL COMMERCE:
-    THE ROLE OF PERSONALIZATION, TRUST AND CUSTOMER EXPERIENCE'
-  date: 2026-11
-  url: https://doi.org/10.67638/ajss.2026.v3.i3.023
-  category: social-media
-  subcategory: empirical
-  authors:
-  - Chukwuma Chrismacdonald Amaefule
-  - Chuka Uzoma Ifediora
-  abstract: Artificial intelligence and social commerce are changing consumer/customer
-    relationships through personalized recommendations, automated service and mediated
-    exchanges. This article looks at how personalization, trust and customer experience
-    jointly and seamlessly influence consumer loyalty, with implications for Nigerian
-    digital commerce. A conceptual review established Stimulus– Organism–Response,
-    Commitment–Trust Theory, Technology Acceptance, Customer Experience and Technology
-    Readiness theories as the theoretical framework. The review further identifies
-    perceived relevance and value as potential benefits of personalization, while
-    privacy concerns, and intrusiveness can undermine those benefits. Trust encompasses
-    evaluations of brands, digital platforms, sellers, creators, algorithms and data
-    practices. Customer experience connects individual technological encounters with
-    cumulative relationship evaluations. Social proof and community interaction are
-    the factors that shape credibility and willingness to maintain relationships.
-    The article proposes an integrated framework in which personalization and social
-    commerce influence loyalty through trust and customer experience, that is based
-    on transparency, perceived risk and technology readiness. A possible non-linear
-    relationship between personalization intensity and loyalty is advanced for empirical
-    testing. The article concludes that sustainable loyalty requires useful recommendations,
-    accountable data practices, authentic social signals and accessible human support.
-    Its contribution is conceptual integration rather than causal verification, providing
-    propositions and research priorities for longitudinal, experimental and contextually
-    grounded investigations in Nigeria.
-  venue: Alvan Journal of Social Sciences
 - title: 'When Signals Meet Preferences: How Social Commerce Marketing and Consumer
     Preferences Shape Purchase Intentions for Health Tourism Products'
   date: 2026-12
@@ -790283,29 +789971,6 @@ papers:
     in a complementary manner to enhance consumer purchase decisions on social commerce
     platforms.
   venue: 'SOSMANIORA: Jurnal Ilmu Sosial dan Humaniora'
-- title: The Effect of Brand Image, Shopping Lifestyle, Flash Sale & E-Wom on Impulse
-    Buying Among Tiktok Users
-  date: 2026-11
-  url: https://doi.org/10.24123/mabis.v2i3.1230
-  category: social-media
-  subcategory: measurement
-  authors:
-  - Claudea Mandasyari
-  - Rina Suthia Hayu
-  abstract: This study examines the effects of brand image, shopping lifestyle, flash
-    sale, and electronic word of mouth (e-WOM) on impulse buying among TikTok Shop
-    users in Indonesia. This investigation adopts a quantitative approach uilizing
-    purposive sampling. Data were collected from 300 TikTok Shop users through a structured
-    questionnaire and analyzed using Partial Least Squares Structural Equation Modeling
-    (PLS-SEM). The findings indicate that brand image, shopping lifestyle, flash sale,
-    and e-WOM have positive and significant effects on impulse buying. These conclusions
-    imply that impulse buying is influenced not only by promotional strategies but
-    also by consumers’ perceptions of brands, shopping- oriented lifestyles, and online
-    interpersonal communication. This investigation adds to the increasing collection
-    of research on social commerce by offering factual proof from the Indonesian TikTok
-    Shop context and offers real ramifications for marketers in developing effective
-    digital marketing strategies.
-  venue: University of Bengkulu Scholar Repository (University of Bengkulu)
 - title: PENGARUH PROMOSI DAN USER GENERATED CONTENT TERHADAP KEPUTUSAN PEMBELIAN
     PRODUK GLAD2GLOW DI TIKTOK SHOP (Studi pada Gen Z di Kota Medan)
   date: 2026-12
@@ -791501,7 +791166,7 @@ papers:
     and Consumer Engagement on Social Media, and the Moderating Role of Nostalgia
     Proneness'
   date: 2026-12
-  url: https://pssperspectives.com/index.php/06/article/view/718
+  url: https://doi.org/10.5281/zenodo.25187807
   category: consumer-behavior
   subcategory: empirical
   authors:
@@ -793477,44 +793142,6 @@ papers:
     and offering both a conceptual vocabulary and empirical foundation for understanding
     customer experience in the emerging metaversal economy.
   venue: Bond University Research Portal (Bond University)
-- title: МАРКЕТИНГОВІ МЕХАНІЗМИ ФОРМУВАННЯ ЦИФРОВИХ ЕКОСИСТЕМ ПІДПРИЄМСТВ ІНФОРМАЦІЙНО-КОМУНІКАЦІЙНИХ
-    ТЕХНОЛОГІЙ
-  date: 2026-12
-  url: https://economicspace.pgasa.dp.ua/article/view/384755
-  category: cx-retail
-  subcategory: theory
-  authors:
-  - Олена Нагорна
-  - Вікторія Стадник
-  - Vitalii Nahornyi
-  abstract: The article substantiates marketing mechanisms for the formation of digital
-    ecosystems of ICT enterprises as a coordinated set of methods, tools and procedures
-    that enable the identification of customer needs, the development of joint value
-    propositions, the engagement of participants and the maintenance of their interaction.
-    Combining a structural approach to ecosystem organisation with the customer journey
-    concept made it possible to systematise the diagnostic, design, coordination,
-    communication, incentive, and control-and-correction functions of these mechanisms.
-    Their implementation involves aligning the marketing activities of the enterprise
-    acting as the ecosystem orchestrator and its partners, exchanging information,
-    and using customer feedback. A methodological approach is proposed for assessing
-    the relationship between the personalisation of marketing communications, the
-    development of partnership programmes, and cross-service customer engagement.
-    The outcome indicator is defined as the proportion of active customers who, during
-    the specified period, used at least two interconnected services provided by different
-    ecosystem participants. Establishing common criteria for customer activity, service
-    interconnectedness, the observation period, and the avoidance of duplication provides
-    a methodological basis for the comparability of calculations. The application
-    of two-way analysis of variance makes it possible to examine differences in the
-    indicator across the levels of both marketing factors and to assess their interaction.
-    The application of the calculation procedure demonstrated the possibility of identifying
-    statistically significant differences in cross-service engagement across different
-    levels of communication personalisation; however, it did not confirm a synergy
-    between the specified mechanisms or establish a causal effect on the formation
-    of a digital ecosystem. Prospects for further research are associated with refining
-    the operation of the marketing mechanism for the formation of digital ecosystems
-    by taking into account profitability, customer acquisition costs, and the sustainability
-    of partner relationships.
-  venue: Scientific periodicals of Ukraine
 - title: 'From Digital Footprints to Managerial Action : An Integrative Conceptual
     Framework for Combining Web Analytics and Social Media Analytics'
   date: 2026-12
@@ -795064,54 +794691,6 @@ papers:
     with AI technologies. The changing nature of the skills required by marketers
     is also highlighted.
   venue: Aaltodoc (Aalto University)
-- title: ПСИХОЛОГІЧНІ МЕХАНІЗМИ УПРАВЛІННЯ МАРКЕТИНГОВОЮ ДІЯЛЬНІСТЮ ІТ-КОМПАНІЙ
-  date: 2026-12
-  url: https://economicspace.pgasa.dp.ua/article/view/384040
-  category: ai-marketing
-  subcategory: empirical
-  authors:
-  - Євгеній Лісений
-  - Ерік Ранасінгхе
-  - Поліна Зеленіна
-  abstract: The IT services market is undergoing continuous changes associated with
-    technological development, the increasing availability of digital solutions, and
-    growing competition among service providers. These developments require IT companies
-    to reconsider their marketing practices and pay closer attention to the behaviour
-    and expectations of potential customers. When selecting an IT service provider,
-    clients consider not only the technical characteristics of a proposed solution
-    but also previous project experience, business reputation, contractual conditions,
-    and the expected benefits and risks of cooperation. The increasing application
-    of artificial intelligence in marketing communications creates additional challenges
-    related to customer trust, personal data protection, and the perception of automated
-    interaction. Therefore, examining psychological mechanisms within the marketing
-    management system of IT companies remains a relevant research issue. The study
-    aims to identify the main psychological mechanisms influencing customer decisions
-    in the IT services market and substantiate approaches to their integration into
-    marketing management. The research distinguishes between psychological mechanisms,
-    marketing instruments, and behavioural outcomes. The main psychological mechanisms
-    include information interpretation, assessment of expected value and perceived
-    risk, trust formation, and motivation for further interaction. Based on the review
-    and comparison of academic approaches, a psychological model illustrating the
-    relationships between these mechanisms, marketing instruments, and customer behavioural
-    responses is developed. A sequence of managerial actions for incorporating psychological
-    mechanisms into marketing activities is also proposed. It includes setting marketing
-    objectives, identifying customer needs and psychological barriers, selecting appropriate
-    marketing instruments, evaluating results, and adjusting managerial decisions.
-    Particular attention is paid to the distinction between psychological and marketing
-    performance indicators. Artificial intelligence and personalisation are considered
-    marketing instruments rather than independent psychological mechanisms. International
-    research findings are examined to identify customer attitudes towards personalisation,
-    data protection, and automated interaction. Selected marketing approaches of Ukrainian
-    and international IT companies are compared through theoretical and analytical
-    generalisation rather than a representative company-level study. Statistical data
-    on Ukrainian computer services exports during 2013–2025 are analysed to characterise
-    the economic conditions of marketing activities. The practical significance of
-    the study lies in providing a framework for selecting and adjusting marketing
-    instruments according to customer needs, perceived barriers, and stages of cooperation.
-    The proposed models are conceptual and require further empirical validation, particularly
-    in the B2B segment of the IT services market.
-  venue: 'The Scientific Issues of Ternopil Volodymyr Hnatiuk National Pedagogical
-    University. Series: pedagogy'
 - title: 'Cheap Signals, Costly Trust: Employer Brand Authenticity in AI-Mediated
     Employment Markets'
   date: 2026-12
@@ -796518,46 +796097,6 @@ papers:
     customer engagement to increase sales and improve the bank's digital marketing
     efficiency to support return on investment.
   venue: The International Journal of Humanities & Social Studies
-- title: DIGITAL MARKETING AS A TOOL FOR ENHANCING THE COMPETITIVENESS OF TOURISM
-    AND HOSPITALITY ENTERPRISES
-  date: 2026-10
-  url: https://doi.org/10.30838/ep.218.78-88
-  category: digital-marketing
-  subcategory: framework
-  authors:
-  - Наталя Онищук
-  - Kateryna Antoniuk
-  - Алла Лук’янець
-  abstract: 'The aim of the article is to substantiate and test an approach to optimising
-    customer acquisition based on the formulation of a linear programming problem
-    as a tool for creating the prerequisites for enhancing the competitiveness of
-    tourism and hospitality enterprises. The results of the study have made it possible
-    to consider digital marketing in tourism and hospitality enterprises not only
-    as a set of promotional tools, but also as an object of quantitative management,
-    within which the effectiveness of target actions can be mathematically substantiated.
-    Of particular value is that the proposed approach shifts the focus of digital
-    marketing from selecting a single “best” digital channel towards the controlled
-    optimisation of customer acquisition under specified budget constraints for digital
-    channels, taking into account resource limitations and expected performance. A
-    methodologically important result was the effective integration, within a single
-    linear programming optimisation framework, of the digital channel, the type of
-    hotel, restaurant or tourism service, and the economic value generated by an acquired
-    customer. This makes it possible to adapt the optimisation criterion to the specific
-    managerial objective of an enterprise, taking into account the variability of
-    target objectives, which may range from maximising the number of target actions
-    to maximising the expected economic outcome. Accordingly, the model can be applied
-    not only to improve the efficiency of marketing resource utilisation, but also
-    to strengthen digital presence and support customer acquisition across individual
-    types of services. The application of the proposed optimisation framework to the
-    case of Hotel Star demonstrated that it enables: (i) the identification of excess
-    budget allocated to individual digital channels that, given the specified parameters,
-    is not utilised to achieve the optimal outcome; and (ii) the determination of
-    binding budget constraints and the development of a quantitatively substantiated
-    digital promotion plan. At the same time, the resulting outcome should be interpreted
-    as the modelled potential for enhancing the enterprise’s competitiveness, since
-    the realisation of this potential depends on actual demand, accommodation capacity,
-    conversion rates, pricing policy and other factors.'
-  venue: Economic scope
 - title: 'ADAPTING TO CHINESE TOURIST DIGITAL BEHAVIORS: CASE OF DIGITAL MARKETING
     PRACTICES OF A VIETNAMESE TOURISM SME'
   date: 2026-12
@@ -796658,37 +796197,6 @@ papers:
     of the program to work readiness and entrepreneurial orientation remains a potential
     benefit that was not directly measured and requires further longitudinal evaluation.'
   venue: 'ServeInnovate: Journal of Applied Community Engagement (SJACE)'
-- title: 'Between Preservation and Promotion: A Pentahelix-Informed Analysis of Digital
-    Marketing and Heritage Tourism Governance in Kota Lama Semarang'
-  date: 2026-12
-  url: https://doi.org/10.29303/intour.v5i2.3315
-  category: digital-marketing
-  subcategory: framework
-  authors:
-  - Witantri
-  - Tuwuh Adhistyo Wijoyo
-  abstract: This study examines how digital marketing and stakeholder governance shape
-    the development of Kota Lama Semarang as a heritage tourism destination, particularly
-    in balancing destination promotion and heritage preservation. Guided by the 4A
-    destination framework, collaborative governance, and a pentahelix-informed perspective,
-    the study employed an interpretive qualitative case-study design. Data were collected
-    through semi-structured in-depth interviews with eight purposively selected informants
-    representing the city government, local tourism management organisation, heritage
-    tour guides, and micro, small, and medium enterprises (UMKM), complemented by
-    non-participant observation and documentary analysis. Data were analysed using
-    the interactive model of Miles, Huberman, and Saldaña through data condensation,
-    data display, and conclusion drawing and verification. The findings indicate that
-    Kota Lama has strong attraction, accessibility, and amenity components, while
-    institutional capacity remains comparatively weak. Digital visibility is substantial,
-    but official communication is irregular and predominantly one-directional, with
-    user-generated content and electronic word-of-mouth developing outside an integrated
-    destination communication system. Stakeholder collaboration is asymmetric, with
-    government and the management body occupying dominant coordinating roles, while
-    guides and UMKM have limited influence on strategic decision-making. The study
-    concludes that digital marketing and heritage preservation should be addressed
-    as interconnected governance tasks through stronger institutional capacity, stakeholder
-    participation, and coordinated digital narrative management
-  venue: International Journal of Tourism Business Research
 - title: Pengaruh Digital Marketing Dan Customer Experience Terhadap Repurchase Intention
     Melalui Customer Satisfaction Pada Konsumen Point Coffee
   date: 2026-12
@@ -798933,36 +798441,6 @@ papers:
     advance research on responsible tourism attractions and offer practical guidance
     for destination marketers.
   venue: Advances in Hospitality and Tourism Research (AHTR)
-- title: KONSEP KONSUMSI DALAM PERSPEKTIF FILSAFAT EKONOMI ISLAM DAN RELEVANSINYA
-    TERHADAP PERILAKU MASYARAKAT MODERN
-  date: 2026-10
-  url: https://doi.org/10.61722/jssr.v4i6.13190
-  category: consumer-behavior
-  subcategory: framework
-  authors:
-  - Tia Aprilia
-  - Elma Fiisma Dalimunthe
-  - Shafa Azalia Putri
-  abstract: Consumption is an economic activity inseparable from human life. The development
-    of digital technology, social media, and e-commerce has shifted patterns of public
-    consumption. The convenience of online shopping facilitated by promotions, discounts,
-    flash sales, and lifestyle trends can drive individuals to consume goods and services
-    based not only on needs but also on desires. From the perspective of Islamic economic
-    philosophy, consumption is not merely about fulfilling material needs; it also
-    encompasses moral and spiritual dimensions. Islam establishes principles for consumption,
-    including the fulfillment of needs through items that are halal (permissible)
-    and tayyib (wholesome), the attainment of maslahah (public interest/well-being),
-    the maintenance of balance, and the prohibition of israf (excessiveness) and tabzir
-    (wastefulness). This article aims to analyze the concept of consumption within
-    the framework of Islamic economic philosophy and its relevance to contemporary
-    consumer behavior. The study employs a qualitative methodology, utilizing a literature
-    review approach that examines books, scholarly journals, and Islamic sources pertaining
-    to consumption. The findings indicate that the Islamic concept of consumption
-    remains highly relevant in addressing shifts in modern consumer behavior, as it
-    provides moral boundaries that ensure consumption activities are not driven solely
-    by the pursuit of material satisfaction, but also account for benefits, genuine
-    needs, responsibilities, and Islamic values.
-  venue: JOURNAL SAINS STUDENT RESEARCH
 - title: Environmental Ethics and Green Purchase Intention Among Urban Consumers
   date: 2026-12
   url: https://doi.org/10.84144/ijeee.vol.1.issue.01.010
@@ -799207,7 +798685,7 @@ papers:
   venue: Journal of Social and Economics Research
 - title: 'Sustainable Closed-Loop Supply Chains: A Systematic Literature Review'
   date: 2026-12
-  url: https://doi.org/10.21872/annual2026_15834
+  url: https://doi.org/10.5220/0014372400004055
   category: consumer-behavior
   subcategory: review
   authors:
@@ -800099,38 +799577,6 @@ papers:
     the development of the literature on marketing management, consumer behavior,
     financial technology management, brand management and customer retention management.
   venue: International Journal of Economics, Business and Innovation Research
-- title: ІНТЕГРАЦІЯ АЙТРЕКІНГУ ТА ПОВЕДІНКОВОЇ АНАЛІТИКИ В МАРКЕТИНГОВИХ ДОСЛІДЖЕННЯХ
-  date: 2026-12
-  url: https://economicspace.pgasa.dp.ua/article/view/384444
-  category: consumer-behavior
-  subcategory: empirical
-  authors:
-  - Tetiana Ilchenko
-  - Людмила Квасова
-  abstract: This article examines the methodological foundations for integrating eye
-    tracking, and behavioral analytics into marketing research on consumer behavior.
-    The relevance of the topic stems from the need to explain the relationships between
-    the perception of advertising messages, interaction with digital interfaces, and
-    subsequent consumer actions. Metrics such as views, click-throughs, time spent
-    on a page, and completed purchases describe behavioral outcomes but do not, by
-    themselves, reveal the underlying causes. The same action may reflect interest,
-    difficulty finding information, misunderstanding of an offer’s terms, or the influence
-    of external circumstances. This supports the rationale for comparing multiple
-    data sources, provided that the meaning of each measurement is clearly defined.
-    The article distinguishes among measures of visual orienting, brain electrical
-    activity, subjective evaluations, and actual behavior. It outlines the potential
-    uses of time to first fixation, viewing duration within areas of interest, gaze
-    revisits, and transitions between message elements. It emphasizes that the visual
-    salience of an advertising element does not constitute direct evidence of a positive
-    attitude or willingness to purchase a product. EEG interpretation is proposed
-    to be grounded in the specific experimental task, signal characteristics, and
-    alternative explanations for observed differences. Particular emphasis is placed
-    on avoiding the equation of a neurophysiological response with a specific emotion
-    or a future sale. The article considers comparing findings across measurement
-    channels, combining features within a single model, and combining predictions
-    from separate models. The choice of integration method should reflect the research
-    objective, data structure, and resource constraints.
-  venue: Scientific periodicals of Ukraine
 - title: 'Commodifying the Female Body: Visual Hierarchy in Super Angka Crossword
     Puzzle Book Covers of the 1990s'
   date: 2026-12
@@ -800560,40 +800006,6 @@ papers:
     [RSS] + Apex) + Selective Back-Doors + Seat Prestige ------>Integrity of (P +
     R + R) & Sustainable Growth'
   venue: Zenodo (CERN European Organization for Nuclear Research)
-- title: Optimizing Luxury Supply Chains while Preserving Prestige under Brand Equity
-    and Sustainability Constraints
-  date: 2026-12
-  url: https://doi.org/10.21872/annual2026_17214
-  category: brand
-  subcategory: framework
-  authors:
-  - Bita Alimohammadi
-  - Amarnath Banerjee
-  - Bimal Nepal
-  abstract: 'Luxury brands face an operational paradox: the need to remain profitable
-    while preserving brand exclusivity and responding to sustainability pressures.
-    Traditional supply chain strategies often fall short here, where overproduction
-    can dilute prestige and underproduction risks unmet demand. This study proposes
-    a novel analytical framework to support end-to-end supply and inventory decision-making
-    in luxury supply chains, focusing on the management of unsold inventory. The luxury
-    context also features distinct customer demand segments and behaviors that shape
-    responses to scarcity, discounting, and secondary markets. While traditional inventory
-    models optimize financial metrics, they often overlook how actions like discounting,
-    recycling, or destruction impact long-term brand value. Here, we integrate brand
-    equity dynamics into supply chain decision-making, thereby bridging the gap between
-    marketing and operations. It also contributes to sustainability by incorporating
-    product disposition levers such as buy-back, donation, and destruction, each with
-    its own cost and brand image implications. The problem is formulated as a multi-period
-    decision framework where the actions influence short-term profit and evolving
-    brand perception. To address computational complexity, smaller instances are modeled
-    as a two-stage stochastic program and solved with decomposition algorithms, while
-    larger instances are tackled via a hybrid simulation–optimization approach that
-    combines policy search with rolling-horizon control. Results are benchmarked against
-    comparable studies. The model provides policy insights such as optimal overproduction
-    levels and thresholds for initiating secondary market or disposal strategies.
-    This work has implications for theoretical and managerial practice in luxury supply
-    chain management by balancing exclusivity, sustainability, and profitability.'
-  venue: IISE Annual Conference & Expo
 - title: 'LANGUAGE, VISUALS, AND INSTITUTIONAL BRANDING: A MULTIMODAL DISCOURSE ANALYSIS
     OF SELECTED PRIVATE UNIVERSITIES IN LAHORE'
   date: 2026-12
@@ -800747,47 +800159,6 @@ papers:
     domain-specific expanded criteria set are feasible for high-stakes luxury procurement
     decisions.
   venue: Journal of Hospitality and Tourism Insights
-- title: Moderating effect of governance policies between strategic human resource
-    management practices and organizational performance of halal food manufacturing
-    in Malaysia
-  date: 2026-12
-  url: https://doi.org/10.24200/jonus.vol12iss1pp20-36
-  category: brand
-  subcategory: framework
-  authors:
-  - Siti Nurul Husna Omar
-  - Azlinzuraini Ahmad
-  - Sarina Ismail
-  abstract: 'Background and Purpose: In Malaysia, the process of positioning halal-branded
-    products internationally has challenges in enhancing the performance and management
-    of halal food manufacturers. This underscores the necessity of integrating human
-    resources, strategic management, and governance policies (PTU) to enhance performance
-    while remaining competitive in the sector. This paper addresses the connection
-    between Strategic Human Resource Management (SHRM) as well as organization performance
-    based on the governance policy as a moderating variable in enhancing halal awareness
-    among the food manufacturers Methodology: The study utilized a quantitative design,
-    as it was based on the Resource-Based View (RBV) as well as Institutional Theory
-    (IT), which required gathering data from 265 respondents in Malaysian companies
-    producing halal-certified food via purposive sampling. Statistical analysis was
-    performed descriptively and inferentially using SPSS and SmartPLS 4 software.
-    Findings: The evaluation indicates that both SHRM and governance policy exert
-    a substantial influence on organizational performance (OPERF). However, the policy
-    of governance fails to significantly influence the connection between SHRM as
-    well as performance. These findings indicate the relevance of measures to improve
-    governance, development of halal talents, and SHRM practices within the halal
-    food sector. Contributions: As educators and policymakers, there is a need to
-    inculcate a combination of halal governance principles and SHRM frameworks into
-    curriculum and training programs. This provides food manufacturers with knowledge
-    and expertise to abide by regulatory frameworks and increase competitiveness in
-    the global arena. The paper contains important insights for the stakeholders as
-    it highlights the strategic nature of SHRM and PTU in enhancing a sustainable
-    and competitive halal ecosystem. Keywords: Governance policies (PTU), strategic
-    human resource management (SHRM), organizational performance (OPERF), halal food
-    manufacturing, Malaysia. Cite as: Abdul Malek, J., Lim, S., & Tahir, Z. (2026).
-    Moderating effect of governance policies between strategic human resource management
-    practices and organizational performance of halal food manufacturing in Malaysia.
-    Journal of Nusantara Studies, 12(1), 20-36. http://dx.doi.org/10.24200/jonus.vol12iss1pp20-36'
-  venue: Journal of Nusantara Studies (JONUS)
 - title: 'Summary of: BITNIST™: CYBER/NON-CYBER SECURITY & REGULATORY FRAMEWORK —
     Pre-NIST CSF 1.0 to CSF 2.0 & Beyond; Prior Art-in-Commerce, Convergence & Continual
     Improvement — A Systems-Level & Systems-Learning Path'
@@ -801687,17 +801058,6 @@ papers:
     knowledge dissemination rather than open conversational dialogue.
   venue: The International Islamic University Malaysia Repository (The International
     Islamic University Malaysia)
-- title: 'DIGITAL STRATEGIES FOR VISIBILITY AND BRAND POSITIONING IN EMERGING ELECTRONIC
-    MUSIC LABELS: A CASE STUDY OF 240'
-  date: 2026-10
-  url: https://burjcdigital.urjc.es/items/5197870c-1884-4f1b-8446-a3089d46140a/request-a-copy?bitstream=39bdfc08-5a44-4547-9c15-85a4103d4cf1
-  category: brand
-  subcategory: case-study
-  authors:
-  - Miguel Sánchez Caballero
-  abstract: 'Trabajo Fin de Grado leído en la Universidad Rey Juan Carlos en el curso
-    académico 2026/2027. Directores/as: Cristina Pérez Rico'
-  venue: BURJC Digital (King Juan Carlos University)
 - title: A SUSTAINABILITY BRANDING ATTEMPT THROUGH INTERNATIONAL RECOGNITION AND EXHIBITION
     (A STUDY CASE OF LABDANATION FASHION WEEK, SIRA VILLAGE)
   date: 2026-12

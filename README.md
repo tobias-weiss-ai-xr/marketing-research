@@ -108,29 +108,29 @@ This repo is designed to be driven by coding agents (OpenCode, Claude Code, …)
 
 ## 📊 Corpus Statistics
 
-**30,108 papers** across **11 categories**.
-Sources: **arXiv** 1520 (5%) · **DOI** 24473 (81%) · **Other** 4115 (14%).
+**30,601 papers** across **11 categories**.
+Sources: **arXiv** 1523 (5%) · **DOI** 24862 (81%) · **Other** 4216 (14%).
 Full paper list: [GitHub Pages site](https://tobias-weiss-ai-xr.github.io/marketing-research).
 
 ### Top categories
 
 | Category | Papers | Recent | |
 |----------|--------|--------|-
-| AI & Marketing | **6019** | 3877 | ████████████ |
-| Social Media & Creator Marketing | **4470** | 2581 | █████████░░░ |
-| Digital & Performance Marketing | **4158** | 2411 | ████████░░░░ |
-| Surveys, Trends & Meta-Studies | **3411** | 2478 | ███████░░░░░ |
-| Consumer Behavior & Psychology | **3117** | 2045 | ██████░░░░░░ |
-| Brand Strategy & Management | **3092** | 2085 | ██████░░░░░░ |
-| Customer Experience, Omnichannel & Retail | **2442** | 1527 | █████░░░░░░░ |
-| Content & Storytelling | **1236** | 660 | ██░░░░░░░░░░ |
-| Analytics, Attribution & Measurement | **993** | 554 | ██░░░░░░░░░░ |
+| AI & Marketing | **6142** | 4000 | ████████████ |
+| Social Media & Creator Marketing | **4553** | 2664 | █████████░░░ |
+| Digital & Performance Marketing | **4219** | 2472 | ████████░░░░ |
+| Surveys, Trends & Meta-Studies | **3434** | 2501 | ███████░░░░░ |
+| Consumer Behavior & Psychology | **3192** | 2120 | ██████░░░░░░ |
+| Brand Strategy & Management | **3167** | 2160 | ██████░░░░░░ |
+| Customer Experience, Omnichannel & Retail | **2463** | 1548 | █████░░░░░░░ |
+| Content & Storytelling | **1254** | 678 | ██░░░░░░░░░░ |
+| Analytics, Attribution & Measurement | **1003** | 564 | ██░░░░░░░░░░ |
 | Data, Privacy & Cookieless Advertising | **717** | 365 | █░░░░░░░░░░░ |
-| B2B & Account-Based Marketing | **453** | 244 | █░░░░░░░░░░░ |
+| B2B & Account-Based Marketing | **457** | 248 | █░░░░░░░░░░░ |
 
 ## 📚 Paper list
 
-All **30108 papers** (grouped by category, subcategory and year) live in **[PAPERS.md](PAPERS.md)** — kept out of this README to keep it readable.
+All **30601 papers** (grouped by category, subcategory and year) live in **[PAPERS.md](PAPERS.md)** — kept out of this README to keep it readable.
 
 Browsable alternatives:
 
