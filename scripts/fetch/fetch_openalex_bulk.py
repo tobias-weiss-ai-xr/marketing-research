@@ -142,6 +142,12 @@ def classify_subcategory(title, abstract, keywords_rules=None):
                 return subcat
         # Fall back to first configured subcategory
         return keywords_rules[0][0] if keywords_rules else ""
+    # No keyword rules configured: fall back to the first declared
+    # subcategory id.  Never return "" here — validate_papers rejects
+    # empty subcategories (2026-12-18/21 incidents).
+    subs = research_config.get_subcategories(research_config.load_config())
+    if subs:
+        return subs[0]["id"] if isinstance(subs[0], dict) else subs[0]
     return ""
 
 
