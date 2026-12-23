@@ -25,6 +25,8 @@ on:
     - cron: '30 7 * * 1'          # Monday 07:30 UTC — weekly link audit
   workflow_dispatch:
   push:
+    branches: [main]              # only main (nightly) pushes; auto-fix branch
+                                  # pushes must NOT retrigger a fix loop
     paths:
       - 'papers.yaml'
       - 'repos.yaml'
@@ -73,7 +75,7 @@ jobs:
           case "$HEAD_MSG" in
             *"[auto-fix]") echo "loop guard: head commit is an auto-fix commit — skipping"; exit 0 ;;
           esac
-          python scripts/fix_broken_sources.py verify-sources.yaml --report verify-sources-report.json --push
+          python scripts/fix_broken_sources.py verify-sources.yaml --report verify-sources-report.json --push --branch ci/autofix
 
       - name: Final gate (fail on definitively-dead links)
         if: always() && steps.verify.outcome != 'skipped'
@@ -87,5 +89,7 @@ jobs:
             git config user.email "research-bot@users.noreply.github.com"
             git add verify-sources-cache.json
             git commit -m "ci: refresh link-verification cache"
-            git pull --rebase && git push
+            git fetch origin
+            git rebase origin/main || { git rebase --abort; }
+            git push origin HEAD:refs/heads/ci/autofix
           fi

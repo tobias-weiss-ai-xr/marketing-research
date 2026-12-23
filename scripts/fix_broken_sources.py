@@ -181,11 +181,19 @@ def git(repo: str, *args: str, check: bool = True) -> subprocess.CompletedProces
                           text=True, check=check)
 
 
-def push_with_retry(repo: str, attempts: int = 3) -> bool:
+def push_with_retry(repo: str, branch: str | None = None, attempts: int = 3) -> bool:
+    """Push HEAD to origin; with ``branch``, push to that branch name.
+
+    Single-writer main: CI auto-fixes push to a ``ci/autofix`` branch (never
+    main); the nightly research-runner lands it via _land_autofix. The
+    rebase base stays origin/main (or master) so the autofix branch stays
+    current with the corpus.
+    """
     base = ("origin/main" if git(repo, "rev-parse", "--verify", "origin/main",
                                    check=False).returncode == 0 else "origin/master")
+    target = f"HEAD:refs/heads/{branch}" if branch else "HEAD"
     for i in range(attempts):
-        if git(repo, "push", "origin", "HEAD", check=False).returncode == 0:
+        if git(repo, "push", "origin", target, check=False).returncode == 0:
             return True
         print(f"  push attempt {i + 1}/{attempts} failed — fetching + rebasing")
         if git(repo, "fetch", "origin", check=False).returncode != 0:
@@ -195,7 +203,7 @@ def push_with_retry(repo: str, attempts: int = 3) -> bool:
             git(repo, "rebase", "--abort", check=False)
             print("  rebase conflicted; giving up (a human should resolve)")
             return False
-    return git(repo, "push", "origin", "HEAD", check=False).returncode == 0
+    return git(repo, "push", "origin", target, check=False).returncode == 0
 
 
 # ----------------------------------------------------------------- pipeline
@@ -250,7 +258,10 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--dry-run", action="store_true",
                     help="print planned actions; change nothing")
     ap.add_argument("--push", dest="push", action="store_true", default=False,
-                    help="commit and push the fix")
+                    help="commit and push the fix (pushes to ci/autofix by default)")
+    ap.add_argument("--branch", default="ci/autofix",
+                    help="remote branch to push auto-fixes to (default: ci/autofix; "
+                         "single-writer main keeps the nightly as main's only writer)")
     ap.add_argument("--max-drop-ratio", type=float, default=0.02,
                     help="abort (exit 1) if more than this fraction of papers "
                          "would be dropped (protects against mass outages)")
@@ -422,7 +433,7 @@ def main(argv: list[str] | None = None) -> int:
     os.remove(msg_file)
 
     if args.push:
-        if push_with_retry(repo):
+        if push_with_retry(repo, branch=args.branch):
             print("pushed ✓")
             return 0
         print("push failed after retries — fix stays committed locally")
