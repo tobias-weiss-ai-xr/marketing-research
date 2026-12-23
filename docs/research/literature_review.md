@@ -1,7 +1,7 @@
 # Literature Review
 
 **Generated:** 2026-12-23  
-**Corpus:** 30,637 papers across 11 categories
+**Corpus:** 30,616 papers across 11 categories
 
 > Synthesis of the corpus. Category insights are grounded in title/abstract analysis of the papers themselves.
 
@@ -11,17 +11,17 @@
 
 | Rank | Category | Papers |
 |------|----------|--------|
-| 1 | AI & Marketing | 6151 |
-| 2 | Social Media & Creator Marketing | 4565 |
-| 3 | Digital & Performance Marketing | 4229 |
+| 1 | AI & Marketing | 6146 |
+| 2 | Social Media & Creator Marketing | 4558 |
+| 3 | Digital & Performance Marketing | 4223 |
 | 4 | Surveys, Trends & Meta-Studies | 3434 |
 | 5 | Consumer Behavior & Psychology | 3192 |
 | 6 | Brand Strategy & Management | 3167 |
 | 7 | Customer Experience, Omnichannel & Retail | 2463 |
-| 8 | Content & Storytelling | 1258 |
+| 8 | Content & Storytelling | 1256 |
 
 **Time span:** 1987–2026 (median year 2016)
-**Dominant aspects:** Empirical Studies (12356), Frameworks & Models (5367), Reviews & Surveys (5327)
+**Dominant aspects:** Empirical Studies (12345), Frameworks & Models (5365), Reviews & Surveys (5321)
 
 ---
 
@@ -32,14 +32,14 @@
 | Survey | 3434 | 2501 | 515 | +386% | 73% | 208.4 |
 | Brand | 3167 | 2160 | 552 | +291% | 68% | 180.0 |
 | Consumer Behavior | 3192 | 2120 | 592 | +258% | 66% | 176.7 |
-| Ai Marketing | 6151 | 4005 | 1277 | +214% | 65% | 333.8 |
+| Ai Marketing | 6146 | 4002 | 1275 | +214% | 65% | 333.5 |
 | Cx Retail | 2463 | 1548 | 529 | +193% | 63% | 129.0 |
-| Social Media | 4565 | 2671 | 978 | +173% | 58% | 222.6 |
-| Digital Marketing | 4229 | 2478 | 1002 | +147% | 59% | 206.5 |
-| B2B | 458 | 249 | 117 | +113% | 54% | 20.8 |
+| Social Media | 4558 | 2668 | 975 | +174% | 58% | 222.3 |
+| Digital Marketing | 4223 | 2476 | 999 | +148% | 59% | 206.3 |
+| B2B | 457 | 248 | 117 | +112% | 54% | 20.7 |
 | Analytics | 1003 | 564 | 276 | +104% | 56% | 47.0 |
 | Privacy Data | 717 | 365 | 212 | +72% | 51% | 30.4 |
-| Content Marketing | 1258 | 680 | 406 | +68% | 54% | 56.7 |
+| Content Marketing | 1256 | 679 | 405 | +68% | 54% | 56.6 |
 
 ---
 
@@ -76,7 +76,7 @@
 
 ### AI & Marketing (`ai-marketing`)
 
-**Corpus size:** 6151 papers
+**Corpus size:** 6146 papers
 
 **Recent papers:**
 
@@ -88,7 +88,7 @@
 
 ### Social Media & Creator Marketing (`social-media`)
 
-**Corpus size:** 4565 papers
+**Corpus size:** 4558 papers
 
 **Recent papers:**
 
@@ -100,7 +100,7 @@
 
 ### Digital & Performance Marketing (`digital-marketing`)
 
-**Corpus size:** 4229 papers
+**Corpus size:** 4223 papers
 
 **Recent papers:**
 
@@ -160,7 +160,7 @@
 
 ### Content & Storytelling (`content-marketing`)
 
-**Corpus size:** 1258 papers
+**Corpus size:** 1256 papers
 
 **Recent papers:**
 
@@ -196,7 +196,7 @@
 
 ### B2B & Account-Based Marketing (`b2b`)
 
-**Corpus size:** 458 papers
+**Corpus size:** 457 papers
 
 **Recent papers:**
 
