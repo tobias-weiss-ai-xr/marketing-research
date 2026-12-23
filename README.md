@@ -108,29 +108,29 @@ This repo is designed to be driven by coding agents (OpenCode, Claude Code, …)
 
 ## 📊 Corpus Statistics
 
-**30,601 papers** across **11 categories**.
-Sources: **arXiv** 1523 (5%) · **DOI** 24862 (81%) · **Other** 4216 (14%).
+**30,637 papers** across **11 categories**.
+Sources: **arXiv** 1523 (5%) · **DOI** 24892 (81%) · **Other** 4222 (14%).
 Full paper list: [GitHub Pages site](https://tobias-weiss-ai-xr.github.io/marketing-research).
 
 ### Top categories
 
 | Category | Papers | Recent | |
 |----------|--------|--------|-
-| AI & Marketing | **6142** | 4000 | ████████████ |
-| Social Media & Creator Marketing | **4553** | 2664 | █████████░░░ |
-| Digital & Performance Marketing | **4219** | 2472 | ████████░░░░ |
+| AI & Marketing | **6151** | 4005 | ████████████ |
+| Social Media & Creator Marketing | **4565** | 2671 | █████████░░░ |
+| Digital & Performance Marketing | **4229** | 2478 | ████████░░░░ |
 | Surveys, Trends & Meta-Studies | **3434** | 2501 | ███████░░░░░ |
 | Consumer Behavior & Psychology | **3192** | 2120 | ██████░░░░░░ |
 | Brand Strategy & Management | **3167** | 2160 | ██████░░░░░░ |
 | Customer Experience, Omnichannel & Retail | **2463** | 1548 | █████░░░░░░░ |
-| Content & Storytelling | **1254** | 678 | ██░░░░░░░░░░ |
+| Content & Storytelling | **1258** | 680 | ██░░░░░░░░░░ |
 | Analytics, Attribution & Measurement | **1003** | 564 | ██░░░░░░░░░░ |
 | Data, Privacy & Cookieless Advertising | **717** | 365 | █░░░░░░░░░░░ |
-| B2B & Account-Based Marketing | **457** | 248 | █░░░░░░░░░░░ |
+| B2B & Account-Based Marketing | **458** | 249 | █░░░░░░░░░░░ |
 
 ## 📚 Paper list
 
-All **30601 papers** (grouped by category, subcategory and year) live in **[PAPERS.md](PAPERS.md)** — kept out of this README to keep it readable.
+All **30637 papers** (grouped by category, subcategory and year) live in **[PAPERS.md](PAPERS.md)** — kept out of this README to keep it readable.
 
 Browsable alternatives:
 

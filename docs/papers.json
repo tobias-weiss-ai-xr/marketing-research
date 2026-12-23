@@ -404540,6 +404540,473 @@
       ],
       "abstract": "Music tourism research has concentrated on curated festivals in major cities of Asia, Europe and Latin America, leaving little understanding of how secondary cities in Africa, whose musical life is largely informal and community-rooted, can use music for destination branding. This exploratory study examined how institutional stakeholders perceive the contribution of music-based tourism to destination branding and tourism promotion in Sekondi-Takoradi, Ghana. A qualitative case-study design was used, with in-depth interviews conducted with five key informants from tourism, cultural, media and event-organising institutions, and the data were analysed thematically. Informants described a music-tourism resource that combined contemporary events (Made in Taadi, Taadi Fest), community traditions (masquerade, Ankos and brass-band performance, Kundum drumming and choral music) and home-grown artists, most of which visitors were described as experiencing as spectators rather than as active participants. Informants perceived music as contributing to the destination brand through three mechanisms: a season-based identity (\"December in Takoradi\"), artists acting as informal destination ambassadors, and locally produced musical narratives of place. They also perceived music as motivating visits, circulating destination content through radio and music videos, and generating income across hospitality, transport and informal trade, although these claims were not verified against visitor or business data. The informants were broadly positive about music's value and identified infrastructure, funding and coordination as the main constraints; these institutional views may not reflect those of visitors, residents, musicians or businesses. The study offers a tentative extension of process-based accounts of destination branding by suggesting how vernacular musical traditions and seasonal clustering may contribute to a distinctive brand without large curated festivals. It advances six propositions, to be assessed against local conditions, for secondary cities in Africa and the Global South that possess rich musical cultures but limited resources for mega-events",
       "venue": "International Journal of Research and Innovation in Social Science"
+    },
+    {
+      "title": "The Impact of Generative AI on Content Marketing",
+      "date": "2025-04",
+      "url": "https://doi.org/10.36348/sjef.2025.v09i04.006",
+      "category": "ai-marketing",
+      "subcategory": "empirical",
+      "authors": [
+        "Olawale C. Olawore",
+        "Taiwo R. Aiki",
+        "Oluwatobi J. Banjo"
+      ],
+      "abstract": "In the contemporary marketing landscape, visually engaging content has become indispensable. With the proliferation of communication devices and advancements in visual technology, companies are increasingly prioritizing visual materials. Simultaneously, artificial intelligence (AI) is emerging as a transformative force. Fusing visual content with AI is crucial for attracting and retaining customers; neglecting this integration in marketing strategies can lead to reduced market share.",
+      "venue": "Saudi Journal of Economics and Finance"
+    },
+    {
+      "title": "MARKETING 5.0: PERSONALIZATION, ETHICS AND ARTIFICIAL INTELLIGENCE IN CONSUMER BEHAVIOR",
+      "date": "2025-12",
+      "url": "https://doi.org/10.30838/ep.207.143-151",
+      "category": "ai-marketing",
+      "subcategory": "empirical",
+      "authors": [
+        "Ольга Петрівна Коротун",
+        "Daria Mazur",
+        "Julian Polovyi"
+      ],
+      "abstract": "The article offers a focused analysis of the concept of Marketing 5.0 as a new stage in the evolution of marketing, where technological advancement is integrated with humanistic and ethical principles. This paradigm shifts marketing from traditional customer orientation toward a data-driven, empathy-based system in which artificial intelligence (AI), big data, and automation augment rather than replace human decision-making. Marketing 5.0 is shown to rely on digital technologies, behavioral analytics, and responsible data practices to ensure transparent, ethical, and personalized brand–consumer interaction. The paper outlines the core conceptual components of Marketing 5.0, highlighting the convergence of personalization, digital ethics, and algorithmic responsibility. It introduces a ten-block analytical framework encompassing data architecture, personalization tools, behavioral and psychographic modeling, experimental and causal analysis, regulatory compliance, fairness and explainability, trust and consent design, multidimensional metrics, real-sector cases, and a roadmap for ethical implementation. The study demonstrates that the effectiveness of AI-driven marketing depends not only on algorithmic performance but also on data integrity, transparency of decisions, and trust between humans and intelligent systems. Emphasis is placed on model interpretability through LIME and SHAP, the importance of human-in-the-loop mechanisms, and adherence to GDPR, OECD, and NIST risk management guidelines. Evidence from retail, finance, and tourism confirms that ethical personalization enhances conversion, lifetime value, and emotional engagement while meeting fairness and privacy standards. The research concludes that Marketing 5.0 represents a new interdisciplinary paradigm combining technological precision with behavioral insight and ethical accountability. Its future lies in models that balance economic efficiency with social well-being, transforming AI into a tool of collaboration, transparency, and long-term consumer trust. These findings reinforce the growing role of responsible AI as a strategic foundation for sustainable marketing development in the digital economy.",
+      "venue": "Economic scope"
+    },
+    {
+      "title": "USE OF ARTIFICIAL INTELLIGENCE AND BIG DATA IN E-COMMERCE: PERSONALIZED MARKETING OF NETFLIX",
+      "date": "2025-12",
+      "url": "https://doi.org/10.30838/ep.208.82-91",
+      "category": "ai-marketing",
+      "subcategory": "framework",
+      "authors": [
+        "Yuliya Pereguda"
+      ],
+      "abstract": "The article is devoted to the analysis of the Big Data concept, consumer behavior analytics, and personalization in ecommerce using Netflix as a case study. It identifies the main directions of Big Data application in digital marketing, including the collection, integration, and processing of behavioral, transactional, sociodemographic, and content data that form the basis for building a unified user profile. The types of behavioral signals (active, passive, and latent consumption) are considered, along with the role of microinteractions and temporal patterns in determining user activity. The architecture of Netflix’s Big Data analytics is analyzed, including the use of distributed data storage systems (Apache Spark, Presto, Cassandra) and realtime stream processing technologies. It is shown that building a scalable analytical infrastructure enables personalized content recommendations and realtime marketing decisionmaking. The role of machine learning algorithms in individualizing user experience is highlighted, ranging from similaritybased filtering systems to hybrid neural models that account for cognitive and emotional behavioral markers. Special attention is given to dynamic personalization of marketing materials (adapting covers, trailers, and descriptions using Generative Adversarial Networks) as well as automated A/B/N testing aimed at improving LTV, CTR, and user retention. The paper discusses the risks and limitations of personalized marketing, including privacy concerns, algorithmic inertia, and the formation of “information bubbles.” It is noted that an effective personalization strategy requires balancing recommendation relevance and content diversity. In conclusion, the study emphasizes that the implementation of Big Data analytics and intelligent personalization systems creates prerequisites for sustainable business development in the global market, enhances user engagement, and provides competitive advantages. Practical recommendations are proposed to improve analytical infrastructure, optimize personalization algorithms, and increase the transparency of marketing decisions in a multichannel environment.",
+      "venue": "Economic scope"
+    },
+    {
+      "title": "ETHICAL CHALLENGES OF ALGORITHMIC PERSONALIZATION AND GENERATIVE ARTIFICIAL INTELLIGENCE IN THE DIGITAL MARKETING ENVIRONMENT",
+      "date": "2026-04",
+      "url": "https://doi.org/10.30838/ep.211.35-42",
+      "category": "ai-marketing",
+      "subcategory": "framework",
+      "authors": [
+        "Ольга Петрівна Коротун",
+        "Danylo Panasiuk"
+      ],
+      "abstract": "The article examines the ethical challenges associated with the use of algorithmic personalization and generative artificial intelligence in digital marketing. The rapid development of artificial intelligence technologies has significantly expanded the capabilities of digital platforms to collect and analyze large volumes of user data, enabling companies to implement highly personalized marketing strategies and automate the creation of advertising content. At the same time, the growing use of algorithmic marketing systems raises a number of ethical concerns related to transparency, fairness, and accountability of algorithmic decision-making processes. The purpose of the study is to identify the main ethical risks of algorithmic marketing technologies and to develop a conceptual model for assessing the ethical implications of algorithmic personalization and generative artificial intelligence in digital marketing. The methodological basis of the research includes general scientific methods of analysis, synthesis, systematization, and conceptual modeling. These methods made it possible to generalize theoretical approaches to the ethics of artificial intelligence and to analyze the main risks associated with the use of algorithmic technologies in marketing communications. The study identifies key ethical risks related to the use of algorithmic systems in digital marketing, including algorithmic bias, the formation of information “filter bubbles”, the potential manipulation of consumer behavior, and the generation of biased or misleading advertising content through generative artificial intelligence. Based on the results of the research, a conceptual model of ethical assessment of algorithmic marketing systems is proposed. The model demonstrates the interconnection between user data, algorithmic marketing tools, ethical principles of algorithm use, potential ethical risks, and mechanisms of ethical control. The practical significance of the study lies in the systematization of ethical risks of algorithmic marketing technologies and the identification of key mechanisms for ensuring responsible and ethical use of artificial intelligence in digital marketing. The proposed model can be used by researchers, digital marketing specialists, and technology developers to improve transparency, accountability, and ethical governance of algorithmic systems in the digital economy.",
+      "venue": "Economic scope"
+    },
+    {
+      "title": "BtoB Sales Processes and AI",
+      "date": "2026-01",
+      "url": "https://hal.science/halshs-05911828v1",
+      "category": "ai-marketing",
+      "subcategory": "empirical",
+      "authors": [
+        "Ulrike Mayrhofer",
+        "Lena Niederer"
+      ],
+      "abstract": "",
+      "venue": "HAL"
+    },
+    {
+      "title": "B2B Outbound Tools Pricing & BYOK Index 2026",
+      "date": "2026-12",
+      "url": "https://doi.org/10.23728/b2share.y4j7c-ped61",
+      "category": "b2b",
+      "subcategory": "empirical",
+      "authors": [
+        "ACA Research"
+      ],
+      "abstract": "Only 15.3% of 118 B2B outbound and prospecting tools document bring-your-own-key (BYOK) support in December 2026, while 75.4% document an MCP server for AI agents and 78.8% meter usage with credits. Median lowest advertised paid plan is $49/month. Covers cold email, LinkedIn automation, enrichment, verification, inbox infrastructure, sales engagement, AI SDR, and GTM tools (118 rows, 46 columns, source URLs & verbatim evidence snippets). Published by ACA Research (https://automatedclientacquisition.com). Canonical Zenodo archive: https://zenodo.org/records/25327590 (DOI: 10.5281/zenodo.25327590).",
+      "venue": "CDI B2Share"
+    },
+    {
+      "title": "UNCERTAINTY AVOIDANCE AND DIGITAL DIVIDE AMONG SALES AGENTS OF INTERNATIONAL INSURANCE FIRMS IN HANOI",
+      "date": "2025-03",
+      "url": "https://vjol-admin.dainv.online/hoabinh/article/view/109584",
+      "category": "ai-marketing",
+      "subcategory": "empirical",
+      "authors": [
+        "Thái Thanh Hà"
+      ],
+      "abstract": "This research presents an exploratory investigation of sales agents of international insurancefirms in Hanoi, aiming to understand the connection between the Uncertainty Avoidance (UA), asdiscussed by Hofstede (2024), and the digital divide identified by Jan van Dijk (2020). The surveyusing Google Form was administered to 246 Vietnamese sales agents to collect data for SPSSanalysis. The AMOS path diagram was then employed to test the hypotheses based on the conceptualmodel. The findings indicate that Uncertainty Avoidance negatively impacts the digital divide. Additionally, five other factors - Digital Usage, Digital Accessibility, Digital Affordability, DigitalSupport, and Digital Literacy - also influence the digital divide in various ways. Based on thesefindings, managerial implications are provided to help bridge the digital divide among sales agentsin international insurance firms in Vietnam. Limitations and future research are also recommendedto enrich this new field of study",
+      "venue": "Hoa Binh University Journal of Science and Technology"
+    },
+    {
+      "title": "Co-pilot to Auto-pilot: How Agentic AI Sales Agent Affordances Motivate Customers' Affordance Actualization Behavior in E-Commerce Platforms",
+      "date": "2026-12",
+      "url": "https://doi.org/10.31274/itaa.27334",
+      "category": "ai-marketing",
+      "subcategory": "empirical",
+      "authors": [
+        "Mohammed Siddique",
+        "Amrut Sadachar"
+      ],
+      "abstract": "",
+      "venue": ""
+    },
+    {
+      "title": "A STUDY ON THE EFFECT OF CHATBOTS ON CONSUMER PURCHASE INTENTION",
+      "date": "2025-08",
+      "url": "https://dergipark.org.tr/en/pub/sustainaera/article/1851786",
+      "category": "ai-marketing",
+      "subcategory": "framework",
+      "authors": [
+        "Merve Aydın",
+        "Ayben Ceyhan Günay"
+      ],
+      "abstract": "In recent years, virtual robots exhibiting human-like behavior have initiated a radical transformation in digital interaction, reshaping both consumer perception and brand communication. Chatbots are used in many areas, from FinTech (financial technology) to education. From an e-commerce perspective, chatbots offer significant advantages such as 24/7 access to consumers, simultaneous engagement with multiple customers, personalized recommendations, rapid feedback, and an easy user experience. This study examines the effects of AI-powered chatbots on consumer purchase intention within a theoretical framework. The research primarily addresses the concept of purchase intention; Following this, the historical development of chatbots, their classification, and their use, particularly in e-commerce, are explained. Based on current research in the literature, the impact of AI-based chatbots on consumer behavior is evaluated, and the role these technologies play in purchasing decisions is revealed. The findings highlight the growing importance of chatbots in digital marketing strategies and demonstrate that these tools are becoming an effective technology for guiding consumer decisions.",
+      "venue": "DergiPark"
+    },
+    {
+      "title": "Analyzing Chatbot Customer Experiences and Perceptions",
+      "date": "2025-04",
+      "url": "https://dergipark.org.tr/en/pub/ijhar/article/1686275",
+      "category": "ai-marketing",
+      "subcategory": "framework",
+      "authors": [
+        "Hüsna Çengeloğlu",
+        "Hatice Aydın"
+      ],
+      "abstract": "In the digitalizing world, rapidly changing consumer behaviors require companies and brands to make innovative decisions. This digital transformation has revealed the importance of the concept of \"customer experience\". The digital age makes consumers aware of a wide range of options and causes changes in behaviors. As a result, it has shown that companies need to review their new marketing strategies. In today's world where interaction with customers and real-time marketing are becoming more important, adopting digital smart systems supported by artificial intelligence has strategic importance for brands. Chatbots are at the forefront of these smart systems. Chatbots are dialogue-based computer programs that use messaging interfaces developed with artificial intelligence and can provide answers to consumer questions 24/7 within the framework of personalized marketing. This study mainly emphasizes the importance of chatbots. The aim of the study is to determine the chatbot experiences of customers belonging to generations Y and Z and the perceptions they have as a result. The need for technology and the experiential differences of these two different generations will shed light on how brands should determine their chatbot strategies. A total of 14 people from two different generations were interviewed to find answers to semi-structured questions. At the end of the study, the descriptive analysis method was used to analyze the data in categories. According to the results obtained; While Generation Y perceives the storage of user data by chatbots as a threat to privacy, it was concluded that Generation Z does not perceive any privacy threat against chatbots. In addition, while Generation Z finds the answers given by chatbots satisfactory, it was determined that the majority of Generation Y does not find the answers given by chatbots satisfactory. The biggest difference between the two generations is that Generation Z is more aware of the qualities of chatbots in Turkey and trusts chatbots compared to Generation Y.",
+      "venue": "DergiPark"
+    },
+    {
+      "title": "DIGITAL MARKETING: STRATEGIES, TOOLS AND APPLICATIONS",
+      "date": "2026-12",
+      "url": "https://doi.org/10.5281/zenodo.25475135",
+      "category": "digital-marketing",
+      "subcategory": "measurement",
+      "authors": [
+        "K.Pavithra Dr. D. Moorthy Dr.S.Dharchana Dr. M. Shobana"
+      ],
+      "abstract": "Preface Digital marketing has transformed the way organizations communicate with customers, build brands, promote products, and create long-term business relationships. The rapid growth of the internet, smartphones, social media, e-commerce platforms, digital advertising, and data-driven technologies has created a business environment in which digital presence has become an important component of marketing strategy. Organizations today need to understand not only traditional marketing principles but also the technologies, platforms, tools, and analytical approaches that support effective digital marketing. Digital Marketing: Strategies, Tools and Applications has been designed to provide a comprehensive understanding of the concepts, strategies, tools, techniques, and practical applications of digital marketing. The book connects fundamental marketing principles with contemporary digital practices and provides a structured approach to understanding how organizations can use digital channels to reach, engage, convert, and retain customers. The book begins with the foundations of digital marketing, introducing its meaning, evolution, scope, importance, and ecosystem. It explains the relationship between traditional and digital marketing and provides an understanding of digital marketing strategy and planning. These foundational concepts establish the basis for understanding the broader digital marketing environment. A major focus of the book is digital consumer behaviour. Understanding consumers in digital environments is essential for developing effective marketing strategies. The book examines digital consumers, online decision-making, customer engagement, customer journeys, digital touchpoints, and the factors that influence online buying behaviour. These concepts help readers understand how customers interact with brands across digital platforms. The book also examines the importance of websites and digital presence. Website design, user experience, landing pages, conversion optimization, responsive design, mobile-friendly marketing, website performance, and digital branding are discussed to demonstrate how organizations can develop an effective online presence. Search Engine Optimization (SEO) is another important area covered in the book. The discussion includes on-page SEO, technical SEO, off-page SEO, link building, local SEO, mobile SEO, and SEO performance measurement. These concepts provide readers with an understanding of how organizations can improve their visibility and discoverability through search engines. The book further explores content marketing, which has become an important component of modern digital communication.",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+    },
+    {
+      "title": "Digital Marketing as A Strategy to Increase Sales and Consumer Satisfaction",
+      "date": "2024-08",
+      "url": "https://dx.doi.org/10.61992/jiem.v6i2.104",
+      "category": "digital-marketing",
+      "subcategory": "review",
+      "authors": [
+        "Mayhilda Nitami",
+        "Rina Novi Yani",
+        "Firdaus Firdaus"
+      ],
+      "abstract": "The objective of this paper is to conduct a conceptual review of the literature studies that focus on the link between application-based digital marketing methods and the development of consumer satisfaction and sales. The study's findings indicate that digital marketing is a marketing strategy that capitalizes on the advancement of information and digital technology. Implementing this strategy in a business must consider various internal and external factors to determine the suitability and most appropriate digital marketing strategy for maximum results according to the set objectives. Online systems are not constrained by time, and they have the ability to determine the timing, audience, location, and duration of their marketing campaigns. This presents a significant opportunity for business growth. Digital marketing provides a plethora of engaging, practical, and limitless content, and digital technology enables business owners to quantify the impact of their content on sales. Additionally, business owners have the ability to visit an unlimited number of online platforms, such as social media, web pages, and other accounts, which can attract loyal customers and increase profits. This paper reviews conceptually based on literature studies on the relationship between application-based digital marketing strategies in expanding sales and customer satisfaction. For further research, we can examine the efficiency of implementing digital marketing strategies and the factors that influence them so that they can be input and recommendations for business actors or companies in implementing digital-based and internet-connected marketing systems so that they can increase consumer satisfaction.",
+      "venue": "Journal Informatic, Education and Management (JIEM)"
+    },
+    {
+      "title": "MODERN CHALLENGES AND INNOVATIVE TOOLS OF TARGETED ADVERTISING IN DIGITAL MARKETING",
+      "date": "2025-09",
+      "url": "https://doi.org/10.30838/ep.204.220-226",
+      "category": "digital-marketing",
+      "subcategory": "empirical",
+      "authors": [
+        "Mykhailo Oklander",
+        "Олександр Карандін"
+      ],
+      "abstract": "argeted advertising has become one of the most influential instruments in digital marketing, shaping the way companies compete, consumers make decisions, and technologies evolve. Recent research emphasizes that, while targeted advertising increases the precision of communication and improves conversion rates, it also raises complex challenges related to fairness, transparency, and personal data protection. For example, studies on competitive targeted advertising with price discrimination have shown that advertisers can increase their profitability by tailoring offers more precisely, yet such practices may create risks of unequal treatment of different consumer segments. Similarly, research on inter-platform competition indicates that the effectiveness of targeted advertising is not determined solely by technological capabilities but also by the structure of the market and the strategic positioning of competing firms. Another line of research highlights the growing role of social networks as ecosystems for advanced targeting. By leveraging platforms such as Twitter, advertisers are able to implement interest-driven targeting that reflects the needs of specific communities and urban audiences. At the same time, empirical findings suggest that gender differences in consumer attitudes toward social media advertising should not be ignored, as they can significantly affect campaign outcomes. These insights underline the importance of a nuanced approach to segmentation and personalization. Privacy concerns represent one of the most intensively studied areas in the field of targeted advertising. Mobile advertising in particular has been found to carry heightened risks, with potential threats to user privacy documented in recent surveys. Stakeholder-oriented studies on programmatic advertising have further emphasized the need for transparent governance of data flows and better mechanisms for user consent. Complementary research has analyzed systemic privacy threats in online advertising and identified protective approaches that could mitigate negative perceptions. Technological solutions have also been proposed, including blockchain-based data protection, privacy-aware frameworks for online targeting, and the application of machine learning models to better understand consumer attitudes toward behavioral advertising. Finally, strategic reviews of the marketing technology landscape underscore the growing importance of integrating targeted advertising with broader digital ecosystems. Marketing technology is increasingly viewed not as an isolated tool but as a foundation for future innovation, where advertising effectiveness must be aligned with ethical standards and sustainable business practices. In summary, the analysis of recent literature shows that targeted advertising should be considered simultaneously as a driver of competitive advantage and as a field that requires careful regulation and ethical oversight. While its potential to enhance marketing performance is undeniable, the long-term sustainability of targeted advertising will depend on balancing personalization with consumer rights and privacy expectations.",
+      "venue": "Economic scope"
+    },
+    {
+      "title": "INNOVATIVE ADVERTISING FORMATS IN THE SYSTEM OF MARKETING COMMUNICATIONS OF HoReCa ENTERPRISES",
+      "date": "2026-04",
+      "url": "https://doi.org/10.30838/ep.211.43-48",
+      "category": "digital-marketing",
+      "subcategory": "empirical",
+      "authors": [
+        "Tetiana Nezveshchuk-Kohut"
+      ],
+      "abstract": "The article explores theoretical, methodological and applied aspects of implementing innovative advertising formats within the system of marketing communications of HoReCa enterprises under conditions of digital economic transformation. It is substantiated that innovative advertising is evolving from a purely informational tool into a strategic instrument that ensures competitive differentiation, strengthens brand positioning and enhances long-term financial sustainability. The study systematizes contemporary approaches to defining advertising innovation through technological novelty, interactivity, personalization of communication and analytical measurability of results. Particular attention is paid to the sector-specific characteristics of HoReCa businesses, where customer experience, repeat visits and emotional engagement directly determine revenue generation and profitability dynamics. The paper emphasizes that innovative advertising formats, including digital menus, mobile applications, gamified loyalty programs, geolocation-based communication, augmented reality tools and integrated CRM-driven campaigns, create a multidimensional impact on consumer behavior. Unlike traditional one-way advertising models, innovative communication integrates into the customer journey and generates both short-term financial returns and long-term behavioral effects. In this context, the necessity of comprehensive economic assessment is justified, as innovation in advertising entails not only additional opportunities but also increased financial, technological and reputational risks. To ensure a holistic evaluation framework, the study proposes an integrated model of strategic effectiveness combining Return on Marketing Investment (ROMI), Customer Engagement Index (CEI), change in Customer Lifetime Value (ΔCLV) and Risk Index (RI). ROMI reflects short-term financial efficiency and the payback level of marketing expenditures. CEI captures the intensity and quality of consumer interaction with the brand. ΔCLV measures the accumulated long-term financial contribution of retained customers, while RI accounts for potential negative effects associated with innovation implementation. The weighted integration of these indicators into a unified Strategic Effectiveness Index allows adaptation of the model to specific managerial priorities and competitive conditions. Empirical findings confirm a statistically significant positive relationship between the level of advertising innovation and revenue growth, provided that innovative formats are systematically embedded in the overall marketing strategy. Enterprises demonstrating a high Innovation Index achieved substantially higher revenue increases compared to those relying on traditional communication tools. Moreover, the mediating role of CLV growth indicates that the economic impact of innovative advertising is largely strategic rather than purely operational. At the same time, elevated risk levels reduce the effectiveness of innovation, highlighting the importance of balanced managerial decision-making. The practical value of the proposed model lies in its applicability for advertising budget planning, comparative performance assessment and evidence-based marketing management in the HoReCa sector. The research contributes to the development of an economically grounded approach to evaluating innovative advertising, shifting managerial focus from intuitive decisions toward analytically justified strategic choices.",
+      "venue": "Economic scope"
+    },
+    {
+      "title": "Digital Advertising Impact On Sales Performance Of Gen Z In Indonesia E-Commerce",
+      "date": "2025-01",
+      "url": "https://doi.org/10.46729/ijstm.v6i5.1364",
+      "category": "digital-marketing",
+      "subcategory": "theory",
+      "authors": [
+        "Agung Wijoyo"
+      ],
+      "abstract": "This study investigates the impact of digital advertising effectiveness and contextual relevance on sales performance among Generation Z consumers in Indonesia’s e-commerce sector. The research aims to assess how persuasive clarity and message personalization jointly influence purchasing behavior within one of the fastest-growing digital economies in Southeast Asia. A quantitative survey method was employed, targeting 300 Generation Z respondents (aged 18–27) in the Greater Jakarta area who have experienced online advertising and subsequent purchases. Data were collected through structured questionnaires and analyzed using multiple regression with robustness checks to validate the findings. Measurement constructs included advertising effectiveness, advertising relevance, and sales performance, adapted from established marketing scales. The results show that both advertising effectiveness and advertising relevance significantly and positively affect sales performance, jointly explaining 66.5% of the variance in consumer purchase behavior. These findings confirm that personalized, persuasive, and contextually relevant digital ads are key drivers of Generation Z’s purchasing decisions. The study is limited to respondents from the Greater Jakarta area, which may affect the generalizability of results to other regions or age cohorts. Future research should examine moderating factors such as platform type, consumer trust, and ad fatigue, and extend the model to cross-country comparisons. For marketers and e-commerce firms, the study highlights the need to integrate persuasive ad design with contextual personalization. Effective strategies include leveraging influencer credibility, employing real-time analytics, and developing content that resonates with Gen Z’s lifestyle and values to maximize engagement and conversion. This research contributes to marketing theory by extending the AIDA model and the Theory of Planned Behavior to the context of Southeast Asian digital commerce. It provides novel insights into the combined role of advertising effectiveness and relevance, a dimension that remains underexplored in emerging markets, and offers actionable implications for data-driven, consumer-centered advertising strategies.",
+      "venue": "International Journal Of Science Technology & Management"
+    },
+    {
+      "title": "EVALUATING THE EFFECTIVENESS OF ADVERTISING AND PR CAMPAIGNS IN NEW MEDIA USING DATA ANALYTICS AND ARTIFICIAL INTELLIGENCE",
+      "date": "2026-12",
+      "url": "https://doi.org/10.32782/easterneurope.53-22",
+      "category": "digital-marketing",
+      "subcategory": "empirical",
+      "authors": [
+        "Alona Tanasiichuk",
+        "Анастасія Савчук",
+        "Dmytro Prynko"
+      ],
+      "abstract": "The article aims to substantiate an integrated approach to evaluating the effectiveness of advertising and PR campaigns in new media by combining communication objectives, digital metrics, and incremental economic outcomes. The relevance of the study stems from the need to distinguish between audiences’ digital activity, attribution results, and changes caused by communication efforts. The methods include a comparative analysis of the AIDA and DAGMAR hierarchy-of-effects models and the AMEC approach, structural and logical modelling, calculations of conversion rates and return on marketing investment, and scenario analysis. A methodological model is proposed to align campaign objectives, indicators, data sources, verification procedures, and managerial decision rules. A campaign measurement specification is developed to define the audience, expected change, observation period, control conditions, and responsible personnel. Requirements for reconciling data from advertising platforms, web analytics, and CRM systems, removing duplicate records, and accounting for product returns are systematised. A hypothetical example involving comparable treatment and control groups demonstrates the distinction between revenue attributed to advertising and incremental revenue generated by a campaign. Under the specified assumptions, the conversion rate increases by 1.5 percentage points, while ROMI reaches 20%. The economic break-even threshold is identified, and the sensitivity of the outcome to changes in conversion rates is demonstrated. The use of artificial intelligence to classify enquiries, analyse sentiment, and detect anomalies is substantiated, subject to error assessment and professional oversight. For PR, changes in understanding, trust, and audience relationships are proposed as evaluation dimensions aligned with campaign objectives. The practical value lies in providing a foundation for advertising and PR agencies to plan, evaluate, and adjust campaigns. The numerical values are illustrative and do not represent the performance of any specific enterprise; the approach requires empirical validation.",
+      "venue": "Eastern Europe: economy, business and management"
+    },
+    {
+      "title": "Evaluating the effectiveness of digital marketing tools for consumer behavior management: quantitative analysis and directions for improvement",
+      "date": "2026-12",
+      "url": "https://doi.org/10.36887/2415-8453-2026-4-82",
+      "category": "digital-marketing",
+      "subcategory": "empirical",
+      "authors": [
+        "Луо Хао"
+      ],
+      "abstract": "Digital marketing tools have become the primary mechanism through which companies influence consumer behavior; however, their effectiveness varies significantly by channel, and many businesses still allocate budgets without quantitative justification. This study quantitatively assesses the effectiveness of the main digital marketing tools used to influence consumer behavior and forms evidence-based recommendations to improve them in the digital environment. The study uses a systematic, comparative analysis of official industry statistics for 2020–2025 and empirically validated performance metrics, combined with economic-mathematical modeling: it calculates aggregate annual growth rates, efficiency ratios, a conversion funnel model, and a budget reallocation model, and synthesizes the results into a five-component management model. Based on the study’s findings, it integrates disparate industry benchmarks and consumer-behavior statistics into a single quantitative system for the first time. The study proposes a five-component model for managing consumer behavior based on digital marketing tools, in which trust and privacy management serves as a cross-sectoral component that addresses the identified “gap between expectations and trust”. The results provide companies, especially small and medium-sized businesses in emerging markets, with a quantitative basis for reallocating digital marketing budgets toward high-ROI tools and for institutionalizing the ongoing measurement of return on investment (ROI) for each tool; Six areas for improving the management of consumer behavior have been identified, each of which has an expected quantitative effect. Future research includes testing the proposed model with firm-level panel data, examining cross-cultural differences in consumer responses to digital marketing tools, and investigating the behavioral effects of using generative artificial intelligence in marketing communications. Keywords: digital marketing tools, consumer behavior management, personalization, marketing analytics, advertising effectiveness, email marketing, return on investment.",
+      "venue": "Ukrainian Journal of Applied Economics and Technology"
+    },
+    {
+      "title": "The skills gap in programmatic advertising: what waste and operational error cost, and what specialists change",
+      "date": "2026-12",
+      "url": "https://doi.org/10.5281/zenodo.25501432",
+      "category": "digital-marketing",
+      "subcategory": "review",
+      "authors": [
+        "Abhilash Venkatesh"
+      ],
+      "abstract": "Practitioner research article on the skills gap in programmatic advertising. It brings together public industry figures on waste and fraud with an ad operations view of setup, pacing, discrepancy, creative quality and supply chain problems, how the industry responds, the role of specialists, in-house against outsourced work, and a starting checklist. Desk review of public reports plus the author's professional view; no client data is used and it is not peer reviewed. The author leads AdOpsMind.com, which provides the services discussed. GEOAIPilot, a Secular Labs project, assisted with research, drafting and publication. Published by Secular Labs on behalf of AdOpsMind.com.",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+    },
+    {
+      "title": "UKRAINE`S ADVERTISING MARKET AMIDST TRANSFORMATION: CURRENT STATE AND DEVELOPMENT TRENDS",
+      "date": "2026-11",
+      "url": "https://doi.org/10.30838/ep.218.388-395",
+      "category": "digital-marketing",
+      "subcategory": "empirical",
+      "authors": [
+        "Iryna Horodniak",
+        "Yuliia Hnativ"
+      ],
+      "abstract": "In today’s world, advertising is one of the most important tools for business success. This is especially true for Ukraine where the advertising market has changed a lot in recent years because of the war, economic problems and fast digital growth. These changes make it hard to understand the market using only old and general economic methods. The aim of this article is to study the current state and development trends of the Ukrainian advertising market, using both economic and structural analysis. The article uses several research methods: the economic-statistical method to calculate the elasticity of the advertising market in relation to household income (the median of annual elasticities in constant 1999 prices for 2001-2021 as household data after 2021 are unavailable), the comparative method to compare Ukraine’s market with world and European markets and PEST analysis to study political, economic, social and technological factors. The results show that the advertising market reacts more strongly that household consumption to changes in income (the median annual elasticity is 2,83 versus 0,64) and its largest declines coincide with crisis periods. The study also shows that crisis period, such as 2009, 2014, 2020 and 2022, were accompanied by a faster move of advertising budgets from traditional media, such as TV and print to digital channels. The PEST analysis outlines the context of these changes: the war and new media laws, currency devaluation and dependence on foreign platforms such as Google and Meta, changes in consumer behaviour and the growth of new technologies like CTV and programmatic advertising, together with new risks from AI search tools. A comparison with European countries shows that Ukraine follows the same digital trends as other markets but at a much faster speed. The scientific novelty of the article lies in the use of yearly elasticity in constant prices instead of one general correlation coefficient, which makes it possible to trace how the market’s reaction to economic shocks changes from year to year, and in the combination of elasticity analysis with PEST analysis to explain the causes of structural change. The results can be useful for advertisers when they plan budgets during crises, for regulators when they think about the market’s dependence on foreign platforms, and for future researchers who study the Ukrainian advertising market.",
+      "venue": "Economic scope"
+    },
+    {
+      "title": "Sustainable development of consumer relationships in the online environment: trends and opportunities",
+      "date": "2025-03",
+      "url": "https://doi.org/10.52388/1812-2566.2024.2(101).06",
+      "category": "digital-marketing",
+      "subcategory": "empirical",
+      "authors": [
+        "Oxana Livitchi"
+      ],
+      "abstract": "In the context of accelerated digital transformation, online promotion of companies is becoming increasingly dependent on technology, relying on advanced tools and innovative approaches to attract and retain customers. This paper explores essential strategies and digital tools for optimizing company performance. Key concepts related to strategic decisionmaking and automation of promotional processes are analyzed, with a focus on AI-assisted solutions, social media promotion, and programmatic advertising. The research results highlight the importance of an integrated digital strategy and the use of a diversified set of innovative solutions, essential for success in the digital era and for building sustainable customer relationships.",
+      "venue": "Moldoscopie"
+    },
+    {
+      "title": "INFLUENCERS MARKETING AND SOCIAL MEDIA: STRATEGIES AND IMPACT ON SALES",
+      "date": "2025-06",
+      "url": "https://hdl.handle.net/10115/335117",
+      "category": "social-media",
+      "subcategory": "empirical",
+      "authors": [
+        "Maria Jiménez Peña"
+      ],
+      "abstract": "Trabajo Fin de Grado leído en la Universidad Rey Juan Carlos en el curso académico 2024/2025. Directores/as: Cristina Pérez Pérez",
+      "venue": "BURJC Digital (King Juan Carlos University)"
+    },
+    {
+      "title": "Marketing Law Aspects of Influencer Marketing : Applicability of the Marketing Act to Influencers' Marketing on Social Media, with Special Emphasis on Undisclosed Advertising",
+      "date": "2026-01",
+      "url": "https://urn.kb.se/resolve?urn=urn:nbn:se:uu:diva-576414",
+      "category": "social-media",
+      "subcategory": "empirical",
+      "authors": [
+        "Linn Åström"
+      ],
+      "abstract": "",
+      "venue": "Uppsala University Publications (Uppsala University)"
+    },
+    {
+      "title": "The Effects Of Social Media Content, Influencer Marketing And Customer Reviews On Purchasing Decisions",
+      "date": "2024-03",
+      "url": "https://doi.org/10.46729/ijstm.v5i2.990",
+      "category": "social-media",
+      "subcategory": "review",
+      "authors": [
+        "Ade Setia Pratama",
+        "Rachmad Ilham",
+        "Sutomo Sutomo"
+      ],
+      "abstract": "This research aims to determine the effect of social media content, influencer marketing , and customer reviews on purchasing decisions on Shopee online marketing platform during period January-March 2024. The independent variables in this research are social media content, influencer marketing , and customer reviews , while the dependent variable is purchasing decisions. This research uses primary data in the form of questionnaire results from respondents. This research uses a purposive sampling technique . The method used is a type of quantitative research . The analysis used in this research is multiple linear analysis. In this research, it shows that social media content has significance effect on purchasing decisions, influencer marketing has no effect on purchasing decisions, customer reviews has no effect on purchasing decisions but the variables social media content (X1), influencer marketing (X2) and customer reviews (X3) simultaneous influence on purchasing decisions (Y) with a significance value (Sig) of 0.000 < 0.05.",
+      "venue": "International Journal Of Science Technology & Management"
+    },
+    {
+      "title": "Analysis of the Influence Mechanism of Social Media Marketing on Brand Loyalty",
+      "date": "2024-12",
+      "url": "https://doi.org/10.6981/fem.202412_5(12).0003",
+      "category": "social-media",
+      "subcategory": "theory",
+      "authors": [
+        "Hao Chen"
+      ],
+      "abstract": "",
+      "venue": "Frontiers in Economics and Management"
+    },
+    {
+      "title": "HIGH-PROFIT DIGITAL ASSETS PLAYBOOK PLR FIRESALE Review",
+      "date": "2026-04",
+      "url": "https://doi.org/10.55277/researchhub.0lky5orp.1",
+      "category": "social-media",
+      "subcategory": "review",
+      "authors": [
+        "William Johnson"
+      ],
+      "abstract": "OTOs Don't Work If You Don't Have Front End, Can Get Any 1 Or More OTOs From Below If Already Got FrontEnd! (PLR Firesale) High-Profit Digital Assets Playbook FE >>>Grab The Early Bird Offer → Bump: DFY Marketing Pack >>>Grab The Early Bird Offer OTO 1: (PLR Firesale) High-Profit Digital Assets Playbook (PRO EDITION) >>>Grab The Early Bird Offer → Bump: DFY PRO Marketing Pack >>>Grab The Early Bird Offer OTO 2: (PLR Firesale) High-Profit Digital Assets Playbook -The $1,000 'Bump Offer' >>>Grab The Early Bird Offer → Bump: FAQs -The Big Book >>>Grab The Early Bird Offer OTO 3: (PLR Firesale) Creator Economy Mastery >>>Grab The Early Bird Offer → Bump: DFY Marketing Pack >>>Grab The Early Bird Offer OTO 4: (PLR Firesale) Creator Economy Mastery (PRO EDITION) >>>Grab The Early Bird Offer → Bump: DFY PRO Marketing Pack >>>Grab The Early Bird Offer OTO 5: (PLR Firesale) Creator Economy Mastery -The $1,000 'Bump Offer' >>>Grab The Early Bird Offer → Bump: FAQs -The Big Book >>>Grab The Early Bird Offer ➡️ CHECK BONUS PAGE: https://williamreviewoto.com/ Special Bonuses From Me For You To Grow Your Online Marketing >>Mega 18,000 Bonuses Value At $10,776,749<< ♦ Step 2: After you complete the order, send [the receipt ID] in a message to my email at support@williamreviewoto.com.You Will Get ALL my Bonuses and REMEMBER to hit me through email to confirm that you had done step 2. You will get my Bonuses within 12 hours. There comes a moment for everyone trying to make money online-a moment where you realize something isn't working. You've watched the videos. You've read the blogs. You've tried different strategies. And yet… nothing sticks.",
+      "venue": ""
+    },
+    {
+      "title": "The digital ecosystem of the metaverse in retail: development trends and the effectiveness of business collaborations",
+      "date": "2026-12",
+      "url": "https://doi.org/10.36887/2415-8453-2026-4-78",
+      "category": "social-media",
+      "subcategory": "empirical",
+      "authors": [
+        "Alina O. Lytvynenko",
+        "Borys Samorodov",
+        "Ihor I. Sosnov"
+      ],
+      "abstract": "The rapid spread of immersive digital platforms and the changing behavioral patterns of Generation Z, who spend a significant share of their leisure time in virtual worlds, are creating a new environment for retail companies to interact with consumers – the meta-space. Retailers usually enter this environment not independently but through business collaborations with owners of gaming and social platforms, independent digital content creators, design brands, and commerce infrastructure providers, making the study of their development patterns relevant. The study examines trends in the development of meta-spatial business collaborations among retail companies. The method of categorical analysis and synthesis was used to clarify the concept of meta-spatial business collaboration; the comparative case study method was used to examine the practices of Walmart, IKEA, Zara, H&M, Nike, and Gucci; content analysis of corporate reports and industry publications was used to identify quantitative market characteristics; and the methods of generalization and graphic modeling were used to build a model of the evolutionary stages of collaborations. In 2021–2025, retailers’ meta-spatial collaborations evolved from experimental NFT projects and branded virtual worlds to community-oriented formats involving independent creators, and then to integrated immersive commerce, in which a physical product and its digital twin are sold within a single interaction scenario. Despite reduced investment in the metaverse concept by some technology corporations, the audience for mass gaming platforms continues to grow, while collaboration is shifting from image effects to measurable commercial results. The retail meta-space is defined as a multi-level digital ecosystem that includes virtual retail spaces, avatar commerce, gamified customer experiences, digital assets, behavioral data, and integration with physical sales. The partnership systematizes meta-spatial collaborations. Key development trends identified include platform concentration, phygitalisation of the assortment, growth of the creator economy, infrastructural integration of payment solutions, extension of collaboration functions beyond marketing, the shift from experiments to a pragmatic model, and stricter requirements for protecting minor users. The study proposes a system of indicators to evaluate the effectiveness of collaborations, covering engagement, marketing, commercial, brand, innovation, and integration effectiveness. The study’s originality and practical significance lie in systematizing the types and evolutionary stages of meta-spatial collaborations, which retail companies can use when choosing partners and formats of presence in the meta-space. Future research includes empirically testing the proposed system of indicators and adapting meta-spatial collaborations to the conditions of the Ukrainian retail market. Keywords: meta-space, metaverse, business collaboration, retail, immersive commerce, phygital products, digital twin, creator economy, gaming platforms, Generation Z.",
+      "venue": "Ukrainian Journal of Applied Economics and Technology"
+    },
+    {
+      "title": "Exploring the Impact of Evolving Consumer Behavior on Purchase Intention in Social Commerce Environments",
+      "date": "2025-08",
+      "url": "https://doi.org/10.35671/jmtt.v4i2.81",
+      "category": "social-media",
+      "subcategory": "empirical",
+      "authors": [
+        "Philip Antonius Budianto",
+        "Erwin Halim",
+        "Ariiq Naufal Arrafi Setiawan"
+      ],
+      "abstract": "This Preliminary study explores the influence of evolving consumer behavior on purchase intention in the context of social commerce. In the contemporary landscape, where the convergence of social media and online shopping has become pervasive, a comprehensive understanding of the pivotal factors that influence purchasing decisions has become imperative. The research study will examine five primary variables: social media marketing content, consumer behavior change, consumer engagement, data security, and conversion rate. The findings indicate that marketing content, behavior change, data security, and conversion rate have a substantial impact on the growth of social commerce and purchase intention. However, consumer engagement does not demonstrate a significant effect. The data were collected from 50 respondents, and the survey was initiated in March 2025. Most of the participants are women (57.5%) and between the ages of 12 and 27 years (97.1%), which suggests that young consumers are actively involved. Most people live in Jakarta and the surrounding cities. Most of them have a diploma or a bachelor's degree, and 57% are currently studying. These statistics highlight the significant presence of young, educated people in the world of social commerce. The study gives businesses ideas to improve their strategies. These ideas include creating interesting content, building trust, and adapting to new consumer behaviors.",
+      "venue": "Journal of Multimedia Trend and Technology"
+    },
+    {
+      "title": "Understanding Consumer Confidence in Social Commerce: The Roles of Platform CredibilityPrivacy Control and TrustRelated Factors",
+      "date": "2026-01",
+      "url": "https://doi.org/10.56975/jnrid.v4i12.703855",
+      "category": "social-media",
+      "subcategory": "empirical",
+      "authors": [
+        "Bhavin. R. Naik",
+        "Desai Trupti",
+        "Hiren S. Patel I/C Principal"
+      ],
+      "abstract": "Social commerce integrates product discovery, social interaction and purchasing activity within social media environments, but transactions initiated through these channels can involve uncertainty about seller legitimacy, product authenticity, fulfilment and personal information. This study examines trust-related perceptions and their association with overall consumer confidence among 100 respondents in Surat, Gujarat, India. A quantitative cross-sectional survey was conducted using non-probability convenience sampling. The questionnaire covered platform credibility, seller transparency, consistency and reliability, perceived risk, social influence, privacy-related control, purchasing practices and a single-item measure of overall confidence. The data were analysed using descriptive statistics, Cronbach’s alpha, Spearman’s rank correlations and ordinal logistic regression. Seller transparency had the highest mean among the five-item predictor dimensions (M = 3.614), while Instagram was the most frequently selected platform (85%) and cash on delivery was the most frequently reported payment method (69%). In the ordinal regression, platform credibility was positively associated with higher confidence categories (β = 0.663, OR = 1.941, p = .019), as was privacy-related control (β = 0.785, OR = 2.192, p = .0084). However, neither result meets a Bonferroni-adjusted threshold of .0083 across six predictor tests. The privacy construct’s internal consistency was modest (α = .671), and the confidence outcome was concentrated in the middle and upper categories. The study is therefore exploratory and does not establish causal effects or population representativeness. It provides localized evidence on social commerce practices and identifies measurement and modelling priorities for larger studies.",
+      "venue": "JOURNAL OF NOVEL RESEARCH AND INNOVATIVE DEVELOPMENT"
+    },
+    {
+      "title": "CONSUMER LOYALTY IN THE AGE OF ARTIFICIAL INTELLIGENCE (AI) AND SOCIAL COMMERCE: THE ROLE OF PERSONALIZATION, TRUST AND CUSTOMER EXPERIENCE",
+      "date": "2026-11",
+      "url": "https://doi.org/10.67638/ajss.2026.v3.i3.023",
+      "category": "social-media",
+      "subcategory": "empirical",
+      "authors": [
+        "Chukwuma Chrismacdonald Amaefule",
+        "Chuka Uzoma Ifediora"
+      ],
+      "abstract": "Artificial intelligence and social commerce are changing consumer/customer relationships through personalized recommendations, automated service and mediated exchanges. This article looks at how personalization, trust and customer experience jointly and seamlessly influence consumer loyalty, with implications for Nigerian digital commerce. A conceptual review established Stimulus– Organism–Response, Commitment–Trust Theory, Technology Acceptance, Customer Experience and Technology Readiness theories as the theoretical framework. The review further identifies perceived relevance and value as potential benefits of personalization, while privacy concerns, and intrusiveness can undermine those benefits. Trust encompasses evaluations of brands, digital platforms, sellers, creators, algorithms and data practices. Customer experience connects individual technological encounters with cumulative relationship evaluations. Social proof and community interaction are the factors that shape credibility and willingness to maintain relationships. The article proposes an integrated framework in which personalization and social commerce influence loyalty through trust and customer experience, that is based on transparency, perceived risk and technology readiness. A possible non-linear relationship between personalization intensity and loyalty is advanced for empirical testing. The article concludes that sustainable loyalty requires useful recommendations, accountable data practices, authentic social signals and accessible human support. Its contribution is conceptual integration rather than causal verification, providing propositions and research priorities for longitudinal, experimental and contextually grounded investigations in Nigeria.",
+      "venue": "Alvan Journal of Social Sciences"
+    },
+    {
+      "title": "USER-GENERATED CONTENT AS A TOOL FOR BUILDING BRAND TRUST",
+      "date": "2025-10",
+      "url": "https://doi.org/10.30838/ep.205.49-56",
+      "category": "social-media",
+      "subcategory": "review",
+      "authors": [
+        "Tetiana Havrylenko",
+        "Anastasiia Pichkar"
+      ],
+      "abstract": "This article examines User-Generated Content (UGC) as a tool for building brand trust, analyzing relationships between key factors of UGC effectiveness and their impact on trust formation. The study identifies mechanisms of transforming positive user content perception into brand trust and purchase intentions, emphasizing subjective norms, information quality, and source credibility. Special focus is given to social proof as a psychological driver of UGC influence across demographics. The research also addresses declining trust in online reviews and outlines strategies for ensuring authenticity and transparency. Results show that brands engaging openly with reviews and maintaining transparent communication gain advantages in trust and loyalty. The practical value lies in defining approaches to integrate UGC into marketing strategies through transparency, diversity of opinions, and authenticity, enabling companies to strengthen positions in a dynamic digital environment.",
+      "venue": "Economic scope"
+    },
+    {
+      "title": "Effect of User-Generated Content on Brand Credibility and Purchase Intention in Online Retail Platforms",
+      "date": "2025-12",
+      "url": "https://doi.org/10.5281/zenodo.25408926",
+      "category": "social-media",
+      "subcategory": "empirical",
+      "authors": [
+        "Arshaan Qureshi",
+        "Nishant Singh",
+        "Yesha Mehta"
+      ],
+      "abstract": "Purpose — This study examines whether consumers’ favourable assessments of user-generated content (UGC) are associated with review-linked purchase intention through perceived brand credibility, and whether digital retail experience alters the UGC–purchase-intention association. Design/methodology — A cross-sectional convenience sample of 246 usable survey responses from Indian online shoppers was analysed using four composite scales derived from 20 five-point questionnaire items. Internal consistency, bivariate associations, ordinary least-squares regression, a bootstrapped indirect-effect model, and an interaction model were assessed. Item-level heterotrait–monotrait (HTMT) ratios were calculated as an exploratory discriminant-validity diagnostic. Findings — Perceived UGC was positively associated with brand credibility (b = 0.683; R² = 0.516) and purchase intention (total b = 0.645; R² = 0.428). In the joint regression, brand credibility was associated with purchase intention (b = 0.685) while a smaller UGC coefficient remained (b = 0.176). The estimated indirect association was 0.468 (bootstrap 95% CI [0.354, 0.574]). The UGC × digital retail experience interaction was not significant (b = −0.017; p = .635). HTMT ratios suggested weak discriminant separation between brand credibility and purchase intention (0.941) and between digital retail experience and purchase intention (0.928). Originality/value — Rather than treating favourable reviews as an unqualified mechanism of purchase, the analysis distinguishes the credibility-linked association from a residual direct association, reports the nonsignificant interaction, and identifies measurement overlap that limits strong causal or construct-specific claims. The study supplies transparent exploratory evidence from a predominantly young convenience sample in India.",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)"
+    },
+    {
+      "title": "PENGARUH USER GENERATED CONTENT TERHADAP PURCHASE INTENTION MELALUI BRAND IMAGE BEDAK TABUR MARCKS KOTA DEPOK",
+      "date": "2026-09",
+      "url": "https://doi.org/10.34127/jrlab.v15i3.2474",
+      "category": "social-media",
+      "subcategory": "review",
+      "authors": [
+        "Khusni Faizah",
+        "Suci Ayu Sudari",
+        "Nur Fitri Dewi"
+      ],
+      "abstract": "This study aims to analyze the influence of User Generated Content on Purchase Intention through Brand Image for Marcks Loose Powder in Depok. The research method used was a quantitative approach, with data collected via a questionnaire administered to 100 respondent individuals who had previously viewed reviews or user generated content related to Marcks Loose Powder. The sampling technique used was nonprobability sampling with an incidental sampling approach. Data analysis was conducted using SmartPLS 4.0 software via the Partial Least Squares – Structural Equation Modeling (PLS-SEM) approach. The analysis stages included testing the measurement model (outer model), the structural model (inner model), and hypothesis testing. The results of the study indicate that User Generated Content significant effect on Brand Image, and Brand Image significant effect on Purchase Intention. Furthermore, User Generated Content also significant effect on Purchase Intention through Brand Image as a mediating variable. These findings highlight the importance of user generated content strategies in enhancing brand image, which ultimately encourages consumers to purchase Marcks Loose Powder.",
+      "venue": "JURNAL LENTERA BISNIS"
+    },
+    {
+      "title": "Ética en el marketing de contenidos e información sensible en la reputación de la marca",
+      "date": "2025-06",
+      "url": "https://doi.org/10.62574/rmpi.v5ieconomica.390",
+      "category": "content-marketing",
+      "subcategory": "empirical",
+      "authors": [
+        "Angélica María Maldonado-Durazno",
+        "Mariella Johanna Jácome-Ortega",
+        "Juan Edmundo Álvarez-Gavilanes"
+      ],
+      "abstract": "La reputación influye en la elección del consumidor, resiliencia ante crisis y relaciones con grupos de interés, impulsando el éxito empresarial. El objetivo es evaluar cómo el manejo ético de información sensible en las estrategias de marketing de contenido afecta la percepción de la marca y su reputación en el sector de la delicatessen de la ciudad de Cuenca. Se utilizó un enfoque metodológico mixto, combinando métodos cualitativos y cuantitativos, incluyendo encuestas a consumidores y entrevistas a expertos del sector. Los resultados indican una fuerte correlación entre el marketing de contenido y la lealtad de marca, evidenciando que un uso ético de la información mejora la percepción de las marcas. Aunque un 24% de los encuestados observa que las marcas abordan temas sensibles de forma ética, la mayoría considera que esto sucede ocasionalmente, lo que representa una oportunidad para mejorar.",
+      "venue": "Revista Multidisciplinaria Perspectivas Investigativas"
+    },
+    {
+      "title": "Content Marketing, Brand Love, and Young Adults’ Patronage Intentions for Fintech Services",
+      "date": "2026-06",
+      "url": "https://doi.org/10.64290/mijme.v5i1.6",
+      "category": "content-marketing",
+      "subcategory": "measurement",
+      "authors": [
+        "Isa Ahmed Dahiru",
+        "Kamarudeen Babatunde Bello",
+        "Kabiru Abubakar"
+      ],
+      "abstract": "The study examined the mediating role of brand love in the relationship between content marketing and patronage intention for Fintech services among regular undergraduate students at Modibbo Adama University, Yola. Online survey design was used to collect from a sample of 378 out of 11,070 regular undergraduate students of the university. The responses were analyzed using Smart PLS 4.1.1.5 for structural equation modeling. Results confirmed a significant positive direct effect of content marketing on patronage intention (β = 0.76, t = 25.9, and p = 0.000), content marketing on brand love (β = 0.84, t = 48.9, and p = 0.000), and brand love on patronage intention (β = 0.42, t = 6.1, and p = 0.000). The results also indicated that Brand love mediates this relationship between content marketing and patronage intentions of the young adults in the study, with Brand Love explaining as much as 54% variance accounted for (VAF) in patronage intention. These findings suggest that Fintech marketers should prioritize emotional contents to stimulate brand love and enhance patronage among young adults.",
+      "venue": "Mautech International Journal of Management and Entrepreneurship"
+    },
+    {
+      "title": "STORYTELLING AS AN INNOVATIVE MARKETING TOOL",
+      "date": "2025-05",
+      "url": "https://doi.org/10.30838/ep.200.112-118",
+      "category": "content-marketing",
+      "subcategory": "measurement",
+      "authors": [
+        "Viktoriia Stamat",
+        "Mariia Merzlikina"
+      ],
+      "abstract": "The study explores storytelling as an innovative marketing tool that enhances brand communication by creating emotional connections with consumers, shaping an authentic image, and building trust and loyalty. In today’s digital age, when competition is intense and consumer attention is fragmented, storytelling helps brands engage audiences through compelling stories and emotional appeal, making their messages more memorable and impactful. The relevance of the topic lies in the growing demand for authenticity in brand-consumer interactions. Traditional advertising is losing influence, while digital platforms require companies to integrate storytelling in social networks, video marketing, and corporate communications to enhance audience connection and brand perception. The purpose of the study is to analyze the effectiveness of storytelling in marketing and provide recommendations for Ukrainian businesses. Given the economic instability and changing consumer expectations due to the war, companies must adopt innovative communication strategies to maintain engagement and trust. The research methodology includes qualitative content analysis, statistical analysis, and comparative analysis of global storytelling practices. Key storytelling techniques, such as emotional triggers, character-driven narratives. These approaches create engaging content that fosters audience interaction and emotional involvement. The results confirm that storytelling strengthens brand trust, creates emotional connections, and increases competitiveness. Well-designed narratives improve brand recall, consumer trust, and long-term loyalty, helping companies effectively communicate their values and stand out in saturated markets. The practical value of the study lies in recommendations for Ukrainian businesses on integrating storytelling into marketing strategies. By adapting stories to digital platforms and tailoring narratives to audience expectations, companies can increase engagement, customer loyalty, and brand awareness, ensuring sustainable growth in a competitive market. Emphasizing authenticity, creativity, and emotional appeal will allow businesses to maximize the impact of their storytelling efforts.",
+      "venue": "Economic scope"
+    },
+    {
+      "title": "Emotional Branding and Seasonal Marketing in Television: Insights from Christmas advertising",
+      "date": "2025-12",
+      "url": "https://doi.org/10.31620/jccc.12.25/10",
+      "category": "content-marketing",
+      "subcategory": "review",
+      "authors": [
+        "Scardigno R.",
+        "Mitolo V."
+      ],
+      "abstract": "This study examines the communicative and symbolic dynamics of Christmas advertising, with a focus on how festive contexts shape emotional branding strategies in comparison to ordinary advertising. Building on theories of ritualized consumption and value orientations, the research investigates whether Christmas-themed commercials differ systematically in product categories,emotions, narratives, advertising formats, and conveyed values. A total of 200 commercials were collected from Italian public and private broadcasters in December 2024. The corpus was analyzed through systematic content analysis, using a codebook developed around five key variables: product category, dominant emotion (based on the Geneva Emotion Wheel), narrative strategy, advertising format and conveyed values (Schwartz’s model). Chi-square tests of independence were applied to verify the significance of observed associations. Findings indicate that Christmas commercials predominantly employ emotional storytelling, emphasize positively valanced, low-control emotions,and favor the storytelling format over functional alternatives such as product-in-action. From a value perspective, they highlight conservation-oriented themes (e.g., tradition, stability, benevolence), while ordinary commercials lean more toward openness to change. Although differences in self- transcendence vs. self-enhancement did not reach the strict statistical threshold, residuals suggest a tendency toward prosocial orientations in Christmas advertising and individualistic ones in ordinary contexts. Finally, the results demonstrate that Christmas advertising operates as a ritualized communication system, where symbolic codes, emotions, and narratives converge to reinforce brand–consumer relationships. Beyond mere product promotion, festive advertising acts as a cultural performance that embeds brands within collective imaginaries and identity narratives. Implications for both theory and practice highlight the strategic potential of emotional branding in culturally saturated periods. Keywords: Christmas advertising – Emotional branding – Seasonal marketing – Television commercials – Content analysis – Storytelling – Consumer values – Ritualized consumption",
+      "venue": "Journal of Content Community and Communication"
     }
   ]
 }
