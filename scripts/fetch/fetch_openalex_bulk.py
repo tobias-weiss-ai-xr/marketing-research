@@ -288,6 +288,7 @@ def fetch_category(terms, months, per_category, sleep, subcat_keywords=None, mai
                     "cursor": cursor,
                 }
                 data = None
+                rate_limited = False
                 for attempt in range(4):
                     try:
                         resp = session.get(OPENALEX_API, params=params, timeout=30)
@@ -295,6 +296,7 @@ def fetch_category(terms, months, per_category, sleep, subcat_keywords=None, mai
                             if _budget_exhausted(resp):
                                 raise RateLimitExhausted(
                                     f"OpenAlex budget exhausted (reset in {resp.headers.get('retry-after','?')}s)")
+                            rate_limited = True
                             wait = min(int(resp.headers.get('Retry-After', 5 * (attempt + 1))), 30)
                             print(f"    rate-limited (429), waiting {wait}s...", flush=True)
                             time.sleep(wait)
@@ -302,10 +304,15 @@ def fetch_category(terms, months, per_category, sleep, subcat_keywords=None, mai
                         resp.raise_for_status()
                         data = resp.json()
                         break
+                    except RateLimitExhausted:
+                        raise
                     except Exception as e:
                         print(f"  WARNING: {e}", flush=True)
                         break
                 if not data:
+                    if rate_limited:
+                        raise RateLimitExhausted(
+                            "OpenAlex persistently rate-limited after 4 attempts; aborting fetch. Run again after reset.")
                     break
                 results = data.get("results", [])
                 cursor = data.get("meta", {}).get("next_cursor")
@@ -363,6 +370,7 @@ def fetch_category(terms, months, per_category, sleep, subcat_keywords=None, mai
             "cursor": cursor,
         }
         data = None
+        rate_limited = False
         for attempt in range(4):
             try:
                 resp = session.get(OPENALEX_API, params=params, timeout=30)
@@ -370,6 +378,7 @@ def fetch_category(terms, months, per_category, sleep, subcat_keywords=None, mai
                     if _budget_exhausted(resp):
                         raise RateLimitExhausted(
                             f"OpenAlex budget exhausted (reset in {resp.headers.get('retry-after','?')}s)")
+                    rate_limited = True
                     wait = min(int(resp.headers.get('Retry-After', 5 * (attempt + 1))), 30)
                     print(f"    rate-limited (429), waiting {wait}s...", flush=True)
                     time.sleep(wait)
@@ -377,10 +386,15 @@ def fetch_category(terms, months, per_category, sleep, subcat_keywords=None, mai
                 resp.raise_for_status()
                 data = resp.json()
                 break
+            except RateLimitExhausted:
+                raise
             except Exception as e:
                 print(f"  WARNING: {e}", flush=True)
                 break
         if not data:
+            if rate_limited:
+                raise RateLimitExhausted(
+                    "OpenAlex persistently rate-limited after 4 attempts; aborting fetch. Run again after reset.")
             break
         results = data.get("results", [])
         cursor = data.get("meta", {}).get("next_cursor")
