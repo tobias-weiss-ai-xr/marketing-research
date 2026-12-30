@@ -182,27 +182,36 @@ def git(repo: str, *args: str, check: bool = True) -> subprocess.CompletedProces
 
 
 def push_with_retry(repo: str, branch: str | None = None, attempts: int = 3) -> bool:
-    """Push HEAD to origin; with ``branch``, push to that branch name.
+    """Push HEAD to origin; with ``branch``, publish to that branch name.
 
     Single-writer main: CI auto-fixes push to a ``ci/autofix`` branch (never
-    main); the nightly research-runner lands it via _land_autofix. The
-    rebase base stays origin/main (or master) so the autofix branch stays
-    current with the corpus.
+    main); the nightly research-runner lands it via _land_autofix. That branch
+    is a one-slot queue for the latest fix on top of current main, so it is
+    replaced under a lease (force-with-lease) — a stale queue left behind by
+    an unlanded earlier run used to reject every push as non-fast-forward.
     """
     base = ("origin/main" if git(repo, "rev-parse", "--verify", "origin/main",
                                    check=False).returncode == 0 else "origin/master")
     target = f"HEAD:refs/heads/{branch}" if branch else "HEAD"
     for i in range(attempts):
-        if git(repo, "push", "origin", target, check=False).returncode == 0:
+        args = ["push", "origin", target]
+        if branch:
+            if git(repo, "fetch", "origin",
+                   f"+refs/heads/{branch}:refs/remotes/origin/{branch}",
+                   check=False).returncode == 0:
+                args = ["push", f"--force-with-lease=refs/heads/{branch}"
+                        f":refs/remotes/origin/{branch}", "origin", target]
+        if git(repo, *args, check=False).returncode == 0:
             return True
         print(f"  push attempt {i + 1}/{attempts} failed — fetching + rebasing")
         if git(repo, "fetch", "origin", check=False).returncode != 0:
             time.sleep(5)
             continue
-        if git(repo, "rebase", base, check=False).returncode != 0:
-            git(repo, "rebase", "--abort", check=False)
-            print("  rebase conflicted; giving up (a human should resolve)")
-            return False
+        if not branch:
+            if git(repo, "rebase", base, check=False).returncode != 0:
+                git(repo, "rebase", "--abort", check=False)
+                print("  rebase conflicted; giving up (a human should resolve)")
+                return False
     return git(repo, "push", "origin", target, check=False).returncode == 0
 
 
