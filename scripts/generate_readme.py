@@ -138,7 +138,7 @@ def render_paper_list(papers, cfg):
                 for p in sorted_papers:
                     y = p["date"][:4]
                     title = p["title"]
-                    url = p["url"]
+                    url = p.get("url", "")
                     venue = p.get("venue", "")
                     code_url = p.get("code_url", "")
                     project_url = p.get("project_url", "")
@@ -146,7 +146,8 @@ def render_paper_list(papers, cfg):
                     entry = f"- [{y}] **{title}**"
                     if venue:
                         entry += f" *{venue}*"
-                    entry += f" [[paper]({url})]"
+                    if url:
+                        entry += f" [[paper]({url})]"
                     if code_url:
                         entry += f" [[code]({code_url})]"
                     if project_url:
