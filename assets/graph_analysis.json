@@ -3,32 +3,32 @@
   {
    "id": "ai-marketing",
    "name": "AI & Marketing",
-   "count": 6288,
+   "count": 6269,
    "trajectory": {
     "2017": 1,
     "2020": 1,
     "2021": 1,
     "2023": 123,
-    "2024": 853,
-    "2025": 1347,
-    "2026": 3962
+    "2024": 849,
+    "2025": 1340,
+    "2026": 3954
    },
    "momentum": {
     "id": "ai-marketing",
     "name": "Ai Marketing",
-    "total": 6288,
-    "recent": 3962,
-    "prior": 1347,
-    "growth_pct": 194.1,
-    "recent_share": 0.63,
-    "papers_per_month": 330.2,
-    "score": 257.1
+    "total": 6269,
+    "recent": 3954,
+    "prior": 1340,
+    "growth_pct": 195.1,
+    "recent_share": 0.631,
+    "papers_per_month": 329.5,
+    "score": 258.2
    }
   },
   {
    "id": "analytics",
    "name": "Analytics, Attribution & Measurement",
-   "count": 1055,
+   "count": 1049,
    "trajectory": {
     "1987": 1,
     "1988": 1,
@@ -42,69 +42,69 @@
     "2021": 1,
     "2023": 23,
     "2024": 151,
-    "2025": 297,
-    "2026": 574
+    "2025": 296,
+    "2026": 569
    },
    "momentum": {
     "id": "analytics",
     "name": "Analytics",
-    "total": 1055,
-    "recent": 574,
-    "prior": 297,
-    "growth_pct": 93.3,
-    "recent_share": 0.544,
-    "papers_per_month": 47.8,
-    "score": 147.7
+    "total": 1049,
+    "recent": 569,
+    "prior": 296,
+    "growth_pct": 92.2,
+    "recent_share": 0.542,
+    "papers_per_month": 47.4,
+    "score": 146.4
    }
   },
   {
    "id": "b2b",
    "name": "B2B & Account-Based Marketing",
-   "count": 464,
+   "count": 462,
    "trajectory": {
     "2023": 22,
     "2024": 80,
     "2025": 121,
-    "2026": 241
+    "2026": 239
    },
    "momentum": {
     "id": "b2b",
     "name": "B2B",
-    "total": 464,
-    "recent": 241,
+    "total": 462,
+    "recent": 239,
     "prior": 121,
-    "growth_pct": 99.2,
-    "recent_share": 0.519,
-    "papers_per_month": 20.1,
-    "score": 151.1
+    "growth_pct": 97.5,
+    "recent_share": 0.517,
+    "papers_per_month": 19.9,
+    "score": 149.2
    }
   },
   {
    "id": "brand",
    "name": "Brand Strategy & Management",
-   "count": 3314,
+   "count": 3305,
    "trajectory": {
     "2023": 45,
-    "2024": 472,
-    "2025": 574,
-    "2026": 2223
+    "2024": 471,
+    "2025": 573,
+    "2026": 2216
    },
    "momentum": {
     "id": "brand",
     "name": "Brand",
-    "total": 3314,
-    "recent": 2223,
-    "prior": 574,
-    "growth_pct": 287.3,
-    "recent_share": 0.671,
-    "papers_per_month": 185.2,
-    "score": 354.4
+    "total": 3305,
+    "recent": 2216,
+    "prior": 573,
+    "growth_pct": 286.7,
+    "recent_share": 0.67,
+    "papers_per_month": 184.7,
+    "score": 353.7
    }
   },
   {
    "id": "consumer-behavior",
    "name": "Consumer Behavior & Psychology",
-   "count": 3456,
+   "count": 3450,
    "trajectory": {
     "2011": 1,
     "2013": 2,
@@ -117,118 +117,118 @@
     "2021": 1,
     "2022": 1,
     "2023": 34,
-    "2024": 508,
-    "2025": 691,
-    "2026": 2207
+    "2024": 507,
+    "2025": 690,
+    "2026": 2203
    },
    "momentum": {
     "id": "consumer-behavior",
     "name": "Consumer Behavior",
-    "total": 3456,
-    "recent": 2207,
-    "prior": 691,
-    "growth_pct": 219.4,
+    "total": 3450,
+    "recent": 2203,
+    "prior": 690,
+    "growth_pct": 219.3,
     "recent_share": 0.639,
-    "papers_per_month": 183.9,
-    "score": 283.3
+    "papers_per_month": 183.6,
+    "score": 283.2
    }
   },
   {
    "id": "content-marketing",
    "name": "Content & Storytelling",
-   "count": 1278,
+   "count": 1273,
    "trajectory": {
     "2023": 15,
     "2024": 183,
-    "2025": 440,
-    "2026": 640
+    "2025": 437,
+    "2026": 638
    },
    "momentum": {
     "id": "content-marketing",
     "name": "Content Marketing",
-    "total": 1278,
-    "recent": 640,
-    "prior": 440,
-    "growth_pct": 45.5,
+    "total": 1273,
+    "recent": 638,
+    "prior": 437,
+    "growth_pct": 46.0,
     "recent_share": 0.501,
-    "papers_per_month": 53.3,
-    "score": 95.6
+    "papers_per_month": 53.2,
+    "score": 96.1
    }
   },
   {
    "id": "cx-retail",
    "name": "Customer Experience, Omnichannel & Retail",
-   "count": 2583,
+   "count": 2569,
    "trajectory": {
     "2020": 2,
     "2021": 1,
     "2023": 49,
-    "2024": 373,
+    "2024": 372,
     "2025": 548,
-    "2026": 1610
+    "2026": 1597
    },
    "momentum": {
     "id": "cx-retail",
     "name": "Cx Retail",
-    "total": 2583,
-    "recent": 1610,
+    "total": 2569,
+    "recent": 1597,
     "prior": 548,
-    "growth_pct": 193.8,
-    "recent_share": 0.623,
-    "papers_per_month": 134.2,
-    "score": 256.1
+    "growth_pct": 191.4,
+    "recent_share": 0.622,
+    "papers_per_month": 133.1,
+    "score": 253.6
    }
   },
   {
    "id": "digital-marketing",
    "name": "Digital & Performance Marketing",
-   "count": 4319,
+   "count": 4305,
    "trajectory": {
     "2023": 118,
-    "2024": 737,
-    "2025": 1011,
-    "2026": 2453
+    "2024": 736,
+    "2025": 1008,
+    "2026": 2443
    },
    "momentum": {
     "id": "digital-marketing",
     "name": "Digital Marketing",
-    "total": 4319,
-    "recent": 2453,
-    "prior": 1011,
-    "growth_pct": 142.6,
-    "recent_share": 0.568,
-    "papers_per_month": 204.4,
-    "score": 199.4
+    "total": 4305,
+    "recent": 2443,
+    "prior": 1008,
+    "growth_pct": 142.4,
+    "recent_share": 0.567,
+    "papers_per_month": 203.6,
+    "score": 199.1
    }
   },
   {
    "id": "privacy-data",
    "name": "Data, Privacy & Cookieless Advertising",
-   "count": 751,
+   "count": 750,
    "trajectory": {
     "2016": 1,
     "2019": 1,
     "2023": 9,
     "2024": 150,
-    "2025": 233,
+    "2025": 232,
     "2026": 357
    },
    "momentum": {
     "id": "privacy-data",
     "name": "Privacy Data",
-    "total": 751,
+    "total": 750,
     "recent": 357,
-    "prior": 233,
-    "growth_pct": 53.2,
-    "recent_share": 0.475,
+    "prior": 232,
+    "growth_pct": 53.9,
+    "recent_share": 0.476,
     "papers_per_month": 29.8,
-    "score": 100.7
+    "score": 101.5
    }
   },
   {
    "id": "social-media",
    "name": "Social Media & Creator Marketing",
-   "count": 4666,
+   "count": 4650,
    "trajectory": {
     "2012": 1,
     "2016": 1,
@@ -237,42 +237,42 @@
     "2021": 2,
     "2022": 1,
     "2023": 135,
-    "2024": 860,
-    "2025": 993,
-    "2026": 2671
+    "2024": 859,
+    "2025": 990,
+    "2026": 2659
    },
    "momentum": {
     "id": "social-media",
     "name": "Social Media",
-    "total": 4666,
-    "recent": 2671,
-    "prior": 993,
-    "growth_pct": 169.0,
+    "total": 4650,
+    "recent": 2659,
+    "prior": 990,
+    "growth_pct": 168.6,
     "recent_share": 0.572,
-    "papers_per_month": 222.6,
-    "score": 226.2
+    "papers_per_month": 221.6,
+    "score": 225.8
    }
   },
   {
    "id": "survey",
    "name": "Surveys, Trends & Meta-Studies",
-   "count": 3600,
+   "count": 3587,
    "trajectory": {
     "2023": 33,
     "2024": 440,
     "2025": 516,
-    "2026": 2611
+    "2026": 2598
    },
    "momentum": {
     "id": "survey",
     "name": "Survey",
-    "total": 3600,
-    "recent": 2611,
+    "total": 3587,
+    "recent": 2598,
     "prior": 516,
-    "growth_pct": 406.0,
-    "recent_share": 0.725,
-    "papers_per_month": 217.6,
-    "score": 478.5
+    "growth_pct": 403.5,
+    "recent_share": 0.724,
+    "papers_per_month": 216.5,
+    "score": 475.9
    }
   }
  ],
@@ -280,32 +280,32 @@
   {
    "id": "case-study",
    "name": "Case Studies & Practice",
-   "count": 3175
+   "count": 3165
   },
   {
    "id": "empirical",
    "name": "Empirical Studies",
-   "count": 12881
+   "count": 12841
   },
   {
    "id": "framework",
    "name": "Frameworks & Models",
-   "count": 5563
+   "count": 5537
   },
   {
    "id": "measurement",
    "name": "Measurement & Methods",
-   "count": 2512
+   "count": 2503
   },
   {
    "id": "review",
    "name": "Reviews & Surveys",
-   "count": 5502
+   "count": 5490
   },
   {
    "id": "theory",
    "name": "Theory & Conceptual",
-   "count": 2141
+   "count": 2133
   }
  ],
  "timeline": [
@@ -9471,11 +9471,6 @@
   ],
   [
    "2024-03",
-   "cx-retail",
-   "theory"
-  ],
-  [
-   "2024-03",
    "digital-marketing",
    "case-study"
   ],
@@ -9968,11 +9963,6 @@
    "2024-03",
    "social-media",
    "measurement"
-  ],
-  [
-   "2024-03",
-   "social-media",
-   "review"
   ],
   [
    "2024-03",
@@ -11883,11 +11873,6 @@
    "2024-05",
    "ai-marketing",
    "case-study"
-  ],
-  [
-   "2024-05",
-   "ai-marketing",
-   "empirical"
   ],
   [
    "2024-05",
@@ -12038,11 +12023,6 @@
    "2024-05",
    "ai-marketing",
    "framework"
-  ],
-  [
-   "2024-05",
-   "ai-marketing",
-   "measurement"
   ],
   [
    "2024-05",
@@ -12453,11 +12433,6 @@
    "2024-05",
    "brand",
    "theory"
-  ],
-  [
-   "2024-05",
-   "consumer-behavior",
-   "case-study"
   ],
   [
    "2024-05",
@@ -13763,11 +13738,6 @@
    "2024-05",
    "survey",
    "theory"
-  ],
-  [
-   "2024-06",
-   "ai-marketing",
-   "case-study"
   ],
   [
    "2024-06",
@@ -18723,11 +18693,6 @@
    "2024-08",
    "digital-marketing",
    "measurement"
-  ],
-  [
-   "2024-08",
-   "digital-marketing",
-   "review"
   ],
   [
    "2024-08",
@@ -23483,11 +23448,6 @@
    "2024-11",
    "brand",
    "case-study"
-  ],
-  [
-   "2024-11",
-   "brand",
-   "empirical"
   ],
   [
    "2024-11",
@@ -25183,11 +25143,6 @@
    "2024-12",
    "ai-marketing",
    "framework"
-  ],
-  [
-   "2024-12",
-   "ai-marketing",
-   "measurement"
   ],
   [
    "2024-12",
@@ -28663,11 +28618,6 @@
    "2025-01",
    "ai-marketing",
    "framework"
-  ],
-  [
-   "2025-01",
-   "ai-marketing",
-   "measurement"
   ],
   [
    "2025-01",
@@ -33031,16 +32981,6 @@
   ],
   [
    "2025-01",
-   "digital-marketing",
-   "theory"
-  ],
-  [
-   "2025-01",
-   "privacy-data",
-   "case-study"
-  ],
-  [
-   "2025-01",
    "privacy-data",
    "case-study"
   ],
@@ -36613,11 +36553,6 @@
    "2025-03",
    "ai-marketing",
    "case-study"
-  ],
-  [
-   "2025-03",
-   "ai-marketing",
-   "empirical"
   ],
   [
    "2025-03",
@@ -38053,11 +37988,6 @@
    "2025-03",
    "digital-marketing",
    "case-study"
-  ],
-  [
-   "2025-03",
-   "digital-marketing",
-   "empirical"
   ],
   [
    "2025-03",
@@ -39003,11 +38933,6 @@
    "2025-04",
    "ai-marketing",
    "case-study"
-  ],
-  [
-   "2025-04",
-   "ai-marketing",
-   "empirical"
   ],
   [
    "2025-04",
@@ -40237,11 +40162,6 @@
   [
    "2025-04",
    "content-marketing",
-   "review"
-  ],
-  [
-   "2025-04",
-   "content-marketing",
    "theory"
   ],
   [
@@ -42553,11 +42473,6 @@
    "2025-05",
    "content-marketing",
    "review"
-  ],
-  [
-   "2025-05",
-   "content-marketing",
-   "theory"
   ],
   [
    "2025-05",
@@ -45858,11 +45773,6 @@
    "2025-06",
    "social-media",
    "case-study"
-  ],
-  [
-   "2025-06",
-   "social-media",
-   "empirical"
   ],
   [
    "2025-06",
@@ -47073,11 +46983,6 @@
    "2025-07",
    "brand",
    "case-study"
-  ],
-  [
-   "2025-07",
-   "brand",
-   "empirical"
   ],
   [
    "2025-07",
@@ -50078,11 +49983,6 @@
    "2025-08",
    "social-media",
    "case-study"
-  ],
-  [
-   "2025-08",
-   "social-media",
-   "empirical"
   ],
   [
    "2025-08",
@@ -51963,11 +51863,6 @@
    "2025-09",
    "digital-marketing",
    "case-study"
-  ],
-  [
-   "2025-09",
-   "digital-marketing",
-   "empirical"
   ],
   [
    "2025-09",
@@ -54783,11 +54678,6 @@
    "2025-10",
    "social-media",
    "measurement"
-  ],
-  [
-   "2025-10",
-   "social-media",
-   "review"
   ],
   [
    "2025-10",
@@ -55453,11 +55343,6 @@
    "2025-11",
    "ai-marketing",
    "framework"
-  ],
-  [
-   "2025-11",
-   "ai-marketing",
-   "measurement"
   ],
   [
    "2025-11",
@@ -57688,11 +57573,6 @@
    "2025-11",
    "survey",
    "theory"
-  ],
-  [
-   "2025-12",
-   "ai-marketing",
-   "case-study"
   ],
   [
    "2025-12",
@@ -57793,11 +57673,6 @@
    "2025-12",
    "ai-marketing",
    "case-study"
-  ],
-  [
-   "2025-12",
-   "ai-marketing",
-   "empirical"
   ],
   [
    "2025-12",
@@ -58348,11 +58223,6 @@
    "2025-12",
    "ai-marketing",
    "measurement"
-  ],
-  [
-   "2025-12",
-   "ai-marketing",
-   "review"
   ],
   [
    "2025-12",
@@ -58533,11 +58403,6 @@
    "2025-12",
    "analytics",
    "case-study"
-  ],
-  [
-   "2025-12",
-   "analytics",
-   "empirical"
   ],
   [
    "2025-12",
@@ -59292,11 +59157,6 @@
   [
    "2025-12",
    "consumer-behavior",
-   "measurement"
-  ],
-  [
-   "2025-12",
-   "consumer-behavior",
    "review"
   ],
   [
@@ -59628,11 +59488,6 @@
    "2025-12",
    "content-marketing",
    "measurement"
-  ],
-  [
-   "2025-12",
-   "content-marketing",
-   "review"
   ],
   [
    "2025-12",
@@ -63403,16 +63258,6 @@
    "2026-01",
    "ai-marketing",
    "theory"
-  ],
-  [
-   "2026-01",
-   "analytics",
-   "case-study"
-  ],
-  [
-   "2026-01",
-   "analytics",
-   "case-study"
   ],
   [
    "2026-01",
@@ -65943,11 +65788,6 @@
    "2026-01",
    "cx-retail",
    "case-study"
-  ],
-  [
-   "2026-01",
-   "cx-retail",
-   "empirical"
   ],
   [
    "2026-01",
@@ -74698,16 +74538,6 @@
    "2026-03",
    "survey",
    "empirical"
-  ],
-  [
-   "2026-03",
-   "survey",
-   "framework"
-  ],
-  [
-   "2026-03",
-   "survey",
-   "framework"
   ],
   [
    "2026-03",
@@ -75583,11 +75413,6 @@
    "2026-04",
    "ai-marketing",
    "empirical"
-  ],
-  [
-   "2026-04",
-   "ai-marketing",
-   "framework"
   ],
   [
    "2026-04",
@@ -76563,11 +76388,6 @@
    "2026-04",
    "consumer-behavior",
    "theory"
-  ],
-  [
-   "2026-04",
-   "content-marketing",
-   "case-study"
   ],
   [
    "2026-04",
@@ -77103,11 +76923,6 @@
    "2026-04",
    "digital-marketing",
    "case-study"
-  ],
-  [
-   "2026-04",
-   "digital-marketing",
-   "empirical"
   ],
   [
    "2026-04",
@@ -77987,11 +77802,6 @@
   [
    "2026-04",
    "social-media",
-   "review"
-  ],
-  [
-   "2026-04",
-   "social-media",
    "theory"
   ],
   [
@@ -78073,11 +77883,6 @@
    "2026-04",
    "survey",
    "case-study"
-  ],
-  [
-   "2026-04",
-   "survey",
-   "empirical"
   ],
   [
    "2026-04",
@@ -79453,11 +79258,6 @@
    "2026-05",
    "ai-marketing",
    "empirical"
-  ],
-  [
-   "2026-05",
-   "ai-marketing",
-   "framework"
   ],
   [
    "2026-05",
@@ -80053,11 +79853,6 @@
    "2026-05",
    "b2b",
    "empirical"
-  ],
-  [
-   "2026-05",
-   "b2b",
-   "framework"
   ],
   [
    "2026-05",
@@ -82028,11 +81823,6 @@
    "2026-05",
    "survey",
    "case-study"
-  ],
-  [
-   "2026-05",
-   "survey",
-   "empirical"
   ],
   [
    "2026-05",
@@ -82452,11 +82242,6 @@
   [
    "2026-05",
    "survey",
-   "empirical"
-  ],
-  [
-   "2026-05",
-   "survey",
    "framework"
   ],
   [
@@ -82648,11 +82433,6 @@
    "2026-05",
    "survey",
    "measurement"
-  ],
-  [
-   "2026-05",
-   "survey",
-   "review"
   ],
   [
    "2026-05",
@@ -85948,11 +85728,6 @@
    "2026-06",
    "consumer-behavior",
    "review"
-  ],
-  [
-   "2026-06",
-   "consumer-behavior",
-   "theory"
   ],
   [
    "2026-06",
@@ -89858,11 +89633,6 @@
    "2026-07",
    "ai-marketing",
    "case-study"
-  ],
-  [
-   "2026-07",
-   "ai-marketing",
-   "empirical"
   ],
   [
    "2026-07",
@@ -92023,11 +91793,6 @@
    "2026-07",
    "brand",
    "empirical"
-  ],
-  [
-   "2026-07",
-   "brand",
-   "framework"
   ],
   [
    "2026-07",
@@ -99263,11 +99028,6 @@
    "2026-08",
    "ai-marketing",
    "empirical"
-  ],
-  [
-   "2026-08",
-   "ai-marketing",
-   "framework"
   ],
   [
    "2026-08",
@@ -101703,11 +101463,6 @@
    "2026-08",
    "brand",
    "measurement"
-  ],
-  [
-   "2026-08",
-   "brand",
-   "review"
   ],
   [
    "2026-08",
@@ -101988,11 +101743,6 @@
    "2026-08",
    "brand",
    "theory"
-  ],
-  [
-   "2026-08",
-   "consumer-behavior",
-   "case-study"
   ],
   [
    "2026-08",
@@ -103963,16 +103713,6 @@
    "2026-08",
    "cx-retail",
    "empirical"
-  ],
-  [
-   "2026-08",
-   "cx-retail",
-   "framework"
-  ],
-  [
-   "2026-08",
-   "cx-retail",
-   "framework"
   ],
   [
    "2026-08",
@@ -104573,16 +104313,6 @@
    "2026-08",
    "cx-retail",
    "theory"
-  ],
-  [
-   "2026-08",
-   "digital-marketing",
-   "case-study"
-  ],
-  [
-   "2026-08",
-   "digital-marketing",
-   "case-study"
   ],
   [
    "2026-08",
@@ -104847,12 +104577,12 @@
   [
    "2026-08",
    "digital-marketing",
-   "empirical"
+   "case-study"
   ],
   [
    "2026-08",
    "digital-marketing",
-   "empirical"
+   "case-study"
   ],
   [
    "2026-08",
@@ -106318,11 +106048,6 @@
    "2026-08",
    "social-media",
    "case-study"
-  ],
-  [
-   "2026-08",
-   "social-media",
-   "empirical"
   ],
   [
    "2026-08",
@@ -106958,11 +106683,6 @@
    "2026-08",
    "social-media",
    "empirical"
-  ],
-  [
-   "2026-08",
-   "social-media",
-   "framework"
   ],
   [
    "2026-08",
@@ -107928,11 +107648,6 @@
    "2026-08",
    "survey",
    "case-study"
-  ],
-  [
-   "2026-08",
-   "survey",
-   "empirical"
   ],
   [
    "2026-08",
@@ -108608,11 +108323,6 @@
    "2026-08",
    "survey",
    "empirical"
-  ],
-  [
-   "2026-08",
-   "survey",
-   "framework"
   ],
   [
    "2026-08",
@@ -108862,11 +108572,6 @@
   [
    "2026-08",
    "survey",
-   "framework"
-  ],
-  [
-   "2026-08",
-   "survey",
    "measurement"
   ],
   [
@@ -111768,11 +111473,6 @@
    "2026-09",
    "analytics",
    "case-study"
-  ],
-  [
-   "2026-09",
-   "analytics",
-   "empirical"
   ],
   [
    "2026-09",
@@ -111898,11 +111598,6 @@
    "2026-09",
    "analytics",
    "empirical"
-  ],
-  [
-   "2026-09",
-   "analytics",
-   "framework"
   ],
   [
    "2026-09",
@@ -111943,11 +111638,6 @@
    "2026-09",
    "analytics",
    "framework"
-  ],
-  [
-   "2026-09",
-   "analytics",
-   "measurement"
   ],
   [
    "2026-09",
@@ -112068,11 +111758,6 @@
    "2026-09",
    "b2b",
    "measurement"
-  ],
-  [
-   "2026-09",
-   "brand",
-   "case-study"
   ],
   [
    "2026-09",
@@ -114008,11 +113693,6 @@
    "2026-09",
    "consumer-behavior",
    "case-study"
-  ],
-  [
-   "2026-09",
-   "consumer-behavior",
-   "empirical"
   ],
   [
    "2026-09",
@@ -116258,16 +115938,6 @@
    "2026-09",
    "cx-retail",
    "empirical"
-  ],
-  [
-   "2026-09",
-   "cx-retail",
-   "framework"
-  ],
-  [
-   "2026-09",
-   "cx-retail",
-   "framework"
   ],
   [
    "2026-09",
@@ -116432,11 +116102,6 @@
   [
    "2026-09",
    "cx-retail",
-   "framework"
-  ],
-  [
-   "2026-09",
-   "cx-retail",
    "measurement"
   ],
   [
@@ -116943,11 +116608,6 @@
    "2026-09",
    "digital-marketing",
    "case-study"
-  ],
-  [
-   "2026-09",
-   "digital-marketing",
-   "empirical"
   ],
   [
    "2026-09",
@@ -118528,16 +118188,6 @@
    "2026-09",
    "social-media",
    "case-study"
-  ],
-  [
-   "2026-09",
-   "social-media",
-   "empirical"
-  ],
-  [
-   "2026-09",
-   "social-media",
-   "empirical"
   ],
   [
    "2026-09",
@@ -119768,11 +119418,6 @@
    "2026-09",
    "social-media",
    "measurement"
-  ],
-  [
-   "2026-09",
-   "social-media",
-   "review"
   ],
   [
    "2026-09",
@@ -120278,11 +119923,6 @@
    "2026-09",
    "survey",
    "case-study"
-  ],
-  [
-   "2026-09",
-   "survey",
-   "empirical"
   ],
   [
    "2026-09",
@@ -123813,16 +123453,6 @@
    "2026-10",
    "ai-marketing",
    "empirical"
-  ],
-  [
-   "2026-10",
-   "ai-marketing",
-   "framework"
-  ],
-  [
-   "2026-10",
-   "ai-marketing",
-   "framework"
   ],
   [
    "2026-10",
@@ -125557,11 +125187,6 @@
   [
    "2026-10",
    "brand",
-   "case-study"
-  ],
-  [
-   "2026-10",
-   "brand",
    "empirical"
   ],
   [
@@ -128808,11 +128433,6 @@
    "2026-10",
    "content-marketing",
    "case-study"
-  ],
-  [
-   "2026-10",
-   "content-marketing",
-   "empirical"
   ],
   [
    "2026-10",
@@ -131428,11 +131048,6 @@
    "2026-10",
    "digital-marketing",
    "empirical"
-  ],
-  [
-   "2026-10",
-   "digital-marketing",
-   "framework"
   ],
   [
    "2026-10",
@@ -132578,11 +132193,6 @@
    "2026-10",
    "social-media",
    "case-study"
-  ],
-  [
-   "2026-10",
-   "social-media",
-   "empirical"
   ],
   [
    "2026-10",
@@ -135958,11 +135568,6 @@
    "2026-10",
    "survey",
    "measurement"
-  ],
-  [
-   "2026-10",
-   "survey",
-   "review"
   ],
   [
    "2026-10",
@@ -138307,11 +137912,6 @@
   [
    "2026-11",
    "ai-marketing",
-   "framework"
-  ],
-  [
-   "2026-11",
-   "ai-marketing",
    "measurement"
   ],
   [
@@ -143848,16 +143448,6 @@
    "2026-11",
    "cx-retail",
    "review"
-  ],
-  [
-   "2026-11",
-   "cx-retail",
-   "theory"
-  ],
-  [
-   "2026-11",
-   "cx-retail",
-   "theory"
   ],
   [
    "2026-11",
@@ -144178,21 +143768,6 @@
    "2026-11",
    "digital-marketing",
    "case-study"
-  ],
-  [
-   "2026-11",
-   "digital-marketing",
-   "empirical"
-  ],
-  [
-   "2026-11",
-   "digital-marketing",
-   "empirical"
-  ],
-  [
-   "2026-11",
-   "digital-marketing",
-   "empirical"
   ],
   [
    "2026-11",
@@ -145793,11 +145368,6 @@
    "2026-11",
    "social-media",
    "case-study"
-  ],
-  [
-   "2026-11",
-   "social-media",
-   "empirical"
   ],
   [
    "2026-11",
@@ -148918,11 +148488,6 @@
    "2026-12",
    "ai-marketing",
    "case-study"
-  ],
-  [
-   "2026-12",
-   "ai-marketing",
-   "empirical"
   ],
   [
    "2026-12",
@@ -150877,11 +150442,6 @@
   [
    "2026-12",
    "b2b",
-   "empirical"
-  ],
-  [
-   "2026-12",
-   "b2b",
    "framework"
   ],
   [
@@ -151688,21 +151248,6 @@
    "2026-12",
    "brand",
    "empirical"
-  ],
-  [
-   "2026-12",
-   "brand",
-   "framework"
-  ],
-  [
-   "2026-12",
-   "brand",
-   "framework"
-  ],
-  [
-   "2026-12",
-   "brand",
-   "framework"
   ],
   [
    "2026-12",
@@ -152568,11 +152113,6 @@
    "2026-12",
    "consumer-behavior",
    "case-study"
-  ],
-  [
-   "2026-12",
-   "consumer-behavior",
-   "empirical"
   ],
   [
    "2026-12",
@@ -154577,26 +154117,6 @@
   [
    "2026-12",
    "cx-retail",
-   "framework"
-  ],
-  [
-   "2026-12",
-   "cx-retail",
-   "framework"
-  ],
-  [
-   "2026-12",
-   "cx-retail",
-   "measurement"
-  ],
-  [
-   "2026-12",
-   "cx-retail",
-   "measurement"
-  ],
-  [
-   "2026-12",
-   "cx-retail",
    "measurement"
   ],
   [
@@ -154853,11 +154373,6 @@
    "2026-12",
    "cx-retail",
    "review"
-  ],
-  [
-   "2026-12",
-   "cx-retail",
-   "theory"
   ],
   [
    "2026-12",
@@ -155083,11 +154598,6 @@
    "2026-12",
    "digital-marketing",
    "case-study"
-  ],
-  [
-   "2026-12",
-   "digital-marketing",
-   "empirical"
   ],
   [
    "2026-12",
@@ -155533,11 +155043,6 @@
    "2026-12",
    "digital-marketing",
    "empirical"
-  ],
-  [
-   "2026-12",
-   "digital-marketing",
-   "framework"
   ],
   [
    "2026-12",
@@ -156298,11 +155803,6 @@
    "2026-12",
    "social-media",
    "case-study"
-  ],
-  [
-   "2026-12",
-   "social-media",
-   "empirical"
   ],
   [
    "2026-12",
@@ -157378,16 +156878,6 @@
    "2026-12",
    "social-media",
    "measurement"
-  ],
-  [
-   "2026-12",
-   "social-media",
-   "measurement"
-  ],
-  [
-   "2026-12",
-   "social-media",
-   "review"
   ],
   [
    "2026-12",
@@ -157668,11 +157158,6 @@
    "2026-12",
    "social-media",
    "review"
-  ],
-  [
-   "2026-12",
-   "social-media",
-   "theory"
   ],
   [
    "2026-12",
@@ -157873,16 +157358,6 @@
    "2026-12",
    "survey",
    "case-study"
-  ],
-  [
-   "2026-12",
-   "survey",
-   "empirical"
-  ],
-  [
-   "2026-12",
-   "survey",
-   "empirical"
   ],
   [
    "2026-12",
@@ -159265,108 +158740,108 @@
  "keyword_bursts": [
   {
    "keyword": "benchmark",
-   "recent": 509,
-   "total": 588,
+   "recent": 508,
+   "total": 587,
    "burst_score": 1.41,
-   "recent_share": 0.026
+   "recent_share": 0.0261
   },
   {
    "keyword": "autonomous",
    "recent": 321,
    "total": 396,
    "burst_score": 1.32,
-   "recent_share": 0.0164
+   "recent_share": 0.0165
   },
   {
    "keyword": "evaluation",
-   "recent": 1743,
-   "total": 2163,
+   "recent": 1731,
+   "total": 2151,
    "burst_score": 1.31,
-   "recent_share": 0.0892
+   "recent_share": 0.0889
   },
   {
    "keyword": "framework",
-   "recent": 5877,
-   "total": 7581,
+   "recent": 5849,
+   "total": 7550,
    "burst_score": 1.26,
-   "recent_share": 0.3006
+   "recent_share": 0.3004
   },
   {
    "keyword": "human",
-   "recent": 2093,
-   "total": 2821,
+   "recent": 2087,
+   "total": 2811,
    "burst_score": 1.21,
-   "recent_share": 0.1071
+   "recent_share": 0.1072
   },
   {
    "keyword": "dataset",
-   "recent": 788,
-   "total": 1069,
+   "recent": 787,
+   "total": 1068,
    "burst_score": 1.2,
-   "recent_share": 0.0403
+   "recent_share": 0.0404
   },
   {
    "keyword": "model",
-   "recent": 7225,
-   "total": 9941,
+   "recent": 7186,
+   "total": 9891,
    "burst_score": 1.18,
-   "recent_share": 0.3696
+   "recent_share": 0.369
   },
   {
    "keyword": "survey",
-   "recent": 3022,
-   "total": 4175,
+   "recent": 3009,
+   "total": 4156,
    "burst_score": 1.18,
-   "recent_share": 0.1546
+   "recent_share": 0.1545
   },
   {
    "keyword": "system",
-   "recent": 5830,
-   "total": 8085,
+   "recent": 5795,
+   "total": 8042,
    "burst_score": 1.17,
-   "recent_share": 0.2982
+   "recent_share": 0.2976
   },
   {
    "keyword": "scalable",
-   "recent": 237,
-   "total": 344,
+   "recent": 236,
+   "total": 343,
    "burst_score": 1.12,
    "recent_share": 0.0121
   },
   {
    "keyword": "review",
-   "recent": 5092,
-   "total": 7558,
+   "recent": 5078,
+   "total": 7539,
    "burst_score": 1.1,
-   "recent_share": 0.2605
+   "recent_share": 0.2608
   },
   {
    "keyword": "novel",
-   "recent": 706,
-   "total": 1080,
+   "recent": 698,
+   "total": 1071,
    "burst_score": 1.06,
-   "recent_share": 0.0361
+   "recent_share": 0.0358
   },
   {
    "keyword": "analysis",
-   "recent": 6600,
-   "total": 10238,
+   "recent": 6553,
+   "total": 10180,
    "burst_score": 1.05,
-   "recent_share": 0.3376
+   "recent_share": 0.3365
   },
   {
    "keyword": "learning",
-   "recent": 1870,
-   "total": 2902,
+   "recent": 1866,
+   "total": 2895,
    "burst_score": 1.05,
-   "recent_share": 0.0957
+   "recent_share": 0.0958
   },
   {
    "keyword": "method",
-   "recent": 5350,
-   "total": 8358,
+   "recent": 5315,
+   "total": 8313,
    "burst_score": 1.04,
-   "recent_share": 0.2737
+   "recent_share": 0.2729
   }
  ]
 }

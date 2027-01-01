@@ -108,29 +108,29 @@ This repo is designed to be driven by coding agents (OpenCode, Claude Code, …)
 
 ## 📊 Corpus Statistics
 
-**31,774 papers** across **11 categories**.
-Sources: **arXiv** 1528 (5%) · **DOI** 25767 (81%) · **Other** 4479 (14%).
+**31,669 papers** across **11 categories**.
+Sources: **arXiv** 1528 (5%) · **DOI** 25681 (81%) · **Other** 4460 (14%).
 Full paper list: [GitHub Pages site](https://tobias-weiss-ai-xr.github.io/marketing-research).
 
 ### Top categories
 
 | Category | Papers | Recent | |
 |----------|--------|--------|-
-| AI & Marketing | **6288** | 3962 | ████████████ |
-| Social Media & Creator Marketing | **4666** | 2671 | █████████░░░ |
-| Digital & Performance Marketing | **4319** | 2453 | ████████░░░░ |
-| Surveys, Trends & Meta-Studies | **3600** | 2611 | ███████░░░░░ |
-| Consumer Behavior & Psychology | **3456** | 2207 | ███████░░░░░ |
-| Brand Strategy & Management | **3314** | 2223 | ██████░░░░░░ |
-| Customer Experience, Omnichannel & Retail | **2583** | 1610 | █████░░░░░░░ |
-| Content & Storytelling | **1278** | 640 | ██░░░░░░░░░░ |
-| Analytics, Attribution & Measurement | **1055** | 574 | ██░░░░░░░░░░ |
-| Data, Privacy & Cookieless Advertising | **751** | 357 | █░░░░░░░░░░░ |
-| B2B & Account-Based Marketing | **464** | 241 | █░░░░░░░░░░░ |
+| AI & Marketing | **6269** | 3954 | ████████████ |
+| Social Media & Creator Marketing | **4650** | 2659 | █████████░░░ |
+| Digital & Performance Marketing | **4305** | 2443 | ████████░░░░ |
+| Surveys, Trends & Meta-Studies | **3587** | 2598 | ███████░░░░░ |
+| Consumer Behavior & Psychology | **3450** | 2203 | ███████░░░░░ |
+| Brand Strategy & Management | **3305** | 2216 | ██████░░░░░░ |
+| Customer Experience, Omnichannel & Retail | **2569** | 1597 | █████░░░░░░░ |
+| Content & Storytelling | **1273** | 638 | ██░░░░░░░░░░ |
+| Analytics, Attribution & Measurement | **1049** | 569 | ██░░░░░░░░░░ |
+| Data, Privacy & Cookieless Advertising | **750** | 357 | █░░░░░░░░░░░ |
+| B2B & Account-Based Marketing | **462** | 239 | █░░░░░░░░░░░ |
 
 ## 📚 Paper list
 
-All **31774 papers** (grouped by category, subcategory and year) live in **[PAPERS.md](PAPERS.md)** — kept out of this README to keep it readable.
+All **31669 papers** (grouped by category, subcategory and year) live in **[PAPERS.md](PAPERS.md)** — kept out of this README to keep it readable.
 
 Browsable alternatives:
 
