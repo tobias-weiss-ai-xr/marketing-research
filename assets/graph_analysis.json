@@ -28,7 +28,7 @@
   {
    "id": "analytics",
    "name": "Analytics, Attribution & Measurement",
-   "count": 1052,
+   "count": 1055,
    "trajectory": {
     "1987": 1,
     "1988": 1,
@@ -43,18 +43,18 @@
     "2023": 23,
     "2024": 151,
     "2025": 297,
-    "2026": 571
+    "2026": 574
    },
    "momentum": {
     "id": "analytics",
     "name": "Analytics",
-    "total": 1052,
-    "recent": 571,
+    "total": 1055,
+    "recent": 574,
     "prior": 297,
-    "growth_pct": 92.3,
-    "recent_share": 0.543,
-    "papers_per_month": 47.6,
-    "score": 146.6
+    "growth_pct": 93.3,
+    "recent_share": 0.544,
+    "papers_per_month": 47.8,
+    "score": 147.7
    }
   },
   {
@@ -204,25 +204,25 @@
   {
    "id": "privacy-data",
    "name": "Data, Privacy & Cookieless Advertising",
-   "count": 750,
+   "count": 751,
    "trajectory": {
     "2016": 1,
     "2019": 1,
     "2023": 9,
     "2024": 150,
     "2025": 233,
-    "2026": 356
+    "2026": 357
    },
    "momentum": {
     "id": "privacy-data",
     "name": "Privacy Data",
-    "total": 750,
-    "recent": 356,
+    "total": 751,
+    "recent": 357,
     "prior": 233,
-    "growth_pct": 52.8,
+    "growth_pct": 53.2,
     "recent_share": 0.475,
-    "papers_per_month": 29.7,
-    "score": 100.3
+    "papers_per_month": 29.8,
+    "score": 100.7
    }
   },
   {
@@ -285,7 +285,7 @@
   {
    "id": "empirical",
    "name": "Empirical Studies",
-   "count": 12878
+   "count": 12881
   },
   {
    "id": "framework",
@@ -295,7 +295,7 @@
   {
    "id": "measurement",
    "name": "Measurement & Methods",
-   "count": 2511
+   "count": 2512
   },
   {
    "id": "review",
@@ -63657,6 +63657,16 @@
   [
    "2026-01",
    "analytics",
+   "empirical"
+  ],
+  [
+   "2026-01",
+   "analytics",
+   "empirical"
+  ],
+  [
+   "2026-01",
+   "analytics",
    "framework"
   ],
   [
@@ -150807,6 +150817,11 @@
   [
    "2026-12",
    "analytics",
+   "measurement"
+  ],
+  [
+   "2026-12",
+   "analytics",
    "review"
   ],
   [
@@ -156048,6 +156063,11 @@
    "2026-12",
    "digital-marketing",
    "theory"
+  ],
+  [
+   "2026-12",
+   "privacy-data",
+   "empirical"
   ],
   [
    "2026-12",
@@ -159163,7 +159183,7 @@
  "venues": [
   {
    "name": "Zenodo (CERN European Organization for Nuclear Research)",
-   "papers": 2443
+   "papers": 2444
   },
   {
    "name": "SSRN Electronic Journal",
@@ -159259,15 +159279,15 @@
   },
   {
    "keyword": "evaluation",
-   "recent": 1742,
-   "total": 2162,
+   "recent": 1743,
+   "total": 2163,
    "burst_score": 1.31,
-   "recent_share": 0.0891
+   "recent_share": 0.0892
   },
   {
    "keyword": "framework",
-   "recent": 5876,
-   "total": 7580,
+   "recent": 5877,
+   "total": 7581,
    "burst_score": 1.26,
    "recent_share": 0.3006
   },
@@ -159280,17 +159300,17 @@
   },
   {
    "keyword": "dataset",
-   "recent": 787,
-   "total": 1068,
+   "recent": 788,
+   "total": 1069,
    "burst_score": 1.2,
    "recent_share": 0.0403
   },
   {
    "keyword": "model",
-   "recent": 7222,
-   "total": 9938,
+   "recent": 7225,
+   "total": 9941,
    "burst_score": 1.18,
-   "recent_share": 0.3695
+   "recent_share": 0.3696
   },
   {
    "keyword": "survey",
@@ -159304,7 +159324,7 @@
    "recent": 5830,
    "total": 8085,
    "burst_score": 1.17,
-   "recent_share": 0.2983
+   "recent_share": 0.2982
   },
   {
    "keyword": "scalable",
@@ -159329,22 +159349,22 @@
   },
   {
    "keyword": "analysis",
-   "recent": 6599,
-   "total": 10237,
+   "recent": 6600,
+   "total": 10238,
    "burst_score": 1.05,
    "recent_share": 0.3376
   },
   {
    "keyword": "learning",
-   "recent": 1869,
-   "total": 2901,
+   "recent": 1870,
+   "total": 2902,
    "burst_score": 1.05,
-   "recent_share": 0.0956
+   "recent_share": 0.0957
   },
   {
    "keyword": "method",
-   "recent": 5349,
-   "total": 8357,
+   "recent": 5350,
+   "total": 8358,
    "burst_score": 1.04,
    "recent_share": 0.2737
   }

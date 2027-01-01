@@ -837089,3 +837089,115 @@ papers:
     to improve customer retention, strengthen brand relationships and achieve competitive
     advantage in the digital marketplace.
   venue: Iconic Research and Engineering Journals
+- title: Integrating Causal Inference with Multi-Channel Attribution for Equitable
+    Pharmaceutical Marketing Effectiveness Evaluation
+  date: 2026-01
+  url: https://pinnaclepubs.com/index.php/JSISI/article/view/522/510
+  category: analytics
+  subcategory: empirical
+  authors:
+  - 潘正浩
+  abstract: The pharmaceutical industry confronts significant challenges measuring
+    marketing effectiveness across digital and traditional channels while meeting
+    health equity mandates. Traditional attribution approaches inadequately address
+    confounding variables in observational data, yielding suboptimal budget allocation
+    and inequitable demographic reach. This research proposes an integrated framework
+    combining causal inference with multi-channel attribution modeling for pharmaceutical
+    marketing evaluation. The framework incorporates propensity score matching, Bayesian
+    marketing mix modeling with adstock effects, and equity-aware stratification.
+    Empirical validation demonstrates 23.4% higher predictive accuracy versus last-touch
+    attribution while identifying effectiveness disparities across demographic subgroups.
+    Findings provide actionable guidance for pharmaceutical marketers optimizing resource
+    allocation while ensuring equitable medical information access across patient
+    populations.
+  venue: 'RePEc: Research Papers in Economics'
+- title: UPAYA PENGUATAN JARINGAN PELANGGAN B2B FREIGHT FORWARDER MELALUI INTEGRASI
+    SWOT, NPS, QSPM
+  date: 2026-12
+  url: https://journal.ppns.ac.id/index.php/MBMC/article/view/4536
+  category: analytics
+  subcategory: measurement
+  authors:
+  - Dimas Pramudia
+  - Danis Maulana
+  - Ovi Prina Gastriani
+  abstract: 'Penelitian ini mengkaji strategi pemasaran business-to-business (B2B)
+    pada perusahaan freight forwarder di Surabaya, dengan pelanggan aktif menurun
+    dari 36 (2023) menjadi 26 (2025) di tengah pertumbuhan kompetitor. Penelitian
+    menggunakan pendekatan kuantitatif terapan. Faktor internal dan eksternal diidentifikasi
+    melalui pendekatan Marketing Mix Modeling dan dievaluasi dengan matriks IFE dan
+    EFE berdasarkan kuesioner dari 39 pelanggan dan lima pakar internal. Matriks Internal-Eksternal
+    menempatkan perusahaan pada kuadran Hold and Maintain (IFE = 2,83; EFE = 2,72).
+    Alternatif strategi dari matriks TOWS diprioritaskan menggunakan Quantitative
+    Strategic Planning Matrix (QSPM), sementara Net Promoter Score sebesar 5,2% memvalidasi
+    urgensi strategi berbasis relasi pelanggan. Empat strategi prioritas dihasilkan:
+    perbaikan tracking real-time (TAS 6,85), diskon pelanggan tetap (TAS 6,68), promosi
+    rutin WhatsApp (TAS 5,66), dan konten digital edukatif (TAS 4,90), diterjemahkan
+    ke dalam Key Performance Indicator berbasis leading dan lagging indicator. Uji
+    coba pada strategi WhatsApp menghasilkan skor kategori kuning (4,37), mengindikasikan
+    kesenjangan antara intensitas promosi dan respons pelanggan. Berbeda dari penelitian
+    SWOT-QSPM terdahulu yang banyak dilakukan pada konteks business-to-consumer atau
+    UMKM, penelitian ini menemukan bahwa pelanggan B2B jasa freight forwarder lebih
+    mengutamakan keandalan operasional dibandingkan intensitas promosi.'
+  venue: Proceeding Maritime Business Management Conference
+- title: LLM-Augmented Machine Learning for Cross-Channel Media Allocation in E-Commerce
+    Marketing
+  date: 2026-01
+  url: https://pinnaclepubs.com/index.php/JSPP/article/view/981/940
+  category: analytics
+  subcategory: empirical
+  authors:
+  - Xiaochen Li
+  - Siquan Meng
+  - Jason Wang
+  abstract: 'This paper develops and evaluates an LLM-augmented machine-learning workflow
+    for cross-channel media allocation in e-commerce marketing. The empirical analysis
+    uses the Multi-Region Marketing Mix Modelling dataset released on Figshare, which
+    contains anonymized marketing and purchase observations for e-commerce brands
+    across regions and digital channels. Daily observations were aggregated to a weekly
+    panel of 19, 082 brand-region time-series records. Media spend was represented
+    at the Google, Meta, and TikTok platform level, with adstock and saturation transformations,
+    non-paid demand controls, seasonality, panel fixed effects, and a time-based train-validation-test
+    design. Four models were compared: Ridge MMM, Elastic Net MMM, Random Forest,
+    and XGBoost. Random Forest achieved the best out-of-sample sMAPE of 0.322 and
+    log-scale R2 of 0.908 on the held-out test period, outperforming regularized linear
+    MMM baselines while preserving an interpretable allocation layer. Counterfactual
+    fixed-budget simulations shifted average allocation from 69.3% Google, 30.5% Meta,
+    and 0.3% TikTok to 87.1% Google, 11.5% Meta, and 1.4% TikTok. The median predicted
+    lift was 5.17%, and the 5%-95% trimmed mean lift was 24.56%. A constrained language-model
+    memo layer converted the empirical outputs into channel-specific recommendations
+    and guardrails. The study shows that MMM-style feature engineering, supervised
+    learning, privacy-aware incrementality analysis, and LLM-assisted explanation
+    can be combined into a reproducible decision-support pipeline for e-commerce media
+    planning.'
+  venue: 'RePEc: Research Papers in Economics'
+- title: Influence of Ai-Personalized Social Media Advertising on Nutraceutical Purchase
+    Intention Among Youth
+  date: 2026-12
+  url: https://doi.org/10.5281/zenodo.25783667
+  category: privacy-data
+  subcategory: empirical
+  authors:
+  - Patil Pallavi
+  - Bhalerao Harshali
+  abstract: This paper seeks to determine the effect of personalized advertisements
+    via AI on the intention to buy nutraceutical products. A large number of firms
+    now use various forms of AI to target consumers with ads suited to their tastes
+    and preferences, web surfing habits and other activities. Accordingly, this research
+    attempts to ascertain the impact of various aspects of such personalized ads,
+    namely degree of personalization, relevance to the individual, accuracy of products
+    recommended, and information provided in the ad, on the intention of young people
+    to make a purchase. The effect of consumer trust, value and engagement as mediators
+    and privacy issues and knowledge of AI as moderators is also studied. A descriptive
+    and analytical quantitative method with empirical investigation would be followed.
+    All users of social media in the age group 18 to 30 years would form the universe
+    for the study and around 150 samples were proposed. Responses to a structured
+    questionnaire on 5 point Likert scales would form the primary data, supplemented
+    with information from secondary sources. Various statistics would be calculated,
+    such as frequencies, percentages, means, SD, Cronbach's Alpha, factors, correlation
+    and regression, in addition to tests of mediation, moderation, and SEM. Results
+    would be useful in determining the impact of AI based advertising and various
+    aspects relating to trust and privacy on intention to purchase nutraceuticals.
+    The results could help companies in this field and other marketers devise suitable
+    strategies to advertise their products in a frank and consumer friendly manner
+  venue: Zenodo (CERN European Organization for Nuclear Research)

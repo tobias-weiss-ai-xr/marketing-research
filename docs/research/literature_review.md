@@ -1,7 +1,7 @@
 # Literature Review
 
 **Generated:** 2027-01-01  
-**Corpus:** 31,770 papers across 11 categories
+**Corpus:** 31,774 papers across 11 categories
 
 > Synthesis of the corpus. Category insights are grounded in title/abstract analysis of the papers themselves.
 
@@ -21,7 +21,7 @@
 | 8 | Content & Storytelling | 1278 |
 
 **Time span:** 1987–2026 (median year 2016)
-**Dominant aspects:** Empirical Studies (12878), Frameworks & Models (5563), Reviews & Surveys (5502)
+**Dominant aspects:** Empirical Studies (12881), Frameworks & Models (5563), Reviews & Surveys (5502)
 
 ---
 
@@ -37,8 +37,8 @@
 | Social Media | 4666 | 2671 | 993 | +169% | 57% | 222.6 |
 | Digital Marketing | 4319 | 2453 | 1011 | +143% | 57% | 204.4 |
 | B2B | 464 | 241 | 121 | +99% | 52% | 20.1 |
-| Analytics | 1052 | 571 | 297 | +92% | 54% | 47.6 |
-| Privacy Data | 750 | 356 | 233 | +53% | 48% | 29.7 |
+| Analytics | 1055 | 574 | 297 | +93% | 54% | 47.8 |
+| Privacy Data | 751 | 357 | 233 | +53% | 48% | 29.8 |
 | Content Marketing | 1278 | 640 | 440 | +46% | 50% | 53.3 |
 
 ---
@@ -172,7 +172,7 @@
 
 ### Analytics, Attribution & Measurement (`analytics`)
 
-**Corpus size:** 1052 papers
+**Corpus size:** 1055 papers
 
 **Recent papers:**
 
@@ -184,7 +184,7 @@
 
 ### Data, Privacy & Cookieless Advertising (`privacy-data`)
 
-**Corpus size:** 750 papers
+**Corpus size:** 751 papers
 
 **Recent papers:**
 

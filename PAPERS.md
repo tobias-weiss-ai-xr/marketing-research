@@ -1,6 +1,6 @@
 # 📚 Paper list
 
-31770 papers · generated from `papers.yaml` — do not edit by hand.
+31774 papers · generated from `papers.yaml` — do not edit by hand.
 
 
 - [📚 AI & Marketing](#ai-&-marketing)
@@ -24229,6 +24229,8 @@
 - [2026] **DATA-DRIVEN ATTRIBUTION IN ONLINE MARKETING: CAPABILITIES AND LIMITATIONS IN EVALUATING THE EFFECTIVENESS OF ADVERTISING CHANNELS** *EKONOMIKA I UPRAVLENIE: PROBLEMY, RESHENIYA* [[paper](https://doi.org/10.36871/ek.up.p.r.2026.09.13.030)]
 - [2026] **The Current Marketing Trend in the Context of Toyota's Marketing Strategy** *SSRN Electronic Journal* [[paper](https://doi.org/10.2139/ssrn.7728658)]
 - [2026] **Essays on the Decision Value of Data in Marketing Measurement and Targeting** *ScholarlyCommons (University of Pennsylvania)* [[paper](https://repository.upenn.edu/handle/20.500.14332/62758)]
+- [2026] **Integrating Causal Inference with Multi-Channel Attribution for Equitable Pharmaceutical Marketing Effectiveness Evaluation** *RePEc: Research Papers in Economics* [[paper](https://pinnaclepubs.com/index.php/JSISI/article/view/522/510)]
+- [2026] **LLM-Augmented Machine Learning for Cross-Channel Media Allocation in E-Commerce Marketing** *RePEc: Research Papers in Economics* [[paper](https://pinnaclepubs.com/index.php/JSPP/article/view/981/940)]
 
 ##### 2025
 
@@ -24775,6 +24777,7 @@
 - [2026] **J. Lokman's STCC Loop — Trademark & Provenance Monograph (Version 5.0)** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.25137985)]
 - [2026] **Quantum Machine Learning for Predictive Consumer Behavior Modeling: Comparing Accuracy and Insights Against Traditional AI Approaches in Marketing Analytics** *Next Generation Journal for The Young Researchers* [[paper](https://doi.org/10.62802/ngjyr.223)]
 - [2026] **Medición del retorno marginal de medios en commerce media: un método de soporte a la decisión de inversión publicitaria para una categoría de mejoramiento del hogar** *instname:Universidad de los Andes* [[paper](https://hdl.handle.net/1992/80138)]
+- [2026] **UPAYA PENGUATAN JARINGAN PELANGGAN B2B FREIGHT FORWARDER MELALUI INTEGRASI SWOT, NPS, QSPM** *Proceeding Maritime Business Management Conference* [[paper](https://journal.ppns.ac.id/index.php/MBMC/article/view/4536)]
 - [2026] **AI-Powered Marketing Analytics Tools** [[paper](https://doi.org/10.59646/861)]
 - [2026] **Beyond explanation: the evolving role of PLS-SEM in marketing analytics** *Journal of Marketing Analytics* [[paper](https://doi.org/10.1057/s41270-026-00565-0)]
 - [2026] **Digital Marketing Analytics for Hospitality: Measurement Systems, KPI Development, and Campaign Auditing** *Open Science Framework* [[paper](https://doi.org/10.17605/osf.io/pxahg)]
@@ -25241,6 +25244,7 @@
 - [2026] **ARTIFICIAL INTELLIGENCE VERSUS PRIVACY LAWS: THE VALUE OF PERSONAL DATA AND BIOMETRIC PRIVACY RISKS** *Cluj University Journal. Interdisciplinary: Social Sciences and Humanities* [[paper](https://doi.org/10.61846/cuji-ssh.2026.4.05)]
 - [2026] **ADTT: Identifying JavaScript Trackers via Interaction Simulation and Dynamic Taint Tracking** *arXiv* [[paper](https://arxiv.org/abs/2612.30492)]
 - [2026] **INTERNET MEMES AS A TECHNOLOGY OF POLITICAL DISCOURSE FRAMING** *Politology bulletin* [[paper](https://doi.org/10.17721/2415-881x.2026.100.5.12-24)]
+- [2026] **Influence of Ai-Personalized Social Media Advertising on Nutraceutical Purchase Intention Among Youth** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.25783667)]
 - [2026] **Automated Frameworks to Evaluate Web Security and Privacy** *University of Illinois Chicago* [[paper](https://doi.org/10.25417/uic.34925598)]
 - [2026] **Promotion and Regulation of Online Gaming Act, 2025: A Legal, Constitutional, Social and Comparative Study** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.23859729)]
 - [2026] **Self-supervised Vertical Federated Advertising via Fine-Grained Multi-scale Perturbation–Detection** *Lecture notes in computer science* [[paper](https://doi.org/10.1007/978-981-92-7738-4_39)]

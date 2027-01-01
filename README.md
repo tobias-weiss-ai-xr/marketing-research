@@ -108,8 +108,8 @@ This repo is designed to be driven by coding agents (OpenCode, Claude Code, …)
 
 ## 📊 Corpus Statistics
 
-**31,770 papers** across **11 categories**.
-Sources: **arXiv** 1528 (5%) · **DOI** 25766 (81%) · **Other** 4476 (14%).
+**31,774 papers** across **11 categories**.
+Sources: **arXiv** 1528 (5%) · **DOI** 25767 (81%) · **Other** 4479 (14%).
 Full paper list: [GitHub Pages site](https://tobias-weiss-ai-xr.github.io/marketing-research).
 
 ### Top categories
@@ -124,13 +124,13 @@ Full paper list: [GitHub Pages site](https://tobias-weiss-ai-xr.github.io/market
 | Brand Strategy & Management | **3314** | 2223 | ██████░░░░░░ |
 | Customer Experience, Omnichannel & Retail | **2583** | 1610 | █████░░░░░░░ |
 | Content & Storytelling | **1278** | 640 | ██░░░░░░░░░░ |
-| Analytics, Attribution & Measurement | **1052** | 571 | ██░░░░░░░░░░ |
-| Data, Privacy & Cookieless Advertising | **750** | 356 | █░░░░░░░░░░░ |
+| Analytics, Attribution & Measurement | **1055** | 574 | ██░░░░░░░░░░ |
+| Data, Privacy & Cookieless Advertising | **751** | 357 | █░░░░░░░░░░░ |
 | B2B & Account-Based Marketing | **464** | 241 | █░░░░░░░░░░░ |
 
 ## 📚 Paper list
 
-All **31770 papers** (grouped by category, subcategory and year) live in **[PAPERS.md](PAPERS.md)** — kept out of this README to keep it readable.
+All **31774 papers** (grouped by category, subcategory and year) live in **[PAPERS.md](PAPERS.md)** — kept out of this README to keep it readable.
 
 Browsable alternatives:
 
