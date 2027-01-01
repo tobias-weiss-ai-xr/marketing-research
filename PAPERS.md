@@ -1,6 +1,6 @@
 # 📚 Paper list
 
-31747 papers · generated from `papers.yaml` — do not edit by hand.
+31770 papers · generated from `papers.yaml` — do not edit by hand.
 
 
 - [📚 AI & Marketing](#ai-&-marketing)
@@ -279,6 +279,8 @@
 - [2026] **SCALE DEVELOPMENT: PRE-SERVICE TEACHERS’ ATTITUDES TOWARDS AI IN PRIMARY MOTHER TONGUE TEACHING** *International Online Journal of Primary Education* [[paper](https://iojpe.org/index.php/iojpe/article/view/542)]
 - [2026] **FEATURES OF USING DIGITAL MARKETING TOOLS IN THE FIELD OF ADMINISTRATIVE SERVICES** *REVIEW OF TRANSPORT ECONOMICS AND MANAGEMENT* [[paper](https://doi.org/10.15802/rtem2026/371815)]
 - [2026] **Utilization of Agentic AI in Complex B2B Sales Operations** *ScholarSpace (University of Hawaii at Manoa)* [[paper](https://hdl.handle.net/10125/113854)]
+- [2026] **ПЕРСОНАЛІЗАЦІЯ МАРКЕТИНГОВИХ КОМУНІКАЦІЙ НА ОСНОВІ ШТУЧНОГО ІНТЕЛЕКТУ: ВПЛИВ НА ДОВІРУ ТА КУПІВЕЛЬНУ ПОВЕДІНКУ СПОЖИВАЧІВ** *Market Infrastructure* [[paper](https://doi.org/10.32782/infrastruct93-32)]
+- [2026] **When May an AI Sales Agent Reply? Buyer Inferences and Delegated Authority in Multi-Request B2B Inquiries** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.25741003)]
 - [2026] **Adoption and Effectiveness of AI-Personalized Email Marketing: A Cross-Industry Study of Indian Organizations** *Thesis Commons (OSF Preprints)* [[paper](https://doi.org/10.31237/osf.io/q8xc7_v1)]
 - [2026] **AI-DRIVEN DIGITAL MARKETING STRATEGIES IN THE PHARMACEUTICAL INDUSTRY: OPPORTUNITIES, CHALLENGES, AND FUTURE PERSPECTIVES** *World Journal of Pharmaceutical Research* [[paper](https://doi.org/10.5281/zenodo.23758863)]
 - [2026] **AI-DRIVEN MARKETING: GENERATIVE AI IN BRANDING AND MARKETING THEREOF** [[paper](https://doi.org/10.33774/coe-2026-433tc)]
@@ -4223,6 +4225,7 @@
 - [2026] **Transformasi Kompetensi SDM dalam Menghadapi Pemanfaatan Artificial Intelligence pada Industri Asuransi Studi Eksploratif di PT Asuransi MSIG Indonesia: Studi Eksploratif di PT Asuransi MSIG Indonesia** *Jurnal Deliberatif* [[paper](https://ejournal.gardapoli.or.id/index.php/deliberatif/article/view/90)]
 - [2026] **Brand Visibility, Trust, and Conversion in Agentic Commerce: Marketing Implications for E-Commerce** *Business Inform* [[paper](https://doi.org/10.32983/2222-4459-2026-10-659-667)]
 - [2026] **Human Touch or Algorithmic Pressure? Evaluating AI-based Relational Marketing and Customer Engagement Outcomes** *Vision: The Journal of Business Perspective* [[paper](https://doi.org/10.1177/09722629261513437)]
+- [2026] **Artificial Intelligence as an Instrument for Segmentation and Personalization of Marketing Communications: A Literature Study** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.25799195)]
 - [2026] **A Study on the Research Description Development at Grand View Research** *International Journal of Creative and Open Research in Engineering and Management* [[paper](https://doi.org/10.55041/ijcope.v2i11.032)]
 - [2026] **AI revenue workforces in 2026: a comparative review of AI agents for content, ads and sales follow-up** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.23929695)]
 - [2026] **Data and code: the accountability gap in generative AI brand communication research** *OSF Preprints (OSF Preprints)* [[paper](https://osf.io/mvkhj)]
@@ -5858,6 +5861,7 @@
 - [2026] **Agent-Based Planning Support System for Digital Out-of-Home Advertising** *Applied Sciences* [[paper](https://doi.org/10.3390/app0004710610)]
 - [2026] **АНАЛІЗ СТАНУ ТА ПЕРСПЕКТИВИ РОЗВИТКУ АВТОМАТИЗАЦІЇ ПРОЦЕСІВ УПРАВЛІННЯ ПЕРСОНАЛОМ НА ЗАСАДАХ ШТУЧНОГО ІНТЕЛЕКТУ** *Scientific periodicals of Ukraine* [[paper](https://eee.khpi.edu.ua/article/view/385173)]
 - [2026] **Strategi Pelatihan Desain Kemasan dan Labeling sebagai Branding UMKM Olahan Pala di Desa Taman Sari Kabupaten Bogor** *Jurnal Pengabdian Kepada Masyarakat Kalam* [[paper](https://jurnalprisanicendekia.com/index.php/kalam/article/view/617)]
+- [2026] **Impact of AI Marketing, Chatbot Ai, and Digital Payment Trust on Purchase Decisions: Moderating Role of Digital Customer Experience** *Jurnal Ekonomi Bisnis dan Manajemen* [[paper](https://doi.org/10.38204/ekobima.v4i2.3112)]
 - [2026] **AI-Driven Business: Transforming Business Operations, Decision-Making and Future Growth** [[paper](https://doi.org/10.33774/coe-2026-gwk0w)]
 - [2026] **Comportamiento temporal del consumo de antibióticos y asociación con variables climatológicas en Santiago de Cali** *Medicina UPB* [[paper](https://doi.org/10.18566/medupb.v45n2.a04)]
 - [2026] **SUN'IY INTELLEKT TEXNOLOGIYALARINING TASHKILOT MARKETINGI SAMARADORLIGINI OSHIRISHDAGI OʻRNI** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.23853427)]
@@ -6567,6 +6571,7 @@
 - [2026] **TRANSFORMASI DIGITAL DAN PEMANFAATAN SPORT ANALYTICS DALAM MENINGKATKAN NILAI EKONOMI INDUSTRI OLAHRAGA DI INDONESIA** *Pendas: Jurnal Ilmiah Pendidikan Dasar* [[paper](https://journal.unpas.ac.id/index.php/pendas/article/view/81685)]
 - [2026] **Digital marketing capability and firm performance in the hospitality industry: Evidence from five-star hotels in Addis Ababa, Ethiopia** *African Journal of Hospitality, Tourism and Leisure* [[paper](https://doi.org/10.46222/ajhtl.19770720.862)]
 - [2026] **AN EXPERIMENTAL ANALYSIS OF THE PERFORMANCE OF DIGITAL MARKETING IN A DIFFICULT PERIOD WITH APPLICATION TO THE GLOBAL ECONOMY** *Canadian Journal of Marketing Research* [[paper](https://doi.org/10.61336/cjmr.1604.91)]
+- [2026] **IMPROVING ACCOUNTING AND ANALYTICAL SUPPORT FOR ADVERTISING ACTIVITIES IN THE CONTEXT OF DIGITAL TRANSFORMATION** *Modern engineering and innovative technologies* [[paper](https://doi.org/10.30890/2567-5273.2026-48-02-054)]
 - [2026] **A Study on Digital Marketing Strategies for Lead Generation and Customer Acquisition in Professional Certification Training Services: A Case Study of Woxen Digital Pvt. Ltd.** *International Journal of Creative and Open Research in Engineering and Management* [[paper](https://doi.org/10.55041/ijcope.v2i11.009)]
 - [2026] **A Study on the Impact of Social Media and Digital Marketing on Consumer Buying Behaviour** *International Journal of Advanced Research in Science Communication and Technology* [[paper](https://doi.org/10.48175/ijarsct-40578)]
 - [2026] **Analysis of Instagram Digital Marketing and Product Quality, on Repurchase Intention in Tenpura Jakarta** *Advances In Social Humanities Research* [[paper](https://doi.org/10.46799/adv.v4i11.737)]
@@ -11030,6 +11035,8 @@
 - [2026] **Ekonomia e vëmendjes dhe emocionit: Një qasje metodologjike për ndërtimin e Indeksit të Ndikimit Emocional të Reklamës (INER)** *EkoInfo-Sistem* [[paper](https://doi.org/10.68906/umsh.ekoinfo.5.564)]
 - [2026] **Leveraging official social media marketing to enhance parasocial interaction, user satisfaction and eWOM** *Journal of Hospitality and Tourism Technology* [[paper](https://doi.org/10.1108/jhtt-08-2025-0703)]
 - [2026] **When Humor Meets Museum: The Curiosity and Motivational Experiential Learning Aroused by Memes** *International Journal of Tourism Research* [[paper](https://doi.org/10.1002/jtr.70481)]
+- [2026] **Peran User-Generated Content TikTok pada Brand Choice Generasi Z Dimediasi oleh Brand Recognition dan Recall** *TECHBUS (Technology Business and Entrepreneurship)* [[paper](https://doi.org/10.61245/techbus.v4i2.98)]
+- [2026] **The Influence of User-Generated Content on Social Media on Consumer Purchase Intention: The Role of Brand Trust as a Mediating Variable** *Journal of Human and Education (JAHE)* [[paper](https://jahe.or.id/index.php/jahe/article/view/3547)]
 - [2026] **A quantitative study of social media marketing practices and perceived small business growth in Afghanistan** *Journal of the International Council for Small Business* [[paper](https://doi.org/10.1080/26437015.2026.2753692)]
 - [2026] **Abuse of Data-Driven Market Power and Monopsony of Personal Data by Social Commerce Platforms from a Competition Law Perspective** *Journal of Scientific Interdisciplinary* [[paper](https://doi.org/10.62504/jsi1614)]
 - [2026] **ANALYSIS OF SOCIAL MEDIA MARKETING, INFLUENCER MARKETING AND WORD OF MOUTH ON PURCHASING DECISIONS AT WAJIR SEAFOOD** *International Journal of Economic Business Accounting Agriculture Management and Sharia Administration (IJEBAS)* [[paper](https://radjapublika.com/index.php/IJEBAS/article/view/6657)]
@@ -12955,6 +12962,7 @@
 - [2026] **Overcoming spatial friction digitally: How social media content quality shapes destination perceived value and travel purchase strategy** *Corporate and Business Strategy Review* [[paper](https://doi.org/10.22495/cbsrv8i1art2)]
 - [2026] **Strategi Edu-Marketing Melalui Media Sosial Dalam Membangun Kepercayaan Orang Tua pada Jasa Bimbingan Belajar** *Paedagogie* [[paper](https://doi.org/10.31603/paedagogie.214.17987)]
 - [2026] **Virtual Destination Marketing for Cape Coast: Leveraging Digital Technologies to Promote Heritage and Ecotourism** *BENTHAM SCIENCE PUBLISHERS eBooks* [[paper](https://doi.org/10.2174/9798898819095126010012)]
+- [2026] **Shared Media and Impulsive Brand Switching in Social Commerce: The Mediating Role of Consumer Awareness** *MAR-Ekonomi: Jurnal Manajemen, Akuntansi Dan Rumpun Ilmu Ekonomi* [[paper](https://jurnal.seaninstitute.or.id/index.php/marekonomi/article/view/1328)]
 - [2026] **Assessing The Economic Efficiency of The Proposed Marketing Strategy: A Methodological Framework for Tour Operators** *Central Asian Journal of Innovations on Tourism Management and Finance* [[paper](https://cajitmf.casjournal.org/index.php/CAJITMF/article/view/1447)]
 - [2026] **Consumer acceptance and market viability of artisanal granadilla wine in Puno, Peru: a concept test using the marketing mix and purchasing behavior approach** *Frontiers in Sustainable Food Systems* [[paper](https://doi.org/10.3389/fsufs.2026.1993902)]
 - [2026] **Corporate Marketing Discourse in Saudi Arabia: A Multidimensional Analysis** *International Review of Management and Marketing* [[paper](https://doi.org/10.32479/irmm.24978)]
@@ -13793,6 +13801,9 @@
 - [2026] **Role of digital and social media marketing in consumer behavior in Kathmandu Valley** *Nepalese Journal of Economics* [[paper](https://doi.org/10.3126/nje.v10i3.103898)]
 - [2026] **Impact of Social Media Marketing on Consumer Buying Behaviour: A Study with Reference to Gen-Z Consumers in Kodagu** *International Journal of Social Science Research (IJSSR)* [[paper](https://doi.org/10.70558/ijssr.2026.v3.i6.301526)]
 - [2026] **PENGARUH LIVE STREAMING, INFLUENCER MARKETING, DAN ONLINE CUSTOMER REVIEW TERHADAP KEPUTUSAN PEMBELIAN PRODUK GLOWGLOWING DI TIKTOK** *Jurnal Manajemen Pendidikan* [[paper](https://ejurnal.stkip-pessel.ac.id/index.php/jmp/article/view/4270)]
+- [2026] **Influence of Social Media Marketing Strategies on Customer Engagement** *Global Academic Journal of Economics and Business* [[paper](https://doi.org/10.36348/gajeb.2026.v08i06.091)]
+- [2026] **The Effects of Perceived Brand Transparency, Social Commerce Engagement, and Consumer Empowerment on Consumer Brand Advocacy Behavior among Green Product Consumers** *Journal of Social Science and Business Studies* [[paper](https://doi.org/10.61487/jssbs.v4i4.344)]
+- [2026] **User Generated Content and Consumer Trust: Their Impact on Local Product Brand Loyalty** *International Journal of Economics and Management Research* [[paper](https://doi.org/10.55606/ijemr.v5i3.886)]
 - [2026] **ANALYSIS OF SOCIAL MEDIA MARKETING, CUSTOMER REVIEWS AND CONTENT ATTRACTIVENESS ON PURCHASE DECISIONS AMONG CONSUMERS AT THE KOPI PETIK KARYA BRANCH** *International Journal of Economic Business Accounting Agriculture Management and Sharia Administration (IJEBAS)* [[paper](https://radjapublika.com/index.php/IJEBAS/article/view/6658)]
 - [2026] **Assessing the Effectiveness of Social Media Influencers in Modern Marketing Strategies** *CRC Press eBooks* [[paper](https://doi.org/10.1201/9781042042159-61)]
 - [2026] **DIGITAL BRANDING STRATEGY AND DIGITAL CONSUMER BEHAVIOR: CASE STUDY OF CIHAPIT MARKET AS A CULINARY TOURISM DESTINATION IN BANDUNG CITY** *International Journal of Economic Business Accounting Agriculture Management and Sharia Administration (IJEBAS)* [[paper](https://radjapublika.com/index.php/IJEBAS/article/view/6661)]
@@ -14986,6 +14997,7 @@
 - [2026] **System of indicators for assessing the management of social media communications of agri-food enterprises in the context of digitalisation** *Ukrainian Journal of Applied Economics and Technology* [[paper](https://doi.org/10.36887/2415-8453-2026-4-141)]
 - [2026] **THE LANGUAGE OF LUXURY: FASHION COMMUNICATION, CULTURAL IDENTITY AND CONSUMER ASPIRATIONS IN THE INDIAN MARKET** *World Journal of Advanced Research and Reviews* [[paper](https://doi.org/10.30574/wjarr.2026.32.3.3147)]
 - [2026] **The Boomerang Effect in Haul Culture: Psychological Reactance, Social Influence, and Consumers' Need for Uniqueness in Gen Z Fashion Trends** *Perspectives in Social Sciences* [[paper](https://pssperspectives.com/index.php/06/article/view/900)]
+- [2026] **Social commerce technology, consumer resilience, and customer loyalty amid economic uncertainty** *Manajemen dan Bisnis* [[paper](https://doi.org/10.24123/mabis.v26i1.1182)]
 - [2026] **Fitfluencer Content and New Mothers: Its Impact on Mental Health and Advertising Susceptibility** *OSF Preprints (OSF Preprints)* [[paper](https://osf.io/c46fz)]
 - [2026] **Pengaruh Citra Merek, Pemasaran Media Sosial, dan Kepercayaan Merek terhadap Niat Pembelian** *Journal of Management and Social Sciences* [[paper](https://doi.org/10.55606/jimas.v5i4.2844)]
 - [2026] **THE INFLUENCE OF EXPERIENTIAL MARKETING ON REPURCHASE INTENTION, WITH CUSTOMER SATISFACTION AS A MEDIATING VARIABLE AND SOCIAL MEDIA MARKETING AS A MODERATING VARIABLE** *World Journal of Advanced Research and Reviews* [[paper](https://doi.org/10.30574/wjarr.2026.32.2.2967)]
@@ -15690,6 +15702,7 @@
 - [2026] **PENINGKATAN DAYA SAING PRODUK LOKAL MELALUI PELATIHAN DESAIN KEMASAN BERBASIS ARTIFICIAL INTELLIGENCE DAN STORYTELLING DI DESA REMBES, KECAMATAN BRINGIN, KABUPATEN SEMARANG** *COMMUNITY Jurnal Pengabdian Kepada Masyarakat* [[paper](https://doi.org/10.51878/community.v7i1.18020)]
 - [2026] **The Effects of Website Features, Content Marketing, and Live Streaming on Purchase Intention for Iconic Lombok Souvenirs on E-Commerce Platforms: The Moderating Role of Destination Image among Gen Z Consumers in Lombok** *Jurnal Pariwisata Nusantara (JUWITA)* [[paper](https://doi.org/10.20414/juwita.v5i3.16606)]
 - [2026] **AI-powered ephemeral content marketing and destination brand engagement among Generation Z travellers: The parallel mediating roles of destination brand equity and tourist–destination self-congruity** *African Journal of Hospitality, Tourism and Leisure* [[paper](https://doi.org/10.46222/ajhtl.19770720.849)]
+- [2026] **Empathy-Driven Marketing for GenZ: Leveraging Mental Health Narratives for Authentic Brand Engagement** *IGI Global eBooks* [[paper](https://doi.org/10.4018/979-8-2600-0893-5.ch008)]
 - [2026] **Social Media Marketing and Consumer Engagement: A Systematic Review of Strategies, Platforms, and Customer Outcomes (Discipline: Marketing)** *Open Science Framework* [[paper](https://doi.org/10.17605/osf.io/yjkb9)]
 - [2026] **Strategi Pemasaran Syariah Berbasis Media Sosial Dalam Meningkatkan Daya Saing UMKM** *Jurnal Ilmiah Multidisipliner* [[paper](https://ojs.smkmerahputih.com/index.php/jimu/article/view/3327)]
 - [2026] **The Effect of Content Marketing and Live Streaming Host on the Digital Branding of the Tiktok Account of National Institute of Technology Malang** *Jurnal Akuntansi Ekonomi dan Manajemen Bisnis* [[paper](https://doi.org/10.55606/jaemb.v6i3.10816)]
@@ -16308,6 +16321,8 @@
 - [2026] **PERAN FEAR OF MISSING OUT DALAM MEMEDIASI PENGARUH CONTENT MARKETING DAN E-WOM TERHADAP KEPUTUSAN PEMBELIAN JERSEY MILLS** *Selodang Mayang: Jurnal Ilmiah Badan Perencanaan Pembangunan Daerah Kabupaten Indragiri Hilir* [[paper](https://doi.org/10.47521/selodangmayang.v12i3.631)]
 - [2026] **B2B Ecommerce Automation: A Practical Guide to Wholesale Order Management** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.25260497)]
 - [2026] **รูปแบบและกลยุทธ์การสื่อสารการตลาดทางสื่อออนไลน์ของผู้ทรงอิทธิพลด้านความงามที่ส่งผลต่อพฤติกรรมการซื้อสินค้าผ่านอีคอมเมิร์ซและการตอบสนองของผู้บริโภคในเขตกรุงเทพมหานคร กรณีศึกษา: เพจพลิกหลังกล่องกับ Ingck** *Electronic Journal of Open and Distance Innovative Learning (e-JODIL)* [[paper](https://so01.tci-thaijo.org/index.php/e-jodil/article/view/284075)]
+- [2026] **Marketplace Information Cues and Cosmetics Purchase Intention: Content Marketing, Reviews, Ratings, and Brand Image** *Jurnal Ilmiah Global Education* [[paper](https://doi.org/10.55681/jige.v7i4.7655)]
+- [2026] **Storytelling As A Branding Strategy: Building Emotional Connections In Digital Healthcare Communication** *Science and Education Journal (SICEDU)* [[paper](https://sicedu.org/index.php/sicedu/article/view/1975)]
 - [2026] **Impact of ChatGPT on Content Marketing Effectiveness and Consumer Trust in Nigeria** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.23862160)]
 - [2026] **Analisis Preferensi Konten TikTok Mahasiswa sebagai Dasar Strategi Content Marketing Dalam Meningkatkan Brand Awareness Fordive Perfume** *Prosiding Seminar Nasional Ilmu Ilmu Sosial (SNIIS)* [[paper](https://proceeding.unesa.ac.id/index.php/sniis/article/view/9560)]
 - [2026] **Optimization of Cross-Border E-Commerce Marketing Strategies for Haoyue Feather Co., Ltd.'s Down Bedding in the U.S. Market: A 4P-Based Case Study** *Advances in Economics Management and Political Sciences* [[paper](https://doi.org/10.54254/2754-1169/2026.39348)]
@@ -17011,6 +17026,7 @@
 
 - [2024] **Revealing The Role of Live Streaming, Content Marketing and Perceived Customer Quality as Attracting Purchase Intentions: TikTok Shop Bandung** *Acman Accounting and Management Journal* [[paper](https://doi.org/10.55208/aj.v4i2.152)]
 - [2024] **Analysis of Brand Image, Content Marketing, and Shopping Lifestyle on Purchasing Decisions on the Shopee Marketplace** [[paper](https://doi.org/10.21070/ups.6878)]
+- [2024] **แนวทางการสื่อสารการตลาดเชิงเนื้อหาสำหรับกระเป๋าแบรนด์หรู** *Journal of Accountancy and Management* [[paper](https://so02.tci-thaijo.org/index.php/mbs/article/view/265002)]
 - [2024] **Content Marketing Strategy and Development** *Technium Business and Management* [[paper](https://dx.doi.org/10.47577/business.v10i.11902)]
 - [2024] **The Effectiveness of Content Marketing in Building Brand Awareness** *Journal Markcount Finance* [[paper](https://doi.org/10.70177/jmf.v2i2.1288)]
 - [2024] **دور التسويق بالمحتوى عبر وسائل التواصل الاجتماعي في تحقيق مربع التسويق الذهبي بالتطبيق على عملاء تطبيقات الخدمات الصحية الرقمية** *المجلة العلمية للدراسات التجارية والبيئية* [[paper](https://dx.doi.org/10.21608/jces.2024.390281)]
@@ -17146,6 +17162,7 @@
 - [2026] **Factors Influencing Behavioral Intention toward Brown Coffee and Bakery among Cambodian Generation Z Consumers: An Integrated 4Ps Marketing Mix–TPB Model** *The Asian Journal of Professional & Business Studies* [[paper](https://doi.org/10.61688/ajpbs.v7i2.629)]
 - [2026] **Geopolitical Uncertainty and Foreign-Brand Purchase Intention in El Salvador: The Roles of Xenocentrism, Ethnocentrism, and Perceived Brand Globalness** *Businesses* [[paper](https://doi.org/10.3390/businesses0004733806)]
 - [2026] **INTEGRATING EYE TRACKING AND BEHAVIORAL ANALYTICS IN MARKETING RESEARCH** *Economic scope* [[paper](https://doi.org/10.30838/ep.220.302-307)]
+- [2026] **Artificial Intelligence-Driven Personalization, Consumer Trust, and Online Purchase Intention in E-Commerce** *Green Publication Services Pvt. Ltd.* [[paper](https://doi.org/10.83292/svsc0-24p29)]
 - [2026] **An Analysis of the Factors Influencing Consumer Behavior in the Purchase of Food Products** *Journal of Economics Management and Accounting* [[paper](https://doi.org/10.65310/hk304n58)]
 - [2026] **AVATARS AS EXTENSIONS OF THE SELF: A SELF-CONGRUITY PERSPECTIVE ON BRAND ENGAGEMENT IN METAVERSE ENVIRONMENTS** *Interdisciplinary Perspectives of Education* [[paper](https://doi.org/10.65525/ipe.v3i2.119)]
 - [2026] **Big data-driven complex temporal behavior prediction and intelligent recommendation algorithms** *International Conference on Algorithms, Image Processing, and Deep Learning (AIPDL)* [[paper](https://doi.org/10.1117/12.3129299)]
@@ -18283,6 +18300,7 @@
 - [2025] **Navigating the shift in brand loyalty: the impact of social media influencers** *International Journal of Intelligent Enterprise* [[paper](https://doi.org/10.1504/ijie.2025.145652)]
 - [2025] **The Role of Social Media Live Marketing in Brand Awareness and Sales Growth** *SSRN Electronic Journal* [[paper](https://doi.org/10.2139/ssrn.5126932)]
 - [2025] **Social Media Marketing for Climate Action: A Study on Indian Brands Promoting SDG 13** *INTERNATIONAL JOURNAL OF CREATIVE RESEARCH THOUGHTS* [[paper](https://doi.org/10.56975/ijcrt.v13i8.293063)]
+- [2025] **Exploring the Impact of Social Media on Entrepreneurial Branding: Small and Medium Enterprises in Lembang, Indonesia** *International Journal of Current Science Research and Review* [[paper](https://doi.org/10.47191/ijcsrr/v8-i1-50)]
 
 ##### 2024
 
@@ -19542,6 +19560,7 @@
 - [2026] **A personalized purchase decision-support model integrating individual expectations and group preferences for hotel selection** *Asia Pacific Journal of Tourism Research* [[paper](https://doi.org/10.1080/10941665.2025.2608952)]
 - [2026] **Consumer Behaviour In The Era Of Digital Advertising** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.19481054)]
 - [2026] **AI-Driven Personalization and Its Influence on Consumer Buying Behaviour: A Study Based on Secondary Data** *KRSCMS Management Journal* [[paper](https://doi.org/10.34047/krscms.v16i1p1-8)]
+- [2026] **Shipping to Customers With Asymmetric Carriers Under Personalized Pricing** *IEEE Transactions on Engineering Management* [[paper](https://doi.org/10.1109/tem.2026.3661838)]
 
 ##### 2025
 
@@ -21780,6 +21799,7 @@
 - [2024] **MARKETING GAMIFICATION STRATEGY IN INCREASING CUSTOMER LOYALTY TO COSMETIC BRANDS** *International Conference of Business and Social Sciences* [[paper](https://dx.doi.org/10.24034/icobuss.v4i1.579)]
 - [2024] **Relationship Between Brand Equity Dimensions and Consumer Behaviour: Empirical Study from Techcombank in Vietnam** *Global Journal of Economic and Finance Research* [[paper](https://doi.org/10.55677/gjefr/05-2024-vol01e6)]
 - [2024] **Analisis Pengaruh Participation in Co-Creation dan Masstige pada Brand Evangelism dengan Mediasi Customer Empowerment, Affective Commitment, dan Brand Happiness (Studi pada Luxury Bag Coach)** *DJA : Diponegoro Journal of Management* [[paper](https://ejournal3.undip.ac.id/index.php/djom/article/view/47887)]
+- [2024] **Enhancing Tourism Marketing Performance Through Green Marketing Strategy and Consumer-based Brand Equity** *Value: Jurnal Manajemen dan Akuntansi* [[paper](https://e-journal.umc.ac.id/index.php/VL/article/view/6429)]
 - [2024] **AI-Powered Chatbots in Customer Service: Impact on Brand Loyalty and Conversion Rates** *Economic Sciences.* [[paper](https://doi.org/10.69889/vs5gtv52)]
 - [2024] **Consumer-based brand equity of US domestic and global wine tourism destinations from the American market perspective** *International Journal of Wine Business Research* [[paper](https://doi.org/10.1108/ijwbr-03-2024-0010)]
 - [2024] **Establish Trust With Electronic Word-of-Mouth to Improve Brand Equity** *SAGE Open* [[paper](https://doi.org/10.1177/21582440241292815)]
@@ -21795,6 +21815,7 @@
 - [2024] **User-Generated Contents and Brand Loyalty of Skinscare Products in Port Harcourt** *South Asian Research Journal of Business and Management* [[paper](https://doi.org/10.36346/sarjbm.2024.v06i05.009)]
 - [2024] **The Effect of Local Bakery Brand Equity on Perceived Value, Brand Trust, and Brand Loyalty: Focusing on ‘PAPA&SON by RENCONTRE’** *Culinary Science & Hospitality Research* [[paper](https://dx.doi.org/10.20878/cshr.2024.30.10.011)]
 - [2024] **Analysing Customer Loyalty Trends in Niche Apparel Brands in Context of Pakistan** *Bulletin of multidisciplinary studies* [[paper](https://doi.org/10.48112/bms.v1i3.912)]
+- [2024] **Peran Emotion Based Attachment Ter-hadap Brand Loyalty dengan Customer Experience sebagai Pemoderasi** *Value: Jurnal Manajemen dan Akuntansi* [[paper](https://e-journal.umc.ac.id/index.php/VL/article/view/6083)]
 - [2024] **A Bibliometric Analysis of Employee Advocacy and its Role in Enhancing Brand Loyalty** *West Science Social and Humanities Studies* [[paper](https://doi.org/10.58812/wsshs.v2i09.1267)]
 - [2024] **Customer’s social cognition in service recovery satisfaction with human vs robot agent** *International Journal of Quality and Service Sciences* [[paper](https://doi.org/10.1108/ijqss-07-2024-0098)]
 - [2024] **Developing an Emic Scale on Consumer-Based Brand Equity for Packaged Food Brands** *Journal of Food Products Marketing* [[paper](https://doi.org/10.1080/10454446.2024.2406212)]
@@ -22587,6 +22608,7 @@
 - [2025] **The Impact of Corporate ESG Performance on Sustainable Brand Management: Research Progress and Future Directions** *Academic Journal of Business & Management* [[paper](https://doi.org/10.25236/ajbm.2025.070418)]
 - [2025] **Cause-related marketing and consumer purchasing behaviour : consumer scepticism as a moderator and brand equity as mediator** [[paper](https://doi.org/10.51415/10321/6263)]
 - [2025] **Enhancing Brand Equity Through Conversational AI: A Conceptual Framework** [[paper](https://doi.org/10.31274/itaa.18722)]
+- [2025] **Consumer Trust and Brand Loyalty in the Digital Marketplace: A Conceptual Framework** *Iconic Research and Engineering Journals* [[paper](https://doi.org/10.64388/ire1727451)]
 
 ##### 2024
 
@@ -23838,6 +23860,7 @@
 - [2026] **AI Literacy Sustainable Brand Design and Green Purchase Intention among Young Consumers in Bangladesh** *Asian Microeconomic Review* [[paper](https://doi.org/10.64907/xkmf.v7i1.amr.2)]
 - [2026] **Trust in AI Enabled Sustainable Brand Design and Perceived Green Purchase Intention among Young Consumers in Bangladesh** *International Research Journal of Business and Social Science* [[paper](https://doi.org/10.64907/xkmf.v13i1.irjbss.03)]
 - [2026] **University Brand Equity After an Institutional Crisis: Student and Staff Perspectives on Brand Trust and Brand Loyalty** *Open Science Framework* [[paper](https://doi.org/10.17605/osf.io/fydus)]
+- [2026] **The Effects of Digital Experience Quality in AI-Enabled Cosetics Platforms on Customer Satisfaction and Brand Loyalty: A Comparison by Main Usage Channel** *Journal of the Korean society for quality management* [[paper](https://doi.org/10.7469/jksqm.2026.54.4.805)]
 - [2026] **The Impact of the Manchester United Sponsorship to Adidas Branding (Awareness, Association, Equity, and Loyalty): A Comparative Perceptual Study on 2010–2014 vs. 2015–2025** *Student Journal of Business and Economics* [[paper](https://doi.org/10.67521/sjbe.2026.044)]
 - [2026] **THE EFFECT OF DIGITAL MARKETING AND BRAND IMAGE ON PURCHASE DECISIONS OF YAMAHA MAXI SERIES MOTORCYCLES IN TANJUNGPINANG** *Berajah Journal* [[paper](https://ojs.berajah.com/index.php/go/article/view/767)]
 - [2026] **Digital Customer Experience and Its Relationship with Brand Loyalty** *Journal of Educational and Human Sciences* [[paper](https://doi.org/10.33193/jeahs.54.2026.837)]
